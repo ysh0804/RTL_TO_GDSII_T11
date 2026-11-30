@@ -1,0 +1,4 @@
+[INFO ODB-0227] LEF file: /opt/orfs/flow/platforms/sky130hd/lef/sky130_fd_sc_hd.tlef, created 13 layers, 25 vias
+[INFO ODB-0227] LEF file: /opt/orfs/flow/platforms/sky130hd/lef/sky130_fd_sc_hd_merged.lef, created 441 library cells
+Annotated 3733 pin activities.
+post-synthesis tt_025C_1v80  setup WNS  10.984 ns  TNS  0.000  |  hold WNS  0.269 ns  TNS  0.000  |  slew/cap/fanout violations 481

@@ -1,0 +1,1643 @@
+* pipeline_top: generated from results/pipeline_top.pnr_pwr.v for LVS
+.subckt pipeline_top clk ex_exc ex_merged_exc ex_pred_taken ex_redirect ex_valid exmem_en exmem_flush id_exc id_pred_taken id_valid idex_en idex_flush if_exc if_pred_taken if_valid ifid_en ifid_flush load_use md_stall mem_exc mem_stall mem_valid memwb_en memwb_flush mret_take rst trap_take wb_rf_wen wb_valid ex_ctrl[29] ex_ctrl[28] ex_ctrl[27] ex_ctrl[26] ex_ctrl[25] ex_ctrl[24] ex_ctrl[23] ex_ctrl[22] ex_ctrl[21] ex_ctrl[20] ex_ctrl[19] ex_ctrl[18] ex_ctrl[17] ex_ctrl[16] ex_ctrl[15] ex_ctrl[14] ex_ctrl[13] ex_ctrl[12] ex_ctrl[11] ex_ctrl[10] ex_ctrl[9] ex_ctrl[8] ex_ctrl[7] ex_ctrl[6] ex_ctrl[5] ex_ctrl[4] ex_ctrl[3] ex_ctrl[2] ex_ctrl[1] ex_ctrl[0] ex_exc_cause[3] ex_exc_cause[2] ex_exc_cause[1] ex_exc_cause[0] ex_exc_tval[15] ex_exc_tval[14] ex_exc_tval[13] ex_exc_tval[12] ex_exc_tval[11] ex_exc_tval[10] ex_exc_tval[9] ex_exc_tval[8] ex_exc_tval[7] ex_exc_tval[6] ex_exc_tval[5] ex_exc_tval[4] ex_exc_tval[3] ex_exc_tval[2] ex_exc_tval[1] ex_exc_tval[0] ex_imm[15] ex_imm[14] ex_imm[13] ex_imm[12] ex_imm[11] ex_imm[10] ex_imm[9] ex_imm[8] ex_imm[7] ex_imm[6] ex_imm[5] ex_imm[4] ex_imm[3] ex_imm[2] ex_imm[1] ex_imm[0] ex_inst[31] ex_inst[30] ex_inst[29] ex_inst[28] ex_inst[27] ex_inst[26] ex_inst[25] ex_inst[24] ex_inst[23] ex_inst[22] ex_inst[21] ex_inst[20] ex_inst[19] ex_inst[18] ex_inst[17] ex_inst[16] ex_inst[15] ex_inst[14] ex_inst[13] ex_inst[12] ex_inst[11] ex_inst[10] ex_inst[9] ex_inst[8] ex_inst[7] ex_inst[6] ex_inst[5] ex_inst[4] ex_inst[3] ex_inst[2] ex_inst[1] ex_inst[0] ex_merged_exc_cause[3] ex_merged_exc_cause[2] ex_merged_exc_cause[1] ex_merged_exc_cause[0] ex_merged_exc_tval[15] ex_merged_exc_tval[14] ex_merged_exc_tval[13] ex_merged_exc_tval[12] ex_merged_exc_tval[11] ex_merged_exc_tval[10] ex_merged_exc_tval[9] ex_merged_exc_tval[8] ex_merged_exc_tval[7] ex_merged_exc_tval[6] ex_merged_exc_tval[5] ex_merged_exc_tval[4] ex_merged_exc_tval[3] ex_merged_exc_tval[2] ex_merged_exc_tval[1] ex_merged_exc_tval[0] ex_pc[15] ex_pc[14] ex_pc[13] ex_pc[12] ex_pc[11] ex_pc[10] ex_pc[9] ex_pc[8] ex_pc[7] ex_pc[6] ex_pc[5] ex_pc[4] ex_pc[3] ex_pc[2] ex_pc[1] ex_pc[0] ex_rd[3] ex_rd[2] ex_rd[1] ex_rd[0] ex_result[15] ex_result[14] ex_result[13] ex_result[12] ex_result[11] ex_result[10] ex_result[9] ex_result[8] ex_result[7] ex_result[6] ex_result[5] ex_result[4] ex_result[3] ex_result[2] ex_result[1] ex_result[0] ex_rs1[3] ex_rs1[2] ex_rs1[1] ex_rs1[0] ex_rs1_data[15] ex_rs1_data[14] ex_rs1_data[13] ex_rs1_data[12] ex_rs1_data[11] ex_rs1_data[10] ex_rs1_data[9] ex_rs1_data[8] ex_rs1_data[7] ex_rs1_data[6] ex_rs1_data[5] ex_rs1_data[4] ex_rs1_data[3] ex_rs1_data[2] ex_rs1_data[1] ex_rs1_data[0] ex_rs2[3] ex_rs2[2] ex_rs2[1] ex_rs2[0] ex_rs2_data[15] ex_rs2_data[14] ex_rs2_data[13] ex_rs2_data[12] ex_rs2_data[11] ex_rs2_data[10] ex_rs2_data[9] ex_rs2_data[8] ex_rs2_data[7] ex_rs2_data[6] ex_rs2_data[5] ex_rs2_data[4] ex_rs2_data[3] ex_rs2_data[2] ex_rs2_data[1] ex_rs2_data[0] ex_store_data[15] ex_store_data[14] ex_store_data[13] ex_store_data[12] ex_store_data[11] ex_store_data[10] ex_store_data[9] ex_store_data[8] ex_store_data[7] ex_store_data[6] ex_store_data[5] ex_store_data[4] ex_store_data[3] ex_store_data[2] ex_store_data[1] ex_store_data[0] id_ctrl[29] id_ctrl[28] id_ctrl[27] id_ctrl[26] id_ctrl[25] id_ctrl[24] id_ctrl[23] id_ctrl[22] id_ctrl[21] id_ctrl[20] id_ctrl[19] id_ctrl[18] id_ctrl[17] id_ctrl[16] id_ctrl[15] id_ctrl[14] id_ctrl[13] id_ctrl[12] id_ctrl[11] id_ctrl[10] id_ctrl[9] id_ctrl[8] id_ctrl[7] id_ctrl[6] id_ctrl[5] id_ctrl[4] id_ctrl[3] id_ctrl[2] id_ctrl[1] id_ctrl[0] id_exc_cause[3] id_exc_cause[2] id_exc_cause[1] id_exc_cause[0] id_exc_tval[15] id_exc_tval[14] id_exc_tval[13] id_exc_tval[12] id_exc_tval[11] id_exc_tval[10] id_exc_tval[9] id_exc_tval[8] id_exc_tval[7] id_exc_tval[6] id_exc_tval[5] id_exc_tval[4] id_exc_tval[3] id_exc_tval[2] id_exc_tval[1] id_exc_tval[0] id_imm[15] id_imm[14] id_imm[13] id_imm[12] id_imm[11] id_imm[10] id_imm[9] id_imm[8] id_imm[7] id_imm[6] id_imm[5] id_imm[4] id_imm[3] id_imm[2] id_imm[1] id_imm[0] id_inst[31] id_inst[30] id_inst[29] id_inst[28] id_inst[27] id_inst[26] id_inst[25] id_inst[24] id_inst[23] id_inst[22] id_inst[21] id_inst[20] id_inst[19] id_inst[18] id_inst[17] id_inst[16] id_inst[15] id_inst[14] id_inst[13] id_inst[12] id_inst[11] id_inst[10] id_inst[9] id_inst[8] id_inst[7] id_inst[6] id_inst[5] id_inst[4] id_inst[3] id_inst[2] id_inst[1] id_inst[0] id_pc[15] id_pc[14] id_pc[13] id_pc[12] id_pc[11] id_pc[10] id_pc[9] id_pc[8] id_pc[7] id_pc[6] id_pc[5] id_pc[4] id_pc[3] id_pc[2] id_pc[1] id_pc[0] id_rd[3] id_rd[2] id_rd[1] id_rd[0] id_rs1[3] id_rs1[2] id_rs1[1] id_rs1[0] id_rs1_data[15] id_rs1_data[14] id_rs1_data[13] id_rs1_data[12] id_rs1_data[11] id_rs1_data[10] id_rs1_data[9] id_rs1_data[8] id_rs1_data[7] id_rs1_data[6] id_rs1_data[5] id_rs1_data[4] id_rs1_data[3] id_rs1_data[2] id_rs1_data[1] id_rs1_data[0] id_rs2[3] id_rs2[2] id_rs2[1] id_rs2[0] id_rs2_data[15] id_rs2_data[14] id_rs2_data[13] id_rs2_data[12] id_rs2_data[11] id_rs2_data[10] id_rs2_data[9] id_rs2_data[8] id_rs2_data[7] id_rs2_data[6] id_rs2_data[5] id_rs2_data[4] id_rs2_data[3] id_rs2_data[2] id_rs2_data[1] id_rs2_data[0] if_exc_cause[3] if_exc_cause[2] if_exc_cause[1] if_exc_cause[0] if_exc_tval[15] if_exc_tval[14] if_exc_tval[13] if_exc_tval[12] if_exc_tval[11] if_exc_tval[10] if_exc_tval[9] if_exc_tval[8] if_exc_tval[7] if_exc_tval[6] if_exc_tval[5] if_exc_tval[4] if_exc_tval[3] if_exc_tval[2] if_exc_tval[1] if_exc_tval[0] if_inst[31] if_inst[30] if_inst[29] if_inst[28] if_inst[27] if_inst[26] if_inst[25] if_inst[24] if_inst[23] if_inst[22] if_inst[21] if_inst[20] if_inst[19] if_inst[18] if_inst[17] if_inst[16] if_inst[15] if_inst[14] if_inst[13] if_inst[12] if_inst[11] if_inst[10] if_inst[9] if_inst[8] if_inst[7] if_inst[6] if_inst[5] if_inst[4] if_inst[3] if_inst[2] if_inst[1] if_inst[0] if_pc[15] if_pc[14] if_pc[13] if_pc[12] if_pc[11] if_pc[10] if_pc[9] if_pc[8] if_pc[7] if_pc[6] if_pc[5] if_pc[4] if_pc[3] if_pc[2] if_pc[1] if_pc[0] mem_ctrl[29] mem_ctrl[28] mem_ctrl[27] mem_ctrl[26] mem_ctrl[25] mem_ctrl[24] mem_ctrl[23] mem_ctrl[22] mem_ctrl[21] mem_ctrl[20] mem_ctrl[19] mem_ctrl[18] mem_ctrl[17] mem_ctrl[16] mem_ctrl[15] mem_ctrl[14] mem_ctrl[13] mem_ctrl[12] mem_ctrl[11] mem_ctrl[10] mem_ctrl[9] mem_ctrl[8] mem_ctrl[7] mem_ctrl[6] mem_ctrl[5] mem_ctrl[4] mem_ctrl[3] mem_ctrl[2] mem_ctrl[1] mem_ctrl[0] mem_exc_cause[3] mem_exc_cause[2] mem_exc_cause[1] mem_exc_cause[0] mem_exc_tval[15] mem_exc_tval[14] mem_exc_tval[13] mem_exc_tval[12] mem_exc_tval[11] mem_exc_tval[10] mem_exc_tval[9] mem_exc_tval[8] mem_exc_tval[7] mem_exc_tval[6] mem_exc_tval[5] mem_exc_tval[4] mem_exc_tval[3] mem_exc_tval[2] mem_exc_tval[1] mem_exc_tval[0] mem_inst[31] mem_inst[30] mem_inst[29] mem_inst[28] mem_inst[27] mem_inst[26] mem_inst[25] mem_inst[24] mem_inst[23] mem_inst[22] mem_inst[21] mem_inst[20] mem_inst[19] mem_inst[18] mem_inst[17] mem_inst[16] mem_inst[15] mem_inst[14] mem_inst[13] mem_inst[12] mem_inst[11] mem_inst[10] mem_inst[9] mem_inst[8] mem_inst[7] mem_inst[6] mem_inst[5] mem_inst[4] mem_inst[3] mem_inst[2] mem_inst[1] mem_inst[0] mem_pc[15] mem_pc[14] mem_pc[13] mem_pc[12] mem_pc[11] mem_pc[10] mem_pc[9] mem_pc[8] mem_pc[7] mem_pc[6] mem_pc[5] mem_pc[4] mem_pc[3] mem_pc[2] mem_pc[1] mem_pc[0] mem_rd[3] mem_rd[2] mem_rd[1] mem_rd[0] mem_result[15] mem_result[14] mem_result[13] mem_result[12] mem_result[11] mem_result[10] mem_result[9] mem_result[8] mem_result[7] mem_result[6] mem_result[5] mem_result[4] mem_result[3] mem_result[2] mem_result[1] mem_result[0] mem_store_data[15] mem_store_data[14] mem_store_data[13] mem_store_data[12] mem_store_data[11] mem_store_data[10] mem_store_data[9] mem_store_data[8] mem_store_data[7] mem_store_data[6] mem_store_data[5] mem_store_data[4] mem_store_data[3] mem_store_data[2] mem_store_data[1] mem_store_data[0] mem_wdata[15] mem_wdata[14] mem_wdata[13] mem_wdata[12] mem_wdata[11] mem_wdata[10] mem_wdata[9] mem_wdata[8] mem_wdata[7] mem_wdata[6] mem_wdata[5] mem_wdata[4] mem_wdata[3] mem_wdata[2] mem_wdata[1] mem_wdata[0] wb_inst[31] wb_inst[30] wb_inst[29] wb_inst[28] wb_inst[27] wb_inst[26] wb_inst[25] wb_inst[24] wb_inst[23] wb_inst[22] wb_inst[21] wb_inst[20] wb_inst[19] wb_inst[18] wb_inst[17] wb_inst[16] wb_inst[15] wb_inst[14] wb_inst[13] wb_inst[12] wb_inst[11] wb_inst[10] wb_inst[9] wb_inst[8] wb_inst[7] wb_inst[6] wb_inst[5] wb_inst[4] wb_inst[3] wb_inst[2] wb_inst[1] wb_inst[0] wb_pc[15] wb_pc[14] wb_pc[13] wb_pc[12] wb_pc[11] wb_pc[10] wb_pc[9] wb_pc[8] wb_pc[7] wb_pc[6] wb_pc[5] wb_pc[4] wb_pc[3] wb_pc[2] wb_pc[1] wb_pc[0] wb_rd[3] wb_rd[2] wb_rd[1] wb_rd[0] wb_wdata[15] wb_wdata[14] wb_wdata[13] wb_wdata[12] wb_wdata[11] wb_wdata[10] wb_wdata[9] wb_wdata[8] wb_wdata[7] wb_wdata[6] wb_wdata[5] wb_wdata[4] wb_wdata[3] wb_wdata[2] wb_wdata[1] wb_wdata[0] VSS VDD
+X_0431_ net239 net220 VSS VSS VDD VDD _0214_ sky130_fd_sc_hd__nor2_1
+X_0432_ net239 net220 VSS VSS VDD VDD _0215_ sky130_fd_sc_hd__or2_2
+X_0433_ _0215_ _0219_ VSS VSS VDD VDD _0166_ sky130_fd_sc_hd__nor2_1
+X_0434_ net250 net66 net679 VSS VSS VDD VDD _0265_ sky130_fd_sc_hd__mux2i_1
+X_0435_ _0252_ _0265_ VSS VSS VDD VDD _0122_ sky130_fd_sc_hd__nor2_1
+X_0436_ net249 net65 net679 VSS VSS VDD VDD _0266_ sky130_fd_sc_hd__mux2i_1
+X_0437_ _0252_ _0266_ VSS VSS VDD VDD _0121_ sky130_fd_sc_hd__nor2_1
+X_0438_ net248 net64 net679 VSS VSS VDD VDD _0267_ sky130_fd_sc_hd__mux2i_1
+X_0439_ _0252_ _0267_ VSS VSS VDD VDD _0120_ sky130_fd_sc_hd__nor2_1
+X_0440_ net247 net63 net679 VSS VSS VDD VDD _0268_ sky130_fd_sc_hd__mux2i_1
+X_0441_ _0252_ _0268_ VSS VSS VDD VDD _0119_ sky130_fd_sc_hd__nor2_1
+X_0442_ net246 net62 net679 VSS VSS VDD VDD _0269_ sky130_fd_sc_hd__mux2i_1
+X_0443_ _0252_ _0269_ VSS VSS VDD VDD _0118_ sky130_fd_sc_hd__nor2_1
+X_0444_ net440 net187 net219 VSS VSS VDD VDD _0220_ sky130_fd_sc_hd__mux2i_1
+X_0445_ net245 net61 net679 VSS VSS VDD VDD _0270_ sky130_fd_sc_hd__mux2i_1
+X_0446_ _0252_ _0270_ VSS VSS VDD VDD _0117_ sky130_fd_sc_hd__nor2_1
+X_0447_ net244 net60 net679 VSS VSS VDD VDD _0271_ sky130_fd_sc_hd__mux2i_1
+X_0448_ _0252_ _0271_ VSS VSS VDD VDD _0116_ sky130_fd_sc_hd__nor2_1
+X_0449_ net243 net59 net679 VSS VSS VDD VDD _0272_ sky130_fd_sc_hd__mux2i_1
+X_0450_ _0252_ _0272_ VSS VSS VDD VDD _0115_ sky130_fd_sc_hd__nor2_1
+X_0451_ net242 net58 net679 VSS VSS VDD VDD _0273_ sky130_fd_sc_hd__mux2i_1
+X_0452_ _0252_ _0273_ VSS VSS VDD VDD _0114_ sky130_fd_sc_hd__nor2_1
+X_0453_ net241 net57 net679 VSS VSS VDD VDD _0274_ sky130_fd_sc_hd__mux2i_1
+X_0454_ _0252_ _0274_ VSS VSS VDD VDD _0113_ sky130_fd_sc_hd__nor2_1
+X_0455_ _0215_ _0220_ VSS VSS VDD VDD _0165_ sky130_fd_sc_hd__nor2_1
+X_0456_ net269 net85 net679 VSS VSS VDD VDD _0275_ sky130_fd_sc_hd__mux2i_1
+X_0457_ _0252_ _0275_ VSS VSS VDD VDD _0112_ sky130_fd_sc_hd__nor2_1
+X_0458_ net268 net84 net679 VSS VSS VDD VDD _0276_ sky130_fd_sc_hd__mux2i_1
+X_0459_ _0252_ _0276_ VSS VSS VDD VDD _0111_ sky130_fd_sc_hd__nor2_1
+X_0460_ net267 net83 net679 VSS VSS VDD VDD _0277_ sky130_fd_sc_hd__mux2i_1
+X_0461_ _0252_ _0277_ VSS VSS VDD VDD _0110_ sky130_fd_sc_hd__nor2_1
+X_0462_ net266 net82 net679 VSS VSS VDD VDD _0278_ sky130_fd_sc_hd__mux2i_1
+X_0463_ _0252_ _0278_ VSS VSS VDD VDD _0109_ sky130_fd_sc_hd__nor2_1
+X_0464_ net265 net81 net679 VSS VSS VDD VDD _0279_ sky130_fd_sc_hd__mux2i_1
+X_0465_ _0252_ _0279_ VSS VSS VDD VDD _0108_ sky130_fd_sc_hd__nor2_1
+X_0466_ net439 net186 net219 VSS VSS VDD VDD _0221_ sky130_fd_sc_hd__mux2i_1
+X_0467_ net264 net80 net679 VSS VSS VDD VDD _0280_ sky130_fd_sc_hd__mux2i_1
+X_0468_ _0252_ _0280_ VSS VSS VDD VDD _0107_ sky130_fd_sc_hd__nor2_1
+X_0469_ net263 net79 net679 VSS VSS VDD VDD _0281_ sky130_fd_sc_hd__mux2i_1
+X_0470_ _0252_ _0281_ VSS VSS VDD VDD _0106_ sky130_fd_sc_hd__nor2_1
+X_0471_ net262 net78 net679 VSS VSS VDD VDD _0282_ sky130_fd_sc_hd__mux2i_1
+X_0472_ _0252_ _0282_ VSS VSS VDD VDD _0105_ sky130_fd_sc_hd__nor2_1
+X_0473_ net251 net67 net679 VSS VSS VDD VDD _0283_ sky130_fd_sc_hd__mux2i_1
+X_0474_ _0252_ _0283_ VSS VSS VDD VDD _0104_ sky130_fd_sc_hd__nor2_1
+X_0475_ net240 net56 net679 VSS VSS VDD VDD _0284_ sky130_fd_sc_hd__mux2i_1
+X_0476_ _0252_ _0284_ VSS VSS VDD VDD _0103_ sky130_fd_sc_hd__nor2_1
+X_0477_ _0215_ _0221_ VSS VSS VDD VDD _0164_ sky130_fd_sc_hd__nor2_1
+X_0478_ net330 net445 net146 VSS VSS VDD VDD _0285_ sky130_fd_sc_hd__mux2i_1
+X_0479_ _0252_ _0285_ VSS VSS VDD VDD _0102_ sky130_fd_sc_hd__nor2_1
+X_0480_ net328 net443 net146 VSS VSS VDD VDD _0286_ sky130_fd_sc_hd__mux2i_1
+X_0481_ _0252_ _0286_ VSS VSS VDD VDD _0101_ sky130_fd_sc_hd__nor2_1
+X_0482_ net327 net442 net679 VSS VSS VDD VDD _0287_ sky130_fd_sc_hd__mux2i_1
+X_0483_ _0252_ _0287_ VSS VSS VDD VDD _0100_ sky130_fd_sc_hd__nor2_1
+X_0484_ net326 net441 net146 VSS VSS VDD VDD _0288_ sky130_fd_sc_hd__mux2i_1
+X_0485_ _0252_ _0288_ VSS VSS VDD VDD _0099_ sky130_fd_sc_hd__nor2_1
+X_0486_ net325 net440 net146 VSS VSS VDD VDD _0289_ sky130_fd_sc_hd__mux2i_1
+X_0487_ _0252_ _0289_ VSS VSS VDD VDD _0098_ sky130_fd_sc_hd__nor2_1
+X_0488_ net438 net185 net219 VSS VSS VDD VDD _0222_ sky130_fd_sc_hd__mux2i_1
+X_0489_ net324 net439 net146 VSS VSS VDD VDD _0290_ sky130_fd_sc_hd__mux2i_1
+X_0490_ _0252_ _0290_ VSS VSS VDD VDD _0097_ sky130_fd_sc_hd__nor2_1
+X_0491_ net323 net438 net679 VSS VSS VDD VDD _0291_ sky130_fd_sc_hd__mux2i_1
+X_0492_ _0252_ _0291_ VSS VSS VDD VDD _0096_ sky130_fd_sc_hd__nor2_1
+X_0493_ net322 net437 net679 VSS VSS VDD VDD _0292_ sky130_fd_sc_hd__mux2i_1
+X_0494_ _0252_ _0292_ VSS VSS VDD VDD _0095_ sky130_fd_sc_hd__nor2_1
+X_0495_ net321 net436 net146 VSS VSS VDD VDD _0293_ sky130_fd_sc_hd__mux2i_1
+X_0496_ _0252_ _0293_ VSS VSS VDD VDD _0094_ sky130_fd_sc_hd__nor2_1
+X_0497_ net320 net435 net146 VSS VSS VDD VDD _0294_ sky130_fd_sc_hd__mux2i_1
+X_0498_ _0252_ _0294_ VSS VSS VDD VDD _0093_ sky130_fd_sc_hd__nor2_1
+X_0499_ _0215_ _0222_ VSS VSS VDD VDD _0163_ sky130_fd_sc_hd__nor2_1
+X_0500_ net319 net434 net146 VSS VSS VDD VDD _0295_ sky130_fd_sc_hd__mux2i_1
+X_0501_ _0252_ _0295_ VSS VSS VDD VDD _0092_ sky130_fd_sc_hd__nor2_1
+X_0502_ net317 net432 net146 VSS VSS VDD VDD _0296_ sky130_fd_sc_hd__mux2i_1
+X_0503_ _0252_ _0296_ VSS VSS VDD VDD _0091_ sky130_fd_sc_hd__nor2_1
+X_0504_ net316 net431 net146 VSS VSS VDD VDD _0297_ sky130_fd_sc_hd__mux2i_1
+X_0505_ _0252_ _0297_ VSS VSS VDD VDD _0090_ sky130_fd_sc_hd__nor2_1
+X_0506_ net315 net430 net679 VSS VSS VDD VDD _0298_ sky130_fd_sc_hd__mux2i_1
+X_0507_ _0252_ _0298_ VSS VSS VDD VDD _0089_ sky130_fd_sc_hd__nor2_1
+X_0508_ net314 net429 net679 VSS VSS VDD VDD _0299_ sky130_fd_sc_hd__mux2i_1
+X_0509_ _0252_ _0299_ VSS VSS VDD VDD _0088_ sky130_fd_sc_hd__nor2_1
+X_0510_ net437 net184 net219 VSS VSS VDD VDD _0223_ sky130_fd_sc_hd__mux2i_1
+X_0511_ net313 net428 net679 VSS VSS VDD VDD _0300_ sky130_fd_sc_hd__mux2i_1
+X_0512_ _0252_ _0300_ VSS VSS VDD VDD _0087_ sky130_fd_sc_hd__nor2_1
+X_0513_ net312 net427 net146 VSS VSS VDD VDD _0301_ sky130_fd_sc_hd__mux2i_1
+X_0514_ _0252_ _0301_ VSS VSS VDD VDD _0086_ sky130_fd_sc_hd__nor2_1
+X_0515_ net311 net426 net679 VSS VSS VDD VDD _0302_ sky130_fd_sc_hd__mux2i_1
+X_0516_ _0252_ _0302_ VSS VSS VDD VDD _0085_ sky130_fd_sc_hd__nor2_1
+X_0517_ net310 net425 net679 VSS VSS VDD VDD _0303_ sky130_fd_sc_hd__mux2i_1
+X_0518_ _0252_ _0303_ VSS VSS VDD VDD _0084_ sky130_fd_sc_hd__nor2_1
+X_0519_ net309 net424 net679 VSS VSS VDD VDD _0304_ sky130_fd_sc_hd__mux2i_1
+X_0520_ _0252_ _0304_ VSS VSS VDD VDD _0083_ sky130_fd_sc_hd__nor2_1
+X_0521_ _0215_ _0223_ VSS VSS VDD VDD _0162_ sky130_fd_sc_hd__nor2_1
+X_0522_ net308 net423 net146 VSS VSS VDD VDD _0305_ sky130_fd_sc_hd__mux2i_1
+X_0523_ _0252_ _0305_ VSS VSS VDD VDD _0082_ sky130_fd_sc_hd__nor2_1
+X_0524_ net338 net453 net146 VSS VSS VDD VDD _0306_ sky130_fd_sc_hd__mux2i_1
+X_0525_ _0252_ _0306_ VSS VSS VDD VDD _0081_ sky130_fd_sc_hd__nor2_1
+X_0526_ net337 net452 net146 VSS VSS VDD VDD _0307_ sky130_fd_sc_hd__mux2i_1
+X_0527_ _0252_ _0307_ VSS VSS VDD VDD _0080_ sky130_fd_sc_hd__nor2_1
+X_0528_ net336 net451 net679 VSS VSS VDD VDD _0308_ sky130_fd_sc_hd__mux2i_1
+X_0529_ _0252_ _0308_ VSS VSS VDD VDD _0079_ sky130_fd_sc_hd__nor2_1
+X_0530_ net335 net450 net679 VSS VSS VDD VDD _0309_ sky130_fd_sc_hd__mux2i_1
+X_0531_ _0252_ _0309_ VSS VSS VDD VDD _0078_ sky130_fd_sc_hd__nor2_1
+X_0532_ net436 net183 net219 VSS VSS VDD VDD _0224_ sky130_fd_sc_hd__mux2i_1
+X_0533_ net334 net449 net679 VSS VSS VDD VDD _0310_ sky130_fd_sc_hd__mux2i_1
+X_0534_ _0252_ _0310_ VSS VSS VDD VDD _0077_ sky130_fd_sc_hd__nor2_1
+X_0535_ net333 net448 net679 VSS VSS VDD VDD _0311_ sky130_fd_sc_hd__mux2i_1
+X_0536_ _0251_ _0311_ VSS VSS VDD VDD _0076_ sky130_fd_sc_hd__nand2_1
+X_0537_ net332 net447 net146 VSS VSS VDD VDD _0312_ sky130_fd_sc_hd__mux2i_1
+X_0538_ _0252_ _0312_ VSS VSS VDD VDD _0075_ sky130_fd_sc_hd__nor2_1
+X_0539_ net329 net444 net679 VSS VSS VDD VDD _0313_ sky130_fd_sc_hd__mux2i_1
+X_0540_ _0252_ _0313_ VSS VSS VDD VDD _0074_ sky130_fd_sc_hd__nor2_1
+X_0541_ net318 net433 net679 VSS VSS VDD VDD _0314_ sky130_fd_sc_hd__mux2i_1
+X_0542_ _0251_ _0314_ VSS VSS VDD VDD _0073_ sky130_fd_sc_hd__nand2_1
+X_0543_ net219 _0214_ VSS VSS VDD VDD _0212_ sky130_fd_sc_hd__and2_2
+X_0544_ _0215_ _0224_ VSS VSS VDD VDD _0161_ sky130_fd_sc_hd__nor2_1
+X_0545_ net307 net422 net679 VSS VSS VDD VDD _0315_ sky130_fd_sc_hd__mux2i_1
+X_0546_ _0251_ _0315_ VSS VSS VDD VDD _0072_ sky130_fd_sc_hd__nand2_1
+X_0547_ net400 net471 net146 VSS VSS VDD VDD _0316_ sky130_fd_sc_hd__mux2i_1
+X_0548_ _0252_ _0316_ VSS VSS VDD VDD _0071_ sky130_fd_sc_hd__nor2_1
+X_0549_ net331 net446 net679 VSS VSS VDD VDD _0317_ sky130_fd_sc_hd__mux2i_1
+X_0550_ _0252_ _0317_ VSS VSS VDD VDD _0070_ sky130_fd_sc_hd__nor2_1
+X_0551_ net355 net470 net679 VSS VSS VDD VDD _0318_ sky130_fd_sc_hd__mux2i_1
+X_0552_ _0252_ _0318_ VSS VSS VDD VDD _0069_ sky130_fd_sc_hd__nor2_1
+X_0553_ net359 net105 net679 VSS VSS VDD VDD _0319_ sky130_fd_sc_hd__mux2i_1
+X_0554_ _0252_ _0319_ VSS VSS VDD VDD _0068_ sky130_fd_sc_hd__nor2_1
+X_0555_ net435 net182 net219 VSS VSS VDD VDD _0225_ sky130_fd_sc_hd__mux2i_1
+X_0556_ net261 net77 net679 VSS VSS VDD VDD _0320_ sky130_fd_sc_hd__mux2i_1
+X_0557_ _0252_ _0320_ VSS VSS VDD VDD _0067_ sky130_fd_sc_hd__nor2_1
+X_0558_ net270 net401 net679 VSS VSS VDD VDD _0321_ sky130_fd_sc_hd__mux2i_1
+X_0559_ _0252_ _0321_ VSS VSS VDD VDD _0066_ sky130_fd_sc_hd__nor2_1
+X_0560_ net239 net55 VSS VSS VDD VDD _0322_ sky130_fd_sc_hd__nor2_1
+X_0561_ net239 net55 VSS VSS VDD VDD _0323_ sky130_fd_sc_hd__or2_4
+X_0562_ net54 _0322_ VSS VSS VDD VDD _0210_ sky130_fd_sc_hd__and2_4
+X_0563_ net573 net358 net54 VSS VSS VDD VDD _0324_ sky130_fd_sc_hd__mux2i_1
+X_0564_ _0323_ _0324_ VSS VSS VDD VDD _0065_ sky130_fd_sc_hd__nor2_1
+X_0565_ net572 net357 net54 VSS VSS VDD VDD _0325_ sky130_fd_sc_hd__mux2i_1
+X_0566_ _0215_ _0225_ VSS VSS VDD VDD _0160_ sky130_fd_sc_hd__nor2_1
+X_0567_ _0323_ _0325_ VSS VSS VDD VDD _0064_ sky130_fd_sc_hd__nor2_1
+X_0568_ net571 net356 net54 VSS VSS VDD VDD _0326_ sky130_fd_sc_hd__mux2i_1
+X_0569_ _0323_ _0326_ VSS VSS VDD VDD _0063_ sky130_fd_sc_hd__nor2_1
+X_0570_ net492 net260 net54 VSS VSS VDD VDD _0327_ sky130_fd_sc_hd__mux2i_1
+X_0571_ _0323_ _0327_ VSS VSS VDD VDD _0062_ sky130_fd_sc_hd__nor2_1
+X_0572_ net491 net259 net54 VSS VSS VDD VDD _0328_ sky130_fd_sc_hd__mux2i_1
+X_0573_ _0323_ _0328_ VSS VSS VDD VDD _0061_ sky130_fd_sc_hd__nor2_1
+X_0574_ net490 net258 net54 VSS VSS VDD VDD _0329_ sky130_fd_sc_hd__mux2i_1
+X_0575_ _0323_ _0329_ VSS VSS VDD VDD _0060_ sky130_fd_sc_hd__nor2_1
+X_0576_ net489 net257 net54 VSS VSS VDD VDD _0330_ sky130_fd_sc_hd__mux2i_1
+X_0577_ net434 net181 net219 VSS VSS VDD VDD _0226_ sky130_fd_sc_hd__mux2i_1
+X_0578_ _0323_ _0330_ VSS VSS VDD VDD _0059_ sky130_fd_sc_hd__nor2_1
+X_0579_ net488 net256 net54 VSS VSS VDD VDD _0331_ sky130_fd_sc_hd__mux2i_1
+X_0580_ _0323_ _0331_ VSS VSS VDD VDD _0058_ sky130_fd_sc_hd__nor2_1
+X_0581_ net487 net255 net54 VSS VSS VDD VDD _0332_ sky130_fd_sc_hd__mux2i_1
+X_0582_ _0323_ _0332_ VSS VSS VDD VDD _0057_ sky130_fd_sc_hd__nor2_1
+X_0583_ net486 net254 net54 VSS VSS VDD VDD _0333_ sky130_fd_sc_hd__mux2i_1
+X_0584_ _0323_ _0333_ VSS VSS VDD VDD _0056_ sky130_fd_sc_hd__nor2_1
+X_0585_ net485 net253 net54 VSS VSS VDD VDD _0334_ sky130_fd_sc_hd__mux2i_1
+X_0586_ _0323_ _0334_ VSS VSS VDD VDD _0055_ sky130_fd_sc_hd__nor2_1
+X_0587_ net484 net252 net54 VSS VSS VDD VDD _0335_ sky130_fd_sc_hd__mux2i_1
+X_0588_ _0215_ _0226_ VSS VSS VDD VDD _0159_ sky130_fd_sc_hd__nor2_1
+X_0589_ _0323_ _0335_ VSS VSS VDD VDD _0054_ sky130_fd_sc_hd__nor2_1
+X_0590_ net482 net250 net54 VSS VSS VDD VDD _0336_ sky130_fd_sc_hd__mux2i_1
+X_0591_ _0323_ _0336_ VSS VSS VDD VDD _0053_ sky130_fd_sc_hd__nor2_1
+X_0592_ net481 net249 net54 VSS VSS VDD VDD _0337_ sky130_fd_sc_hd__mux2i_1
+X_0593_ _0323_ _0337_ VSS VSS VDD VDD _0052_ sky130_fd_sc_hd__nor2_1
+X_0594_ net480 net248 net54 VSS VSS VDD VDD _0338_ sky130_fd_sc_hd__mux2i_1
+X_0595_ _0323_ _0338_ VSS VSS VDD VDD _0051_ sky130_fd_sc_hd__nor2_1
+X_0596_ net479 net247 net54 VSS VSS VDD VDD _0339_ sky130_fd_sc_hd__mux2i_1
+X_0597_ _0323_ _0339_ VSS VSS VDD VDD _0050_ sky130_fd_sc_hd__nor2_1
+X_0598_ net478 net246 net54 VSS VSS VDD VDD _0340_ sky130_fd_sc_hd__mux2i_1
+X_0599_ net432 net179 net219 VSS VSS VDD VDD _0227_ sky130_fd_sc_hd__mux2i_1
+X_0600_ _0323_ _0340_ VSS VSS VDD VDD _0049_ sky130_fd_sc_hd__nor2_1
+X_0601_ net477 net245 net54 VSS VSS VDD VDD _0341_ sky130_fd_sc_hd__mux2i_1
+X_0602_ _0323_ _0341_ VSS VSS VDD VDD _0048_ sky130_fd_sc_hd__nor2_1
+X_0603_ net476 net244 net54 VSS VSS VDD VDD _0342_ sky130_fd_sc_hd__mux2i_1
+X_0604_ _0323_ _0342_ VSS VSS VDD VDD _0047_ sky130_fd_sc_hd__nor2_1
+X_0605_ net475 net243 net54 VSS VSS VDD VDD _0343_ sky130_fd_sc_hd__mux2i_1
+X_0606_ _0323_ _0343_ VSS VSS VDD VDD _0046_ sky130_fd_sc_hd__nor2_1
+X_0607_ net474 net242 net54 VSS VSS VDD VDD _0344_ sky130_fd_sc_hd__mux2i_1
+X_0608_ _0323_ _0344_ VSS VSS VDD VDD _0045_ sky130_fd_sc_hd__nor2_1
+X_0609_ net473 net241 net54 VSS VSS VDD VDD _0345_ sky130_fd_sc_hd__mux2i_1
+X_0610_ _0215_ _0227_ VSS VSS VDD VDD _0158_ sky130_fd_sc_hd__nor2_1
+X_0611_ _0323_ _0345_ VSS VSS VDD VDD _0044_ sky130_fd_sc_hd__nor2_1
+X_0612_ net501 net269 net54 VSS VSS VDD VDD _0346_ sky130_fd_sc_hd__mux2i_1
+X_0613_ _0323_ _0346_ VSS VSS VDD VDD _0043_ sky130_fd_sc_hd__nor2_1
+X_0614_ net500 net268 net54 VSS VSS VDD VDD _0347_ sky130_fd_sc_hd__mux2i_1
+X_0615_ _0323_ _0347_ VSS VSS VDD VDD _0042_ sky130_fd_sc_hd__nor2_1
+X_0616_ net499 net267 net54 VSS VSS VDD VDD _0348_ sky130_fd_sc_hd__mux2i_1
+X_0617_ _0323_ _0348_ VSS VSS VDD VDD _0041_ sky130_fd_sc_hd__nor2_1
+X_0618_ net498 net266 net54 VSS VSS VDD VDD _0349_ sky130_fd_sc_hd__mux2i_1
+X_0619_ _0323_ _0349_ VSS VSS VDD VDD _0040_ sky130_fd_sc_hd__nor2_1
+X_0620_ net497 net265 net54 VSS VSS VDD VDD _0350_ sky130_fd_sc_hd__mux2i_1
+X_0621_ net431 net178 net219 VSS VSS VDD VDD _0228_ sky130_fd_sc_hd__mux2i_1
+X_0622_ _0323_ _0350_ VSS VSS VDD VDD _0039_ sky130_fd_sc_hd__nor2_1
+X_0623_ net496 net264 net54 VSS VSS VDD VDD _0351_ sky130_fd_sc_hd__mux2i_1
+X_0624_ _0323_ _0351_ VSS VSS VDD VDD _0038_ sky130_fd_sc_hd__nor2_1
+X_0625_ net495 net263 net54 VSS VSS VDD VDD _0352_ sky130_fd_sc_hd__mux2i_1
+X_0626_ _0323_ _0352_ VSS VSS VDD VDD _0037_ sky130_fd_sc_hd__nor2_1
+X_0627_ net494 net262 net54 VSS VSS VDD VDD _0353_ sky130_fd_sc_hd__mux2i_1
+X_0628_ _0323_ _0353_ VSS VSS VDD VDD _0036_ sky130_fd_sc_hd__nor2_1
+X_0629_ net483 net251 net54 VSS VSS VDD VDD _0354_ sky130_fd_sc_hd__mux2i_1
+X_0630_ _0323_ _0354_ VSS VSS VDD VDD _0035_ sky130_fd_sc_hd__nor2_1
+X_0631_ net472 net240 net54 VSS VSS VDD VDD _0355_ sky130_fd_sc_hd__mux2i_1
+X_0632_ _0215_ _0228_ VSS VSS VDD VDD _0157_ sky130_fd_sc_hd__nor2_1
+X_0633_ _0323_ _0355_ VSS VSS VDD VDD _0034_ sky130_fd_sc_hd__nor2_1
+X_0634_ net546 net330 net54 VSS VSS VDD VDD _0356_ sky130_fd_sc_hd__mux2i_1
+X_0635_ _0323_ _0356_ VSS VSS VDD VDD _0033_ sky130_fd_sc_hd__nor2_1
+X_0636_ net544 net328 net54 VSS VSS VDD VDD _0357_ sky130_fd_sc_hd__mux2i_1
+X_0637_ _0323_ _0357_ VSS VSS VDD VDD _0032_ sky130_fd_sc_hd__nor2_1
+X_0638_ net543 net327 net54 VSS VSS VDD VDD _0358_ sky130_fd_sc_hd__mux2i_1
+X_0639_ _0323_ _0358_ VSS VSS VDD VDD _0031_ sky130_fd_sc_hd__nor2_1
+X_0640_ net542 net326 net54 VSS VSS VDD VDD _0359_ sky130_fd_sc_hd__mux2i_1
+X_0641_ _0323_ _0359_ VSS VSS VDD VDD _0030_ sky130_fd_sc_hd__nor2_1
+X_0642_ net541 net325 net54 VSS VSS VDD VDD _0360_ sky130_fd_sc_hd__mux2i_1
+X_0643_ net430 net177 net219 VSS VSS VDD VDD _0229_ sky130_fd_sc_hd__mux2i_1
+X_0644_ _0323_ _0360_ VSS VSS VDD VDD _0029_ sky130_fd_sc_hd__nor2_1
+X_0645_ net540 net324 net54 VSS VSS VDD VDD _0361_ sky130_fd_sc_hd__mux2i_1
+X_0646_ _0323_ _0361_ VSS VSS VDD VDD _0028_ sky130_fd_sc_hd__nor2_1
+X_0647_ net539 net323 net54 VSS VSS VDD VDD _0362_ sky130_fd_sc_hd__mux2i_1
+X_0648_ _0323_ _0362_ VSS VSS VDD VDD _0027_ sky130_fd_sc_hd__nor2_1
+X_0649_ net538 net322 net54 VSS VSS VDD VDD _0363_ sky130_fd_sc_hd__mux2i_1
+X_0650_ _0323_ _0363_ VSS VSS VDD VDD _0026_ sky130_fd_sc_hd__nor2_1
+X_0651_ net537 net321 net54 VSS VSS VDD VDD _0364_ sky130_fd_sc_hd__mux2i_1
+X_0652_ _0323_ _0364_ VSS VSS VDD VDD _0025_ sky130_fd_sc_hd__nor2_1
+X_0653_ net536 net320 net54 VSS VSS VDD VDD _0365_ sky130_fd_sc_hd__mux2i_1
+X_0654_ net445 net192 net219 VSS VSS VDD VDD _0216_ sky130_fd_sc_hd__mux2i_1
+X_0655_ _0215_ _0229_ VSS VSS VDD VDD _0156_ sky130_fd_sc_hd__nor2_1
+X_0656_ _0323_ _0365_ VSS VSS VDD VDD _0024_ sky130_fd_sc_hd__nor2_1
+X_0657_ net535 net319 net54 VSS VSS VDD VDD _0366_ sky130_fd_sc_hd__mux2i_1
+X_0658_ _0323_ _0366_ VSS VSS VDD VDD _0023_ sky130_fd_sc_hd__nor2_1
+X_0659_ net533 net317 net54 VSS VSS VDD VDD _0367_ sky130_fd_sc_hd__mux2i_1
+X_0660_ _0323_ _0367_ VSS VSS VDD VDD _0022_ sky130_fd_sc_hd__nor2_1
+X_0661_ net532 net316 net54 VSS VSS VDD VDD _0368_ sky130_fd_sc_hd__mux2i_1
+X_0662_ _0323_ _0368_ VSS VSS VDD VDD _0021_ sky130_fd_sc_hd__nor2_1
+X_0663_ net531 net315 net54 VSS VSS VDD VDD _0369_ sky130_fd_sc_hd__mux2i_1
+X_0664_ _0323_ _0369_ VSS VSS VDD VDD _0020_ sky130_fd_sc_hd__nor2_1
+X_0665_ net530 net314 net54 VSS VSS VDD VDD _0370_ sky130_fd_sc_hd__mux2i_1
+X_0666_ net429 net176 net219 VSS VSS VDD VDD _0230_ sky130_fd_sc_hd__mux2i_1
+X_0667_ _0323_ _0370_ VSS VSS VDD VDD _0019_ sky130_fd_sc_hd__nor2_1
+X_0668_ net529 net313 net54 VSS VSS VDD VDD _0371_ sky130_fd_sc_hd__mux2i_1
+X_0669_ _0323_ _0371_ VSS VSS VDD VDD _0018_ sky130_fd_sc_hd__nor2_1
+X_0670_ net528 net312 net54 VSS VSS VDD VDD _0372_ sky130_fd_sc_hd__mux2i_1
+X_0671_ _0323_ _0372_ VSS VSS VDD VDD _0017_ sky130_fd_sc_hd__nor2_1
+X_0672_ net527 net311 net54 VSS VSS VDD VDD _0373_ sky130_fd_sc_hd__mux2i_1
+X_0673_ _0323_ _0373_ VSS VSS VDD VDD _0016_ sky130_fd_sc_hd__nor2_1
+X_0674_ net526 net310 net54 VSS VSS VDD VDD _0374_ sky130_fd_sc_hd__mux2i_1
+X_0675_ _0323_ _0374_ VSS VSS VDD VDD _0015_ sky130_fd_sc_hd__nor2_1
+X_0676_ net525 net309 net54 VSS VSS VDD VDD _0375_ sky130_fd_sc_hd__mux2i_1
+X_0677_ _0215_ _0230_ VSS VSS VDD VDD _0155_ sky130_fd_sc_hd__nor2_1
+X_0678_ _0323_ _0375_ VSS VSS VDD VDD _0014_ sky130_fd_sc_hd__nor2_1
+X_0679_ net524 net308 net54 VSS VSS VDD VDD _0376_ sky130_fd_sc_hd__mux2i_1
+X_0680_ _0323_ _0376_ VSS VSS VDD VDD _0013_ sky130_fd_sc_hd__nor2_1
+X_0681_ net554 net338 net54 VSS VSS VDD VDD _0377_ sky130_fd_sc_hd__mux2i_1
+X_0682_ _0323_ _0377_ VSS VSS VDD VDD _0012_ sky130_fd_sc_hd__nor2_1
+X_0683_ net553 net337 net54 VSS VSS VDD VDD _0378_ sky130_fd_sc_hd__mux2i_1
+X_0684_ _0323_ _0378_ VSS VSS VDD VDD _0011_ sky130_fd_sc_hd__nor2_1
+X_0685_ net552 net336 net54 VSS VSS VDD VDD _0379_ sky130_fd_sc_hd__mux2i_1
+X_0686_ _0323_ _0379_ VSS VSS VDD VDD _0010_ sky130_fd_sc_hd__nor2_1
+X_0687_ net551 net335 net54 VSS VSS VDD VDD _0380_ sky130_fd_sc_hd__mux2i_1
+X_0688_ net428 net175 net219 VSS VSS VDD VDD _0231_ sky130_fd_sc_hd__mux2i_1
+X_0689_ _0323_ _0380_ VSS VSS VDD VDD _0009_ sky130_fd_sc_hd__nor2_1
+X_0690_ net550 net334 net54 VSS VSS VDD VDD _0381_ sky130_fd_sc_hd__mux2i_1
+X_0691_ _0323_ _0381_ VSS VSS VDD VDD _0008_ sky130_fd_sc_hd__nor2_1
+X_0692_ net549 net333 net54 VSS VSS VDD VDD _0382_ sky130_fd_sc_hd__mux2i_1
+X_0693_ _0322_ _0382_ VSS VSS VDD VDD _0007_ sky130_fd_sc_hd__nand2_1
+X_0694_ net548 net332 net54 VSS VSS VDD VDD _0383_ sky130_fd_sc_hd__mux2i_1
+X_0695_ _0323_ _0383_ VSS VSS VDD VDD _0006_ sky130_fd_sc_hd__nor2_1
+X_0696_ net545 net329 net54 VSS VSS VDD VDD _0384_ sky130_fd_sc_hd__mux2i_1
+X_0697_ _0323_ _0384_ VSS VSS VDD VDD _0005_ sky130_fd_sc_hd__nor2_1
+X_0698_ net534 net318 net54 VSS VSS VDD VDD _0385_ sky130_fd_sc_hd__mux2i_1
+X_0699_ _0215_ _0231_ VSS VSS VDD VDD _0154_ sky130_fd_sc_hd__nor2_1
+X_0700_ _0322_ _0385_ VSS VSS VDD VDD _0004_ sky130_fd_sc_hd__nand2_1
+X_0701_ net523 net307 net54 VSS VSS VDD VDD _0386_ sky130_fd_sc_hd__mux2i_1
+X_0702_ _0322_ _0386_ VSS VSS VDD VDD _0003_ sky130_fd_sc_hd__nand2_1
+X_0703_ net607 net400 net54 VSS VSS VDD VDD _0387_ sky130_fd_sc_hd__mux2i_1
+X_0704_ _0323_ _0387_ VSS VSS VDD VDD _0002_ sky130_fd_sc_hd__nor2_1
+X_0705_ net547 net331 net54 VSS VSS VDD VDD _0388_ sky130_fd_sc_hd__mux2i_1
+X_0706_ _0323_ _0388_ VSS VSS VDD VDD _0001_ sky130_fd_sc_hd__nor2_1
+X_0707_ net574 net359 net54 VSS VSS VDD VDD _0389_ sky130_fd_sc_hd__mux2i_1
+X_0708_ _0323_ _0389_ VSS VSS VDD VDD _0000_ sky130_fd_sc_hd__nor2_1
+X_0709_ net493 net261 net54 VSS VSS VDD VDD _0390_ sky130_fd_sc_hd__mux2i_1
+X_0710_ net427 net174 net219 VSS VSS VDD VDD _0232_ sky130_fd_sc_hd__mux2i_1
+X_0711_ _0323_ _0390_ VSS VSS VDD VDD _0209_ sky130_fd_sc_hd__nor2_1
+X_0712_ net502 net1 net54 VSS VSS VDD VDD _0391_ sky130_fd_sc_hd__mux2i_1
+X_0713_ _0323_ _0391_ VSS VSS VDD VDD _0208_ sky130_fd_sc_hd__nor2_1
+X_0714_ net239 net238 VSS VSS VDD VDD _0392_ sky130_fd_sc_hd__nor2_1
+X_0715_ net239 net238 VSS VSS VDD VDD _0393_ sky130_fd_sc_hd__or2_2
+X_0716_ net237 _0392_ VSS VSS VDD VDD _0213_ sky130_fd_sc_hd__and2_2
+X_0717_ net237 net607 _0392_ VSS VSS VDD VDD _0207_ sky130_fd_sc_hd__and3_1
+X_0718_ net658 net573 net237 VSS VSS VDD VDD _0394_ sky130_fd_sc_hd__mux2i_1
+X_0719_ _0393_ _0394_ VSS VSS VDD VDD _0206_ sky130_fd_sc_hd__nor2_1
+X_0720_ net657 net572 net237 VSS VSS VDD VDD _0395_ sky130_fd_sc_hd__mux2i_1
+X_0721_ _0215_ _0232_ VSS VSS VDD VDD _0153_ sky130_fd_sc_hd__nor2_1
+X_0722_ _0393_ _0395_ VSS VSS VDD VDD _0205_ sky130_fd_sc_hd__nor2_1
+X_0723_ net656 net571 net237 VSS VSS VDD VDD _0396_ sky130_fd_sc_hd__mux2i_1
+X_0724_ _0393_ _0396_ VSS VSS VDD VDD _0204_ sky130_fd_sc_hd__nor2_1
+X_0725_ net631 net546 net237 VSS VSS VDD VDD _0397_ sky130_fd_sc_hd__mux2i_1
+X_0726_ _0393_ _0397_ VSS VSS VDD VDD _0203_ sky130_fd_sc_hd__nor2_1
+X_0727_ net629 net544 net237 VSS VSS VDD VDD _0398_ sky130_fd_sc_hd__mux2i_1
+X_0728_ _0393_ _0398_ VSS VSS VDD VDD _0202_ sky130_fd_sc_hd__nor2_1
+X_0729_ net628 net543 net237 VSS VSS VDD VDD _0399_ sky130_fd_sc_hd__mux2i_1
+X_0730_ _0393_ _0399_ VSS VSS VDD VDD _0201_ sky130_fd_sc_hd__nor2_1
+X_0731_ net627 net542 net237 VSS VSS VDD VDD _0400_ sky130_fd_sc_hd__mux2i_1
+X_0732_ net426 net173 net219 VSS VSS VDD VDD _0233_ sky130_fd_sc_hd__mux2i_1
+X_0733_ _0393_ _0400_ VSS VSS VDD VDD _0200_ sky130_fd_sc_hd__nor2_1
+X_0734_ net626 net541 net237 VSS VSS VDD VDD _0401_ sky130_fd_sc_hd__mux2i_1
+X_0735_ _0393_ _0401_ VSS VSS VDD VDD _0199_ sky130_fd_sc_hd__nor2_1
+X_0736_ net625 net540 net237 VSS VSS VDD VDD _0402_ sky130_fd_sc_hd__mux2i_1
+X_0737_ _0393_ _0402_ VSS VSS VDD VDD _0198_ sky130_fd_sc_hd__nor2_1
+X_0738_ net624 net539 net237 VSS VSS VDD VDD _0403_ sky130_fd_sc_hd__mux2i_1
+X_0739_ _0393_ _0403_ VSS VSS VDD VDD _0197_ sky130_fd_sc_hd__nor2_1
+X_0740_ net623 net538 net237 VSS VSS VDD VDD _0404_ sky130_fd_sc_hd__mux2i_1
+X_0741_ _0393_ _0404_ VSS VSS VDD VDD _0196_ sky130_fd_sc_hd__nor2_1
+X_0742_ net622 net537 net237 VSS VSS VDD VDD _0405_ sky130_fd_sc_hd__mux2i_1
+X_0743_ _0215_ _0233_ VSS VSS VDD VDD _0152_ sky130_fd_sc_hd__nor2_1
+X_0744_ _0393_ _0405_ VSS VSS VDD VDD _0195_ sky130_fd_sc_hd__nor2_1
+X_0745_ net621 net536 net237 VSS VSS VDD VDD _0406_ sky130_fd_sc_hd__mux2i_1
+X_0746_ _0393_ _0406_ VSS VSS VDD VDD _0194_ sky130_fd_sc_hd__nor2_1
+X_0747_ net620 net535 net237 VSS VSS VDD VDD _0407_ sky130_fd_sc_hd__mux2i_1
+X_0748_ _0393_ _0407_ VSS VSS VDD VDD _0193_ sky130_fd_sc_hd__nor2_1
+X_0749_ net618 net533 net237 VSS VSS VDD VDD _0408_ sky130_fd_sc_hd__mux2i_1
+X_0750_ _0393_ _0408_ VSS VSS VDD VDD _0192_ sky130_fd_sc_hd__nor2_1
+X_0751_ net617 net532 net237 VSS VSS VDD VDD _0409_ sky130_fd_sc_hd__mux2i_1
+X_0752_ _0393_ _0409_ VSS VSS VDD VDD _0191_ sky130_fd_sc_hd__nor2_1
+X_0753_ net616 net531 net237 VSS VSS VDD VDD _0410_ sky130_fd_sc_hd__mux2i_1
+X_0754_ net425 net172 net219 VSS VSS VDD VDD _0234_ sky130_fd_sc_hd__mux2i_1
+X_0755_ _0393_ _0410_ VSS VSS VDD VDD _0190_ sky130_fd_sc_hd__nor2_1
+X_0756_ net615 net530 net237 VSS VSS VDD VDD _0411_ sky130_fd_sc_hd__mux2i_1
+X_0757_ _0393_ _0411_ VSS VSS VDD VDD _0189_ sky130_fd_sc_hd__nor2_1
+X_0758_ net614 net529 net237 VSS VSS VDD VDD _0412_ sky130_fd_sc_hd__mux2i_1
+X_0759_ _0393_ _0412_ VSS VSS VDD VDD _0188_ sky130_fd_sc_hd__nor2_1
+X_0760_ net613 net528 net237 VSS VSS VDD VDD _0413_ sky130_fd_sc_hd__mux2i_1
+X_0761_ _0393_ _0413_ VSS VSS VDD VDD _0187_ sky130_fd_sc_hd__nor2_1
+X_0762_ net612 net527 net237 VSS VSS VDD VDD _0414_ sky130_fd_sc_hd__mux2i_1
+X_0763_ _0393_ _0414_ VSS VSS VDD VDD _0186_ sky130_fd_sc_hd__nor2_1
+X_0764_ net611 net526 net237 VSS VSS VDD VDD _0415_ sky130_fd_sc_hd__mux2i_1
+X_0765_ _0215_ _0216_ VSS VSS VDD VDD _0169_ sky130_fd_sc_hd__nor2_1
+X_0766_ _0215_ _0234_ VSS VSS VDD VDD _0151_ sky130_fd_sc_hd__nor2_1
+X_0767_ _0393_ _0415_ VSS VSS VDD VDD _0185_ sky130_fd_sc_hd__nor2_1
+X_0768_ net610 net525 net237 VSS VSS VDD VDD _0416_ sky130_fd_sc_hd__mux2i_1
+X_0769_ _0393_ _0416_ VSS VSS VDD VDD _0184_ sky130_fd_sc_hd__nor2_1
+X_0770_ net609 net524 net237 VSS VSS VDD VDD _0417_ sky130_fd_sc_hd__mux2i_1
+X_0771_ _0393_ _0417_ VSS VSS VDD VDD _0183_ sky130_fd_sc_hd__nor2_1
+X_0772_ net639 net554 net237 VSS VSS VDD VDD _0418_ sky130_fd_sc_hd__mux2i_1
+X_0773_ _0393_ _0418_ VSS VSS VDD VDD _0182_ sky130_fd_sc_hd__nor2_1
+X_0774_ net638 net553 net237 VSS VSS VDD VDD _0419_ sky130_fd_sc_hd__mux2i_1
+X_0775_ _0393_ _0419_ VSS VSS VDD VDD _0181_ sky130_fd_sc_hd__nor2_1
+X_0776_ net637 net552 net237 VSS VSS VDD VDD _0420_ sky130_fd_sc_hd__mux2i_1
+X_0777_ net424 net171 net219 VSS VSS VDD VDD _0235_ sky130_fd_sc_hd__mux2i_1
+X_0778_ _0393_ _0420_ VSS VSS VDD VDD _0180_ sky130_fd_sc_hd__nor2_1
+X_0779_ net636 net551 net237 VSS VSS VDD VDD _0421_ sky130_fd_sc_hd__mux2i_1
+X_0780_ _0393_ _0421_ VSS VSS VDD VDD _0179_ sky130_fd_sc_hd__nor2_1
+X_0781_ net635 net550 net237 VSS VSS VDD VDD _0422_ sky130_fd_sc_hd__mux2i_1
+X_0782_ _0393_ _0422_ VSS VSS VDD VDD _0178_ sky130_fd_sc_hd__nor2_1
+X_0783_ net634 net549 net237 VSS VSS VDD VDD _0423_ sky130_fd_sc_hd__mux2i_1
+X_0784_ _0392_ _0423_ VSS VSS VDD VDD _0177_ sky130_fd_sc_hd__nand2_1
+X_0785_ net633 net548 net237 VSS VSS VDD VDD _0424_ sky130_fd_sc_hd__mux2i_1
+X_0786_ _0393_ _0424_ VSS VSS VDD VDD _0176_ sky130_fd_sc_hd__nor2_1
+X_0787_ net630 net545 net237 VSS VSS VDD VDD _0425_ sky130_fd_sc_hd__mux2i_1
+X_0788_ _0215_ _0235_ VSS VSS VDD VDD _0150_ sky130_fd_sc_hd__nor2_1
+X_0789_ _0393_ _0425_ VSS VSS VDD VDD _0175_ sky130_fd_sc_hd__nor2_1
+X_0790_ net619 net534 net237 VSS VSS VDD VDD _0426_ sky130_fd_sc_hd__mux2i_1
+X_0791_ _0392_ _0426_ VSS VSS VDD VDD _0174_ sky130_fd_sc_hd__nand2_1
+X_0792_ net608 net523 net237 VSS VSS VDD VDD _0427_ sky130_fd_sc_hd__mux2i_1
+X_0793_ _0392_ _0427_ VSS VSS VDD VDD _0173_ sky130_fd_sc_hd__nand2_1
+X_0794_ net632 net547 net237 VSS VSS VDD VDD _0428_ sky130_fd_sc_hd__mux2i_1
+X_0795_ _0393_ _0428_ VSS VSS VDD VDD _0172_ sky130_fd_sc_hd__nor2_1
+X_0796_ net659 net574 net237 VSS VSS VDD VDD _0429_ sky130_fd_sc_hd__mux2i_1
+X_0797_ _0393_ _0429_ VSS VSS VDD VDD _0171_ sky130_fd_sc_hd__nor2_1
+X_0798_ net660 net472 net237 VSS VSS VDD VDD _0430_ sky130_fd_sc_hd__mux2i_1
+X_0799_ net423 net170 net219 VSS VSS VDD VDD _0236_ sky130_fd_sc_hd__mux2i_1
+X_0800_ _0393_ _0430_ VSS VSS VDD VDD _0170_ sky130_fd_sc_hd__nor2_1
+X_0801_ _0215_ _0236_ VSS VSS VDD VDD _0149_ sky130_fd_sc_hd__nor2_1
+X_0802_ net453 net200 net219 VSS VSS VDD VDD _0237_ sky130_fd_sc_hd__mux2i_1
+X_0803_ _0215_ _0237_ VSS VSS VDD VDD _0148_ sky130_fd_sc_hd__nor2_1
+X_0804_ net452 net199 net219 VSS VSS VDD VDD _0238_ sky130_fd_sc_hd__mux2i_1
+X_0805_ _0215_ _0238_ VSS VSS VDD VDD _0147_ sky130_fd_sc_hd__nor2_1
+X_0806_ net451 net198 net219 VSS VSS VDD VDD _0239_ sky130_fd_sc_hd__mux2i_1
+X_0807_ net443 net190 net219 VSS VSS VDD VDD _0217_ sky130_fd_sc_hd__mux2i_1
+X_0808_ _0215_ _0239_ VSS VSS VDD VDD _0146_ sky130_fd_sc_hd__nor2_1
+X_0809_ net450 net197 net219 VSS VSS VDD VDD _0240_ sky130_fd_sc_hd__mux2i_1
+X_0810_ _0215_ _0240_ VSS VSS VDD VDD _0145_ sky130_fd_sc_hd__nor2_1
+X_0811_ net449 net196 net219 VSS VSS VDD VDD _0241_ sky130_fd_sc_hd__mux2i_1
+X_0812_ _0215_ _0241_ VSS VSS VDD VDD _0144_ sky130_fd_sc_hd__nor2_1
+X_0813_ net448 net195 net219 VSS VSS VDD VDD _0242_ sky130_fd_sc_hd__mux2i_1
+X_0814_ _0214_ _0242_ VSS VSS VDD VDD _0143_ sky130_fd_sc_hd__nand2_1
+X_0815_ net447 net194 net219 VSS VSS VDD VDD _0243_ sky130_fd_sc_hd__mux2i_1
+X_0816_ _0215_ _0243_ VSS VSS VDD VDD _0142_ sky130_fd_sc_hd__nor2_1
+X_0817_ net444 net191 net219 VSS VSS VDD VDD _0244_ sky130_fd_sc_hd__mux2i_1
+X_0818_ _0215_ _0217_ VSS VSS VDD VDD _0168_ sky130_fd_sc_hd__nor2_1
+X_0819_ _0215_ _0244_ VSS VSS VDD VDD _0141_ sky130_fd_sc_hd__nor2_1
+X_0820_ net433 net180 net219 VSS VSS VDD VDD _0245_ sky130_fd_sc_hd__mux2i_1
+X_0821_ _0214_ _0245_ VSS VSS VDD VDD _0140_ sky130_fd_sc_hd__nand2_1
+X_0822_ net422 net169 net219 VSS VSS VDD VDD _0246_ sky130_fd_sc_hd__mux2i_1
+X_0823_ _0214_ _0246_ VSS VSS VDD VDD _0139_ sky130_fd_sc_hd__nand2_1
+X_0824_ net401 net148 net219 VSS VSS VDD VDD _0247_ sky130_fd_sc_hd__mux2i_1
+X_0825_ _0215_ _0247_ VSS VSS VDD VDD _0138_ sky130_fd_sc_hd__nor2_1
+X_0826_ net471 net218 net219 VSS VSS VDD VDD _0248_ sky130_fd_sc_hd__mux2i_1
+X_0827_ _0215_ _0248_ VSS VSS VDD VDD _0137_ sky130_fd_sc_hd__nor2_1
+X_0828_ net446 net193 net219 VSS VSS VDD VDD _0249_ sky130_fd_sc_hd__mux2i_1
+X_0829_ net442 net189 net219 VSS VSS VDD VDD _0218_ sky130_fd_sc_hd__mux2i_1
+X_0830_ _0215_ _0249_ VSS VSS VDD VDD _0136_ sky130_fd_sc_hd__nor2_1
+X_0831_ net470 net217 net219 VSS VSS VDD VDD _0250_ sky130_fd_sc_hd__mux2i_1
+X_0832_ _0215_ _0250_ VSS VSS VDD VDD _0135_ sky130_fd_sc_hd__nor2_1
+X_0833_ net239 net147 VSS VSS VDD VDD _0251_ sky130_fd_sc_hd__nor2_1
+X_0834_ net239 net147 VSS VSS VDD VDD _0252_ sky130_fd_sc_hd__or2_4
+X_0835_ net679 _0251_ VSS VSS VDD VDD _0211_ sky130_fd_sc_hd__and2_4
+X_0836_ net358 net104 net679 VSS VSS VDD VDD _0253_ sky130_fd_sc_hd__mux2i_1
+X_0837_ _0252_ _0253_ VSS VSS VDD VDD _0134_ sky130_fd_sc_hd__nor2_1
+X_0838_ net357 net103 net679 VSS VSS VDD VDD _0254_ sky130_fd_sc_hd__mux2i_1
+X_0839_ _0252_ _0254_ VSS VSS VDD VDD _0133_ sky130_fd_sc_hd__nor2_1
+X_0840_ _0215_ _0218_ VSS VSS VDD VDD _0167_ sky130_fd_sc_hd__nor2_1
+X_0841_ net356 net102 net679 VSS VSS VDD VDD _0255_ sky130_fd_sc_hd__mux2i_1
+X_0842_ _0252_ _0255_ VSS VSS VDD VDD _0132_ sky130_fd_sc_hd__nor2_1
+X_0843_ net260 net76 net679 VSS VSS VDD VDD _0256_ sky130_fd_sc_hd__mux2i_1
+X_0844_ _0252_ _0256_ VSS VSS VDD VDD _0131_ sky130_fd_sc_hd__nor2_1
+X_0845_ net259 net75 net679 VSS VSS VDD VDD _0257_ sky130_fd_sc_hd__mux2i_1
+X_0846_ _0252_ _0257_ VSS VSS VDD VDD _0130_ sky130_fd_sc_hd__nor2_1
+X_0847_ net258 net74 net679 VSS VSS VDD VDD _0258_ sky130_fd_sc_hd__mux2i_1
+X_0848_ _0252_ _0258_ VSS VSS VDD VDD _0129_ sky130_fd_sc_hd__nor2_1
+X_0849_ net257 net73 net679 VSS VSS VDD VDD _0259_ sky130_fd_sc_hd__mux2i_1
+X_0850_ _0252_ _0259_ VSS VSS VDD VDD _0128_ sky130_fd_sc_hd__nor2_1
+X_0851_ net441 net188 net219 VSS VSS VDD VDD _0219_ sky130_fd_sc_hd__mux2i_1
+X_0852_ net256 net72 net679 VSS VSS VDD VDD _0260_ sky130_fd_sc_hd__mux2i_1
+X_0853_ _0252_ _0260_ VSS VSS VDD VDD _0127_ sky130_fd_sc_hd__nor2_1
+X_0854_ net255 net71 net679 VSS VSS VDD VDD _0261_ sky130_fd_sc_hd__mux2i_1
+X_0855_ _0252_ _0261_ VSS VSS VDD VDD _0126_ sky130_fd_sc_hd__nor2_1
+X_0856_ net254 net70 net679 VSS VSS VDD VDD _0262_ sky130_fd_sc_hd__mux2i_1
+X_0857_ _0252_ _0262_ VSS VSS VDD VDD _0125_ sky130_fd_sc_hd__nor2_1
+X_0858_ net253 net69 net679 VSS VSS VDD VDD _0263_ sky130_fd_sc_hd__mux2i_1
+X_0859_ _0252_ _0263_ VSS VSS VDD VDD _0124_ sky130_fd_sc_hd__nor2_1
+X_0860_ net252 net68 net679 VSS VSS VDD VDD _0264_ sky130_fd_sc_hd__mux2i_1
+X_0861_ _0252_ _0264_ VSS VSS VDD VDD _0123_ sky130_fd_sc_hd__nor2_1
+X_0863_ clknet_leaf_24_clk _0002_ VSS VSS VDD VDD net607 sky130_fd_sc_hd__dfxtp_1
+X_0864_ clknet_leaf_25_clk net339 _0210_ VSS VSS VDD VDD net555 sky130_fd_sc_hd__edfxtp_1
+X_0865_ clknet_leaf_34_clk net346 _0210_ VSS VSS VDD VDD net562 sky130_fd_sc_hd__edfxtp_1
+X_0866_ clknet_leaf_25_clk net347 _0210_ VSS VSS VDD VDD net563 sky130_fd_sc_hd__edfxtp_1
+X_0867_ clknet_leaf_25_clk net348 _0210_ VSS VSS VDD VDD net564 sky130_fd_sc_hd__edfxtp_1
+X_0868_ clknet_leaf_32_clk net349 _0210_ VSS VSS VDD VDD net565 sky130_fd_sc_hd__edfxtp_1
+X_0869_ clknet_leaf_33_clk net350 _0210_ VSS VSS VDD VDD net566 sky130_fd_sc_hd__edfxtp_1
+X_0870_ clknet_leaf_33_clk net351 _0210_ VSS VSS VDD VDD net567 sky130_fd_sc_hd__edfxtp_1
+X_0871_ clknet_leaf_33_clk net352 _0210_ VSS VSS VDD VDD net568 sky130_fd_sc_hd__edfxtp_1
+X_0872_ clknet_leaf_32_clk net353 _0210_ VSS VSS VDD VDD net569 sky130_fd_sc_hd__edfxtp_1
+X_0873_ clknet_leaf_32_clk net354 _0210_ VSS VSS VDD VDD net570 sky130_fd_sc_hd__edfxtp_1
+X_0874_ clknet_leaf_33_clk net340 _0210_ VSS VSS VDD VDD net556 sky130_fd_sc_hd__edfxtp_1
+X_0875_ clknet_leaf_34_clk net341 _0210_ VSS VSS VDD VDD net557 sky130_fd_sc_hd__edfxtp_1
+X_0876_ clknet_leaf_33_clk net342 _0210_ VSS VSS VDD VDD net558 sky130_fd_sc_hd__edfxtp_1
+X_0877_ clknet_leaf_34_clk net343 _0210_ VSS VSS VDD VDD net559 sky130_fd_sc_hd__edfxtp_1
+X_0878_ clknet_leaf_34_clk net344 _0210_ VSS VSS VDD VDD net560 sky130_fd_sc_hd__edfxtp_1
+X_0879_ clknet_leaf_32_clk net345 _0210_ VSS VSS VDD VDD net561 sky130_fd_sc_hd__edfxtp_1
+X_0880_ clknet_leaf_14_clk _0003_ VSS VSS VDD VDD net523 sky130_fd_sc_hd__dfxtp_1
+X_0881_ clknet_leaf_4_clk _0004_ VSS VSS VDD VDD net534 sky130_fd_sc_hd__dfxtp_1
+X_0882_ clknet_leaf_12_clk _0005_ VSS VSS VDD VDD net545 sky130_fd_sc_hd__dfxtp_1
+X_0883_ clknet_leaf_23_clk _0006_ VSS VSS VDD VDD net548 sky130_fd_sc_hd__dfxtp_1
+X_0884_ clknet_leaf_14_clk _0007_ VSS VSS VDD VDD net549 sky130_fd_sc_hd__dfxtp_1
+X_0885_ clknet_leaf_16_clk _0008_ VSS VSS VDD VDD net550 sky130_fd_sc_hd__dfxtp_1
+X_0886_ clknet_leaf_12_clk _0009_ VSS VSS VDD VDD net551 sky130_fd_sc_hd__dfxtp_1
+X_0887_ clknet_leaf_12_clk _0010_ VSS VSS VDD VDD net552 sky130_fd_sc_hd__dfxtp_1
+X_0888_ clknet_leaf_21_clk _0011_ VSS VSS VDD VDD net553 sky130_fd_sc_hd__dfxtp_1
+X_0889_ clknet_leaf_18_clk _0012_ VSS VSS VDD VDD net554 sky130_fd_sc_hd__dfxtp_1
+X_0890_ clknet_leaf_24_clk _0013_ VSS VSS VDD VDD net524 sky130_fd_sc_hd__dfxtp_1
+X_0891_ clknet_leaf_18_clk _0014_ VSS VSS VDD VDD net525 sky130_fd_sc_hd__dfxtp_1
+X_0892_ clknet_leaf_15_clk _0015_ VSS VSS VDD VDD net526 sky130_fd_sc_hd__dfxtp_1
+X_0893_ clknet_leaf_15_clk _0016_ VSS VSS VDD VDD net527 sky130_fd_sc_hd__dfxtp_1
+X_0894_ clknet_leaf_23_clk _0017_ VSS VSS VDD VDD net528 sky130_fd_sc_hd__dfxtp_1
+X_0895_ clknet_leaf_13_clk _0018_ VSS VSS VDD VDD net529 sky130_fd_sc_hd__dfxtp_1
+X_0896_ clknet_leaf_19_clk _0019_ VSS VSS VDD VDD net530 sky130_fd_sc_hd__dfxtp_1
+X_0897_ clknet_leaf_15_clk _0020_ VSS VSS VDD VDD net531 sky130_fd_sc_hd__dfxtp_1
+X_0898_ clknet_leaf_22_clk _0021_ VSS VSS VDD VDD net532 sky130_fd_sc_hd__dfxtp_1
+X_0899_ clknet_leaf_20_clk _0022_ VSS VSS VDD VDD net533 sky130_fd_sc_hd__dfxtp_1
+X_0900_ clknet_leaf_19_clk _0023_ VSS VSS VDD VDD net535 sky130_fd_sc_hd__dfxtp_1
+X_0901_ clknet_leaf_14_clk _0024_ VSS VSS VDD VDD net536 sky130_fd_sc_hd__dfxtp_1
+X_0902_ clknet_leaf_23_clk _0025_ VSS VSS VDD VDD net537 sky130_fd_sc_hd__dfxtp_1
+X_0903_ clknet_leaf_17_clk _0026_ VSS VSS VDD VDD net538 sky130_fd_sc_hd__dfxtp_1
+X_0904_ clknet_leaf_13_clk _0027_ VSS VSS VDD VDD net539 sky130_fd_sc_hd__dfxtp_1
+X_0905_ clknet_leaf_23_clk _0028_ VSS VSS VDD VDD net540 sky130_fd_sc_hd__dfxtp_1
+X_0906_ clknet_leaf_20_clk _0029_ VSS VSS VDD VDD net541 sky130_fd_sc_hd__dfxtp_1
+X_0907_ clknet_leaf_24_clk _0030_ VSS VSS VDD VDD net542 sky130_fd_sc_hd__dfxtp_1
+X_0908_ clknet_leaf_18_clk _0031_ VSS VSS VDD VDD net543 sky130_fd_sc_hd__dfxtp_1
+X_0909_ clknet_leaf_25_clk _0032_ VSS VSS VDD VDD net544 sky130_fd_sc_hd__dfxtp_1
+X_0910_ clknet_leaf_26_clk _0033_ VSS VSS VDD VDD net546 sky130_fd_sc_hd__dfxtp_1
+X_0911_ clknet_leaf_4_clk _0001_ VSS VSS VDD VDD net547 sky130_fd_sc_hd__dfxtp_1
+X_0912_ clknet_leaf_12_clk _0034_ VSS VSS VDD VDD net472 sky130_fd_sc_hd__dfxtp_1
+X_0913_ clknet_leaf_9_clk _0035_ VSS VSS VDD VDD net483 sky130_fd_sc_hd__dfxtp_1
+X_0914_ clknet_leaf_7_clk _0036_ VSS VSS VDD VDD net494 sky130_fd_sc_hd__dfxtp_1
+X_0915_ clknet_leaf_9_clk _0037_ VSS VSS VDD VDD net495 sky130_fd_sc_hd__dfxtp_1
+X_0916_ clknet_leaf_3_clk _0038_ VSS VSS VDD VDD net496 sky130_fd_sc_hd__dfxtp_1
+X_0917_ clknet_leaf_7_clk _0039_ VSS VSS VDD VDD net497 sky130_fd_sc_hd__dfxtp_1
+X_0918_ clknet_leaf_2_clk _0040_ VSS VSS VDD VDD net498 sky130_fd_sc_hd__dfxtp_1
+X_0919_ clknet_leaf_3_clk _0041_ VSS VSS VDD VDD net499 sky130_fd_sc_hd__dfxtp_1
+X_0920_ clknet_leaf_10_clk _0042_ VSS VSS VDD VDD net500 sky130_fd_sc_hd__dfxtp_1
+X_0921_ clknet_leaf_10_clk _0043_ VSS VSS VDD VDD net501 sky130_fd_sc_hd__dfxtp_1
+X_0922_ clknet_leaf_7_clk _0044_ VSS VSS VDD VDD net473 sky130_fd_sc_hd__dfxtp_1
+X_0923_ clknet_leaf_7_clk _0045_ VSS VSS VDD VDD net474 sky130_fd_sc_hd__dfxtp_1
+X_0924_ clknet_leaf_5_clk _0046_ VSS VSS VDD VDD net475 sky130_fd_sc_hd__dfxtp_1
+X_0925_ clknet_leaf_6_clk _0047_ VSS VSS VDD VDD net476 sky130_fd_sc_hd__dfxtp_1
+X_0926_ clknet_leaf_8_clk _0048_ VSS VSS VDD VDD net477 sky130_fd_sc_hd__dfxtp_1
+X_0927_ clknet_leaf_10_clk _0049_ VSS VSS VDD VDD net478 sky130_fd_sc_hd__dfxtp_1
+X_0928_ clknet_leaf_9_clk _0050_ VSS VSS VDD VDD net479 sky130_fd_sc_hd__dfxtp_1
+X_0929_ clknet_leaf_9_clk _0051_ VSS VSS VDD VDD net480 sky130_fd_sc_hd__dfxtp_1
+X_0930_ clknet_leaf_11_clk _0052_ VSS VSS VDD VDD net481 sky130_fd_sc_hd__dfxtp_1
+X_0931_ clknet_leaf_5_clk _0053_ VSS VSS VDD VDD net482 sky130_fd_sc_hd__dfxtp_1
+X_0932_ clknet_leaf_5_clk _0054_ VSS VSS VDD VDD net484 sky130_fd_sc_hd__dfxtp_1
+X_0933_ clknet_leaf_10_clk _0055_ VSS VSS VDD VDD net485 sky130_fd_sc_hd__dfxtp_1
+X_0934_ clknet_leaf_2_clk _0056_ VSS VSS VDD VDD net486 sky130_fd_sc_hd__dfxtp_1
+X_0935_ clknet_leaf_5_clk _0057_ VSS VSS VDD VDD net487 sky130_fd_sc_hd__dfxtp_1
+X_0936_ clknet_leaf_9_clk _0058_ VSS VSS VDD VDD net488 sky130_fd_sc_hd__dfxtp_1
+X_0937_ clknet_leaf_11_clk _0059_ VSS VSS VDD VDD net489 sky130_fd_sc_hd__dfxtp_1
+X_0938_ clknet_leaf_9_clk _0060_ VSS VSS VDD VDD net490 sky130_fd_sc_hd__dfxtp_1
+X_0939_ clknet_leaf_5_clk _0061_ VSS VSS VDD VDD net491 sky130_fd_sc_hd__dfxtp_1
+X_0940_ clknet_leaf_2_clk _0062_ VSS VSS VDD VDD net492 sky130_fd_sc_hd__dfxtp_1
+X_0941_ clknet_leaf_5_clk _0209_ VSS VSS VDD VDD net493 sky130_fd_sc_hd__dfxtp_1
+X_0942_ clknet_leaf_28_clk net22 _0210_ VSS VSS VDD VDD net575 sky130_fd_sc_hd__edfxtp_1
+X_0943_ clknet_leaf_22_clk net29 _0210_ VSS VSS VDD VDD net582 sky130_fd_sc_hd__edfxtp_1
+X_0944_ clknet_leaf_27_clk net30 _0210_ VSS VSS VDD VDD net583 sky130_fd_sc_hd__edfxtp_1
+X_0945_ clknet_leaf_28_clk net31 _0210_ VSS VSS VDD VDD net584 sky130_fd_sc_hd__edfxtp_1
+X_0946_ clknet_leaf_25_clk net32 _0210_ VSS VSS VDD VDD net585 sky130_fd_sc_hd__edfxtp_1
+X_0947_ clknet_leaf_28_clk net33 _0210_ VSS VSS VDD VDD net586 sky130_fd_sc_hd__edfxtp_1
+X_0948_ clknet_leaf_26_clk net34 _0210_ VSS VSS VDD VDD net587 sky130_fd_sc_hd__edfxtp_1
+X_0949_ clknet_leaf_27_clk net35 _0210_ VSS VSS VDD VDD net588 sky130_fd_sc_hd__edfxtp_1
+X_0950_ clknet_leaf_30_clk net36 _0210_ VSS VSS VDD VDD net589 sky130_fd_sc_hd__edfxtp_1
+X_0951_ clknet_leaf_28_clk net37 _0210_ VSS VSS VDD VDD net590 sky130_fd_sc_hd__edfxtp_1
+X_0952_ clknet_leaf_27_clk net23 _0210_ VSS VSS VDD VDD net576 sky130_fd_sc_hd__edfxtp_1
+X_0953_ clknet_leaf_28_clk net24 _0210_ VSS VSS VDD VDD net577 sky130_fd_sc_hd__edfxtp_1
+X_0954_ clknet_leaf_26_clk net25 _0210_ VSS VSS VDD VDD net578 sky130_fd_sc_hd__edfxtp_1
+X_0955_ clknet_leaf_27_clk net26 _0210_ VSS VSS VDD VDD net579 sky130_fd_sc_hd__edfxtp_1
+X_0956_ clknet_leaf_28_clk net27 _0210_ VSS VSS VDD VDD net580 sky130_fd_sc_hd__edfxtp_1
+X_0957_ clknet_leaf_26_clk net28 _0210_ VSS VSS VDD VDD net581 sky130_fd_sc_hd__edfxtp_1
+X_0958_ clknet_leaf_27_clk net38 _0210_ VSS VSS VDD VDD net591 sky130_fd_sc_hd__edfxtp_1
+X_0959_ clknet_leaf_27_clk net45 _0210_ VSS VSS VDD VDD net598 sky130_fd_sc_hd__edfxtp_1
+X_0960_ clknet_leaf_29_clk net46 _0210_ VSS VSS VDD VDD net599 sky130_fd_sc_hd__edfxtp_1
+X_0961_ clknet_leaf_22_clk net47 _0210_ VSS VSS VDD VDD net600 sky130_fd_sc_hd__edfxtp_1
+X_0962_ clknet_leaf_27_clk net48 _0210_ VSS VSS VDD VDD net601 sky130_fd_sc_hd__edfxtp_1
+X_0963_ clknet_leaf_22_clk net49 _0210_ VSS VSS VDD VDD net602 sky130_fd_sc_hd__edfxtp_1
+X_0964_ clknet_leaf_27_clk net50 _0210_ VSS VSS VDD VDD net603 sky130_fd_sc_hd__edfxtp_1
+X_0965_ clknet_leaf_28_clk net51 _0210_ VSS VSS VDD VDD net604 sky130_fd_sc_hd__edfxtp_1
+X_0966_ clknet_leaf_29_clk net52 _0210_ VSS VSS VDD VDD net605 sky130_fd_sc_hd__edfxtp_1
+X_0967_ clknet_leaf_29_clk net53 _0210_ VSS VSS VDD VDD net606 sky130_fd_sc_hd__edfxtp_1
+X_0968_ clknet_leaf_28_clk net39 _0210_ VSS VSS VDD VDD net592 sky130_fd_sc_hd__edfxtp_1
+X_0969_ clknet_leaf_20_clk net40 _0210_ VSS VSS VDD VDD net593 sky130_fd_sc_hd__edfxtp_1
+X_0970_ clknet_leaf_26_clk net41 _0210_ VSS VSS VDD VDD net594 sky130_fd_sc_hd__edfxtp_1
+X_0971_ clknet_leaf_29_clk net42 _0210_ VSS VSS VDD VDD net595 sky130_fd_sc_hd__edfxtp_1
+X_0972_ clknet_leaf_29_clk net43 _0210_ VSS VSS VDD VDD net596 sky130_fd_sc_hd__edfxtp_1
+X_0973_ clknet_leaf_31_clk net44 _0210_ VSS VSS VDD VDD net597 sky130_fd_sc_hd__edfxtp_1
+X_0974_ clknet_leaf_3_clk _0063_ VSS VSS VDD VDD net571 sky130_fd_sc_hd__dfxtp_1
+X_0975_ clknet_leaf_10_clk _0064_ VSS VSS VDD VDD net572 sky130_fd_sc_hd__dfxtp_1
+X_0976_ clknet_leaf_13_clk _0065_ VSS VSS VDD VDD net573 sky130_fd_sc_hd__dfxtp_1
+X_0977_ clknet_leaf_5_clk _0000_ VSS VSS VDD VDD net574 sky130_fd_sc_hd__dfxtp_1
+X_0978_ clknet_leaf_13_clk _0208_ VSS VSS VDD VDD net502 sky130_fd_sc_hd__dfxtp_1
+X_0979_ clknet_leaf_29_clk net2 _0210_ VSS VSS VDD VDD net503 sky130_fd_sc_hd__edfxtp_1
+X_0980_ clknet_leaf_29_clk net3 _0210_ VSS VSS VDD VDD net504 sky130_fd_sc_hd__edfxtp_1
+X_0981_ clknet_leaf_26_clk net4 _0210_ VSS VSS VDD VDD net505 sky130_fd_sc_hd__edfxtp_1
+X_0982_ clknet_leaf_30_clk net5 _0210_ VSS VSS VDD VDD net506 sky130_fd_sc_hd__edfxtp_1
+X_0983_ clknet_leaf_30_clk net6 _0210_ VSS VSS VDD VDD net507 sky130_fd_sc_hd__edfxtp_1
+X_0984_ clknet_leaf_28_clk net13 _0210_ VSS VSS VDD VDD net514 sky130_fd_sc_hd__edfxtp_1
+X_0985_ clknet_leaf_27_clk net14 _0210_ VSS VSS VDD VDD net515 sky130_fd_sc_hd__edfxtp_1
+X_0986_ clknet_leaf_28_clk net15 _0210_ VSS VSS VDD VDD net516 sky130_fd_sc_hd__edfxtp_1
+X_0987_ clknet_leaf_31_clk net16 _0210_ VSS VSS VDD VDD net517 sky130_fd_sc_hd__edfxtp_1
+X_0988_ clknet_leaf_29_clk net17 _0210_ VSS VSS VDD VDD net518 sky130_fd_sc_hd__edfxtp_1
+X_0989_ clknet_leaf_30_clk net18 _0210_ VSS VSS VDD VDD net519 sky130_fd_sc_hd__edfxtp_1
+X_0990_ clknet_leaf_31_clk net19 _0210_ VSS VSS VDD VDD net520 sky130_fd_sc_hd__edfxtp_1
+X_0991_ clknet_leaf_29_clk net20 _0210_ VSS VSS VDD VDD net521 sky130_fd_sc_hd__edfxtp_1
+X_0992_ clknet_leaf_29_clk net21 _0210_ VSS VSS VDD VDD net522 sky130_fd_sc_hd__edfxtp_1
+X_0993_ clknet_leaf_30_clk net7 _0210_ VSS VSS VDD VDD net508 sky130_fd_sc_hd__edfxtp_1
+X_0994_ clknet_leaf_21_clk net8 _0210_ VSS VSS VDD VDD net509 sky130_fd_sc_hd__edfxtp_1
+X_0995_ clknet_leaf_30_clk net9 _0210_ VSS VSS VDD VDD net510 sky130_fd_sc_hd__edfxtp_1
+X_0996_ clknet_leaf_27_clk net10 _0210_ VSS VSS VDD VDD net511 sky130_fd_sc_hd__edfxtp_1
+X_0997_ clknet_leaf_22_clk net11 _0210_ VSS VSS VDD VDD net512 sky130_fd_sc_hd__edfxtp_1
+X_0998_ clknet_leaf_30_clk net12 _0210_ VSS VSS VDD VDD net513 sky130_fd_sc_hd__edfxtp_1
+X_0999_ clknet_leaf_24_clk _0071_ VSS VSS VDD VDD net400 sky130_fd_sc_hd__dfxtp_1
+X_1000_ clknet_leaf_35_clk net454 _0211_ VSS VSS VDD VDD net339 sky130_fd_sc_hd__edfxtp_1
+X_1001_ clknet_leaf_35_clk net461 _0211_ VSS VSS VDD VDD net346 sky130_fd_sc_hd__edfxtp_1
+X_1002_ clknet_leaf_35_clk net462 _0211_ VSS VSS VDD VDD net347 sky130_fd_sc_hd__edfxtp_1
+X_1003_ clknet_leaf_35_clk net463 _0211_ VSS VSS VDD VDD net348 sky130_fd_sc_hd__edfxtp_1
+X_1004_ clknet_leaf_37_clk net464 _0211_ VSS VSS VDD VDD net349 sky130_fd_sc_hd__edfxtp_1
+X_1005_ clknet_leaf_37_clk net465 _0211_ VSS VSS VDD VDD net350 sky130_fd_sc_hd__edfxtp_1
+X_1006_ clknet_leaf_37_clk net466 _0211_ VSS VSS VDD VDD net351 sky130_fd_sc_hd__edfxtp_1
+X_1007_ clknet_leaf_32_clk net467 _0211_ VSS VSS VDD VDD net352 sky130_fd_sc_hd__edfxtp_1
+X_1008_ clknet_leaf_32_clk net468 _0211_ VSS VSS VDD VDD net353 sky130_fd_sc_hd__edfxtp_1
+X_1009_ clknet_leaf_38_clk net469 _0211_ VSS VSS VDD VDD net354 sky130_fd_sc_hd__edfxtp_1
+X_1010_ clknet_leaf_37_clk net455 _0211_ VSS VSS VDD VDD net340 sky130_fd_sc_hd__edfxtp_1
+X_1011_ clknet_leaf_34_clk net456 _0211_ VSS VSS VDD VDD net341 sky130_fd_sc_hd__edfxtp_1
+X_1012_ clknet_leaf_37_clk net457 _0211_ VSS VSS VDD VDD net342 sky130_fd_sc_hd__edfxtp_1
+X_1013_ clknet_leaf_35_clk net458 _0211_ VSS VSS VDD VDD net343 sky130_fd_sc_hd__edfxtp_1
+X_1014_ clknet_leaf_34_clk net459 _0211_ VSS VSS VDD VDD net344 sky130_fd_sc_hd__edfxtp_1
+X_1015_ clknet_leaf_32_clk net460 _0211_ VSS VSS VDD VDD net345 sky130_fd_sc_hd__edfxtp_1
+X_1016_ clknet_leaf_4_clk _0072_ VSS VSS VDD VDD net307 sky130_fd_sc_hd__dfxtp_1
+X_1017_ clknet_leaf_4_clk _0073_ VSS VSS VDD VDD net318 sky130_fd_sc_hd__dfxtp_1
+X_1018_ clknet_leaf_12_clk _0074_ VSS VSS VDD VDD net329 sky130_fd_sc_hd__dfxtp_1
+X_1019_ clknet_leaf_23_clk _0075_ VSS VSS VDD VDD net332 sky130_fd_sc_hd__dfxtp_1
+X_1020_ clknet_leaf_4_clk _0076_ VSS VSS VDD VDD net333 sky130_fd_sc_hd__dfxtp_1
+X_1021_ clknet_leaf_16_clk _0077_ VSS VSS VDD VDD net334 sky130_fd_sc_hd__dfxtp_1
+X_1022_ clknet_leaf_13_clk _0078_ VSS VSS VDD VDD net335 sky130_fd_sc_hd__dfxtp_1
+X_1023_ clknet_leaf_12_clk _0079_ VSS VSS VDD VDD net336 sky130_fd_sc_hd__dfxtp_1
+X_1024_ clknet_leaf_21_clk _0080_ VSS VSS VDD VDD net337 sky130_fd_sc_hd__dfxtp_1
+X_1025_ clknet_leaf_20_clk _0081_ VSS VSS VDD VDD net338 sky130_fd_sc_hd__dfxtp_1
+X_1026_ clknet_leaf_15_clk _0082_ VSS VSS VDD VDD net308 sky130_fd_sc_hd__dfxtp_1
+X_1027_ clknet_leaf_17_clk _0083_ VSS VSS VDD VDD net309 sky130_fd_sc_hd__dfxtp_1
+X_1028_ clknet_leaf_15_clk _0084_ VSS VSS VDD VDD net310 sky130_fd_sc_hd__dfxtp_1
+X_1029_ clknet_leaf_15_clk _0085_ VSS VSS VDD VDD net311 sky130_fd_sc_hd__dfxtp_1
+X_1030_ clknet_leaf_23_clk _0086_ VSS VSS VDD VDD net312 sky130_fd_sc_hd__dfxtp_1
+X_1031_ clknet_leaf_13_clk _0087_ VSS VSS VDD VDD net313 sky130_fd_sc_hd__dfxtp_1
+X_1032_ clknet_leaf_18_clk _0088_ VSS VSS VDD VDD net314 sky130_fd_sc_hd__dfxtp_1
+X_1033_ clknet_leaf_15_clk _0089_ VSS VSS VDD VDD net315 sky130_fd_sc_hd__dfxtp_1
+X_1034_ clknet_leaf_22_clk _0090_ VSS VSS VDD VDD net316 sky130_fd_sc_hd__dfxtp_1
+X_1035_ clknet_leaf_19_clk _0091_ VSS VSS VDD VDD net317 sky130_fd_sc_hd__dfxtp_1
+X_1036_ clknet_leaf_19_clk _0092_ VSS VSS VDD VDD net319 sky130_fd_sc_hd__dfxtp_1
+X_1037_ clknet_leaf_14_clk _0093_ VSS VSS VDD VDD net320 sky130_fd_sc_hd__dfxtp_1
+X_1038_ clknet_leaf_23_clk _0094_ VSS VSS VDD VDD net321 sky130_fd_sc_hd__dfxtp_1
+X_1039_ clknet_leaf_17_clk _0095_ VSS VSS VDD VDD net322 sky130_fd_sc_hd__dfxtp_1
+X_1040_ clknet_leaf_13_clk _0096_ VSS VSS VDD VDD net323 sky130_fd_sc_hd__dfxtp_1
+X_1041_ clknet_leaf_23_clk _0097_ VSS VSS VDD VDD net324 sky130_fd_sc_hd__dfxtp_1
+X_1042_ clknet_leaf_20_clk _0098_ VSS VSS VDD VDD net325 sky130_fd_sc_hd__dfxtp_1
+X_1043_ clknet_leaf_24_clk _0099_ VSS VSS VDD VDD net326 sky130_fd_sc_hd__dfxtp_1
+X_1044_ clknet_leaf_18_clk _0100_ VSS VSS VDD VDD net327 sky130_fd_sc_hd__dfxtp_1
+X_1045_ clknet_leaf_25_clk _0101_ VSS VSS VDD VDD net328 sky130_fd_sc_hd__dfxtp_1
+X_1046_ clknet_leaf_25_clk _0102_ VSS VSS VDD VDD net330 sky130_fd_sc_hd__dfxtp_1
+X_1047_ clknet_leaf_4_clk _0070_ VSS VSS VDD VDD net331 sky130_fd_sc_hd__dfxtp_1
+X_1048_ clknet_leaf_17_clk _0069_ VSS VSS VDD VDD net355 sky130_fd_sc_hd__dfxtp_1
+X_1049_ clknet_leaf_10_clk _0103_ VSS VSS VDD VDD net240 sky130_fd_sc_hd__dfxtp_1
+X_1050_ clknet_leaf_9_clk _0104_ VSS VSS VDD VDD net251 sky130_fd_sc_hd__dfxtp_1
+X_1051_ clknet_leaf_6_clk _0105_ VSS VSS VDD VDD net262 sky130_fd_sc_hd__dfxtp_1
+X_1052_ clknet_leaf_8_clk _0106_ VSS VSS VDD VDD net263 sky130_fd_sc_hd__dfxtp_1
+X_1053_ clknet_leaf_2_clk _0107_ VSS VSS VDD VDD net264 sky130_fd_sc_hd__dfxtp_1
+X_1054_ clknet_leaf_7_clk _0108_ VSS VSS VDD VDD net265 sky130_fd_sc_hd__dfxtp_1
+X_1055_ clknet_leaf_2_clk _0109_ VSS VSS VDD VDD net266 sky130_fd_sc_hd__dfxtp_1
+X_1056_ clknet_leaf_2_clk _0110_ VSS VSS VDD VDD net267 sky130_fd_sc_hd__dfxtp_1
+X_1057_ clknet_leaf_10_clk _0111_ VSS VSS VDD VDD net268 sky130_fd_sc_hd__dfxtp_1
+X_1058_ clknet_leaf_7_clk _0112_ VSS VSS VDD VDD net269 sky130_fd_sc_hd__dfxtp_1
+X_1059_ clknet_leaf_7_clk _0113_ VSS VSS VDD VDD net241 sky130_fd_sc_hd__dfxtp_1
+X_1060_ clknet_leaf_8_clk _0114_ VSS VSS VDD VDD net242 sky130_fd_sc_hd__dfxtp_1
+X_1061_ clknet_leaf_6_clk _0115_ VSS VSS VDD VDD net243 sky130_fd_sc_hd__dfxtp_1
+X_1062_ clknet_leaf_6_clk _0116_ VSS VSS VDD VDD net244 sky130_fd_sc_hd__dfxtp_1
+X_1063_ clknet_leaf_8_clk _0117_ VSS VSS VDD VDD net245 sky130_fd_sc_hd__dfxtp_1
+X_1064_ clknet_leaf_9_clk _0118_ VSS VSS VDD VDD net246 sky130_fd_sc_hd__dfxtp_1
+X_1065_ clknet_leaf_8_clk _0119_ VSS VSS VDD VDD net247 sky130_fd_sc_hd__dfxtp_1
+X_1066_ clknet_leaf_9_clk _0120_ VSS VSS VDD VDD net248 sky130_fd_sc_hd__dfxtp_1
+X_1067_ clknet_leaf_11_clk _0121_ VSS VSS VDD VDD net249 sky130_fd_sc_hd__dfxtp_1
+X_1068_ clknet_leaf_7_clk _0122_ VSS VSS VDD VDD net250 sky130_fd_sc_hd__dfxtp_1
+X_1069_ clknet_leaf_7_clk _0123_ VSS VSS VDD VDD net252 sky130_fd_sc_hd__dfxtp_1
+X_1070_ clknet_leaf_9_clk _0124_ VSS VSS VDD VDD net253 sky130_fd_sc_hd__dfxtp_1
+X_1071_ clknet_leaf_2_clk _0125_ VSS VSS VDD VDD net254 sky130_fd_sc_hd__dfxtp_1
+X_1072_ clknet_leaf_6_clk _0126_ VSS VSS VDD VDD net255 sky130_fd_sc_hd__dfxtp_1
+X_1073_ clknet_leaf_8_clk _0127_ VSS VSS VDD VDD net256 sky130_fd_sc_hd__dfxtp_1
+X_1074_ clknet_leaf_11_clk _0128_ VSS VSS VDD VDD net257 sky130_fd_sc_hd__dfxtp_1
+X_1075_ clknet_leaf_8_clk _0129_ VSS VSS VDD VDD net258 sky130_fd_sc_hd__dfxtp_1
+X_1076_ clknet_leaf_5_clk _0130_ VSS VSS VDD VDD net259 sky130_fd_sc_hd__dfxtp_1
+X_1077_ clknet_leaf_2_clk _0131_ VSS VSS VDD VDD net260 sky130_fd_sc_hd__dfxtp_1
+X_1078_ clknet_leaf_5_clk _0067_ VSS VSS VDD VDD net261 sky130_fd_sc_hd__dfxtp_1
+X_1079_ clknet_leaf_42_clk net86 net678 VSS VSS VDD VDD net291 sky130_fd_sc_hd__edfxtp_1
+X_1080_ clknet_leaf_1_clk net93 net678 VSS VSS VDD VDD net298 sky130_fd_sc_hd__edfxtp_1
+X_1081_ clknet_leaf_1_clk net94 net678 VSS VSS VDD VDD net299 sky130_fd_sc_hd__edfxtp_1
+X_1082_ clknet_leaf_42_clk net95 net678 VSS VSS VDD VDD net300 sky130_fd_sc_hd__edfxtp_1
+X_1083_ clknet_leaf_1_clk net96 net678 VSS VSS VDD VDD net301 sky130_fd_sc_hd__edfxtp_1
+X_1084_ clknet_leaf_6_clk net97 net678 VSS VSS VDD VDD net302 sky130_fd_sc_hd__edfxtp_1
+X_1085_ clknet_leaf_41_clk net98 net678 VSS VSS VDD VDD net303 sky130_fd_sc_hd__edfxtp_1
+X_1086_ clknet_leaf_41_clk net99 net678 VSS VSS VDD VDD net304 sky130_fd_sc_hd__edfxtp_1
+X_1087_ clknet_leaf_38_clk net100 net678 VSS VSS VDD VDD net305 sky130_fd_sc_hd__edfxtp_1
+X_1088_ clknet_leaf_1_clk net101 net678 VSS VSS VDD VDD net306 sky130_fd_sc_hd__edfxtp_1
+X_1089_ clknet_leaf_41_clk net87 net678 VSS VSS VDD VDD net292 sky130_fd_sc_hd__edfxtp_1
+X_1090_ clknet_leaf_0_clk net88 net678 VSS VSS VDD VDD net293 sky130_fd_sc_hd__edfxtp_1
+X_1091_ clknet_leaf_40_clk net89 net678 VSS VSS VDD VDD net294 sky130_fd_sc_hd__edfxtp_1
+X_1092_ clknet_leaf_41_clk net90 net678 VSS VSS VDD VDD net295 sky130_fd_sc_hd__edfxtp_1
+X_1093_ clknet_leaf_41_clk net91 net678 VSS VSS VDD VDD net296 sky130_fd_sc_hd__edfxtp_1
+X_1094_ clknet_leaf_41_clk net92 net678 VSS VSS VDD VDD net297 sky130_fd_sc_hd__edfxtp_1
+X_1095_ clknet_leaf_42_clk net110 net678 VSS VSS VDD VDD net364 sky130_fd_sc_hd__edfxtp_1
+X_1096_ clknet_leaf_41_clk net117 net678 VSS VSS VDD VDD net371 sky130_fd_sc_hd__edfxtp_1
+X_1097_ clknet_leaf_42_clk net118 net678 VSS VSS VDD VDD net372 sky130_fd_sc_hd__edfxtp_1
+X_1098_ clknet_leaf_40_clk net119 net678 VSS VSS VDD VDD net373 sky130_fd_sc_hd__edfxtp_1
+X_1099_ clknet_leaf_40_clk net120 net678 VSS VSS VDD VDD net374 sky130_fd_sc_hd__edfxtp_1
+X_1100_ clknet_leaf_0_clk net121 net678 VSS VSS VDD VDD net375 sky130_fd_sc_hd__edfxtp_1
+X_1101_ clknet_leaf_41_clk net122 net678 VSS VSS VDD VDD net376 sky130_fd_sc_hd__edfxtp_1
+X_1102_ clknet_leaf_0_clk net123 net678 VSS VSS VDD VDD net377 sky130_fd_sc_hd__edfxtp_1
+X_1103_ clknet_leaf_7_clk net124 net678 VSS VSS VDD VDD net378 sky130_fd_sc_hd__edfxtp_1
+X_1104_ clknet_leaf_40_clk net125 net678 VSS VSS VDD VDD net379 sky130_fd_sc_hd__edfxtp_1
+X_1105_ clknet_leaf_39_clk net111 net678 VSS VSS VDD VDD net365 sky130_fd_sc_hd__edfxtp_1
+X_1106_ clknet_leaf_0_clk net112 net678 VSS VSS VDD VDD net366 sky130_fd_sc_hd__edfxtp_1
+X_1107_ clknet_leaf_6_clk net113 net678 VSS VSS VDD VDD net367 sky130_fd_sc_hd__edfxtp_1
+X_1108_ clknet_leaf_0_clk net114 net678 VSS VSS VDD VDD net368 sky130_fd_sc_hd__edfxtp_1
+X_1109_ clknet_leaf_40_clk net115 net678 VSS VSS VDD VDD net369 sky130_fd_sc_hd__edfxtp_1
+X_1110_ clknet_leaf_39_clk net116 net678 VSS VSS VDD VDD net370 sky130_fd_sc_hd__edfxtp_1
+X_1111_ clknet_leaf_1_clk net130 net678 VSS VSS VDD VDD net384 sky130_fd_sc_hd__edfxtp_1
+X_1112_ clknet_leaf_41_clk net137 net678 VSS VSS VDD VDD net391 sky130_fd_sc_hd__edfxtp_1
+X_1113_ clknet_leaf_0_clk net138 net678 VSS VSS VDD VDD net392 sky130_fd_sc_hd__edfxtp_1
+X_1114_ clknet_leaf_0_clk net139 net678 VSS VSS VDD VDD net393 sky130_fd_sc_hd__edfxtp_1
+X_1115_ clknet_leaf_1_clk net140 net678 VSS VSS VDD VDD net394 sky130_fd_sc_hd__edfxtp_1
+X_1116_ clknet_leaf_1_clk net141 net678 VSS VSS VDD VDD net395 sky130_fd_sc_hd__edfxtp_1
+X_1117_ clknet_leaf_1_clk net142 net678 VSS VSS VDD VDD net396 sky130_fd_sc_hd__edfxtp_1
+X_1118_ clknet_leaf_0_clk net143 net678 VSS VSS VDD VDD net397 sky130_fd_sc_hd__edfxtp_1
+X_1119_ clknet_leaf_41_clk net144 net678 VSS VSS VDD VDD net398 sky130_fd_sc_hd__edfxtp_1
+X_1120_ clknet_leaf_6_clk net145 net678 VSS VSS VDD VDD net399 sky130_fd_sc_hd__edfxtp_1
+X_1121_ clknet_leaf_42_clk net131 net678 VSS VSS VDD VDD net385 sky130_fd_sc_hd__edfxtp_1
+X_1122_ clknet_leaf_40_clk net132 net678 VSS VSS VDD VDD net386 sky130_fd_sc_hd__edfxtp_1
+X_1123_ clknet_leaf_6_clk net133 net678 VSS VSS VDD VDD net387 sky130_fd_sc_hd__edfxtp_1
+X_1124_ clknet_leaf_41_clk net134 net678 VSS VSS VDD VDD net388 sky130_fd_sc_hd__edfxtp_1
+X_1125_ clknet_leaf_1_clk net135 net678 VSS VSS VDD VDD net389 sky130_fd_sc_hd__edfxtp_1
+X_1126_ clknet_leaf_40_clk net136 net678 VSS VSS VDD VDD net390 sky130_fd_sc_hd__edfxtp_1
+X_1127_ clknet_leaf_1_clk net106 net678 VSS VSS VDD VDD net360 sky130_fd_sc_hd__edfxtp_1
+X_1128_ clknet_leaf_40_clk net107 net678 VSS VSS VDD VDD net361 sky130_fd_sc_hd__edfxtp_1
+X_1129_ clknet_leaf_42_clk net108 net678 VSS VSS VDD VDD net362 sky130_fd_sc_hd__edfxtp_1
+X_1130_ clknet_leaf_6_clk net109 net678 VSS VSS VDD VDD net363 sky130_fd_sc_hd__edfxtp_1
+X_1131_ clknet_leaf_1_clk net126 net678 VSS VSS VDD VDD net380 sky130_fd_sc_hd__edfxtp_1
+X_1132_ clknet_leaf_41_clk net127 net678 VSS VSS VDD VDD net381 sky130_fd_sc_hd__edfxtp_1
+X_1133_ clknet_leaf_40_clk net128 net678 VSS VSS VDD VDD net382 sky130_fd_sc_hd__edfxtp_1
+X_1134_ clknet_leaf_42_clk net129 net678 VSS VSS VDD VDD net383 sky130_fd_sc_hd__edfxtp_1
+X_1135_ clknet_leaf_3_clk _0132_ VSS VSS VDD VDD net356 sky130_fd_sc_hd__dfxtp_1
+X_1136_ clknet_leaf_10_clk _0133_ VSS VSS VDD VDD net357 sky130_fd_sc_hd__dfxtp_1
+X_1137_ clknet_leaf_13_clk _0134_ VSS VSS VDD VDD net358 sky130_fd_sc_hd__dfxtp_1
+X_1138_ clknet_leaf_5_clk _0068_ VSS VSS VDD VDD net359 sky130_fd_sc_hd__dfxtp_1
+X_1139_ clknet_leaf_17_clk _0066_ VSS VSS VDD VDD net270 sky130_fd_sc_hd__dfxtp_1
+X_1140_ clknet_leaf_39_clk net402 net678 VSS VSS VDD VDD net271 sky130_fd_sc_hd__edfxtp_1
+X_1141_ clknet_leaf_8_clk net403 net678 VSS VSS VDD VDD net272 sky130_fd_sc_hd__edfxtp_1
+X_1142_ clknet_leaf_36_clk net404 net678 VSS VSS VDD VDD net273 sky130_fd_sc_hd__edfxtp_1
+X_1143_ clknet_leaf_3_clk net405 net678 VSS VSS VDD VDD net274 sky130_fd_sc_hd__edfxtp_1
+X_1144_ clknet_leaf_36_clk net406 net678 VSS VSS VDD VDD net275 sky130_fd_sc_hd__edfxtp_1
+X_1145_ clknet_leaf_36_clk net413 net678 VSS VSS VDD VDD net282 sky130_fd_sc_hd__edfxtp_1
+X_1146_ clknet_leaf_39_clk net414 net678 VSS VSS VDD VDD net283 sky130_fd_sc_hd__edfxtp_1
+X_1147_ clknet_leaf_36_clk net415 net678 VSS VSS VDD VDD net284 sky130_fd_sc_hd__edfxtp_1
+X_1148_ clknet_leaf_38_clk net416 net678 VSS VSS VDD VDD net285 sky130_fd_sc_hd__edfxtp_1
+X_1149_ clknet_leaf_39_clk net417 net678 VSS VSS VDD VDD net286 sky130_fd_sc_hd__edfxtp_1
+X_1150_ clknet_leaf_7_clk net418 net678 VSS VSS VDD VDD net287 sky130_fd_sc_hd__edfxtp_1
+X_1151_ clknet_leaf_3_clk net419 net678 VSS VSS VDD VDD net288 sky130_fd_sc_hd__edfxtp_1
+X_1152_ clknet_leaf_39_clk net420 net678 VSS VSS VDD VDD net289 sky130_fd_sc_hd__edfxtp_1
+X_1153_ clknet_leaf_38_clk net421 net678 VSS VSS VDD VDD net290 sky130_fd_sc_hd__edfxtp_1
+X_1154_ clknet_leaf_38_clk net407 net678 VSS VSS VDD VDD net276 sky130_fd_sc_hd__edfxtp_1
+X_1155_ clknet_leaf_3_clk net408 net678 VSS VSS VDD VDD net277 sky130_fd_sc_hd__edfxtp_1
+X_1156_ clknet_leaf_39_clk net409 net678 VSS VSS VDD VDD net278 sky130_fd_sc_hd__edfxtp_1
+X_1157_ clknet_leaf_38_clk net410 net678 VSS VSS VDD VDD net279 sky130_fd_sc_hd__edfxtp_1
+X_1158_ clknet_leaf_38_clk net411 net678 VSS VSS VDD VDD net280 sky130_fd_sc_hd__edfxtp_1
+X_1159_ clknet_leaf_8_clk net412 net678 VSS VSS VDD VDD net281 sky130_fd_sc_hd__edfxtp_1
+X_1160_ clknet_leaf_24_clk _0137_ VSS VSS VDD VDD net471 sky130_fd_sc_hd__dfxtp_1
+X_1161_ clknet_leaf_35_clk net201 _0212_ VSS VSS VDD VDD net454 sky130_fd_sc_hd__edfxtp_1
+X_1162_ clknet_leaf_35_clk net208 _0212_ VSS VSS VDD VDD net461 sky130_fd_sc_hd__edfxtp_1
+X_1163_ clknet_leaf_35_clk net209 _0212_ VSS VSS VDD VDD net462 sky130_fd_sc_hd__edfxtp_1
+X_1164_ clknet_leaf_35_clk net210 _0212_ VSS VSS VDD VDD net463 sky130_fd_sc_hd__edfxtp_1
+X_1165_ clknet_leaf_38_clk net211 _0212_ VSS VSS VDD VDD net464 sky130_fd_sc_hd__edfxtp_1
+X_1166_ clknet_leaf_37_clk net212 _0212_ VSS VSS VDD VDD net465 sky130_fd_sc_hd__edfxtp_1
+X_1167_ clknet_leaf_36_clk net213 _0212_ VSS VSS VDD VDD net466 sky130_fd_sc_hd__edfxtp_1
+X_1168_ clknet_leaf_37_clk net214 _0212_ VSS VSS VDD VDD net467 sky130_fd_sc_hd__edfxtp_1
+X_1169_ clknet_leaf_37_clk net215 _0212_ VSS VSS VDD VDD net468 sky130_fd_sc_hd__edfxtp_1
+X_1170_ clknet_leaf_38_clk net216 _0212_ VSS VSS VDD VDD net469 sky130_fd_sc_hd__edfxtp_1
+X_1171_ clknet_leaf_36_clk net202 _0212_ VSS VSS VDD VDD net455 sky130_fd_sc_hd__edfxtp_1
+X_1172_ clknet_leaf_37_clk net203 _0212_ VSS VSS VDD VDD net456 sky130_fd_sc_hd__edfxtp_1
+X_1173_ clknet_leaf_36_clk net204 _0212_ VSS VSS VDD VDD net457 sky130_fd_sc_hd__edfxtp_1
+X_1174_ clknet_leaf_36_clk net205 _0212_ VSS VSS VDD VDD net458 sky130_fd_sc_hd__edfxtp_1
+X_1175_ clknet_leaf_36_clk net206 _0212_ VSS VSS VDD VDD net459 sky130_fd_sc_hd__edfxtp_1
+X_1176_ clknet_leaf_37_clk net207 _0212_ VSS VSS VDD VDD net460 sky130_fd_sc_hd__edfxtp_1
+X_1177_ clknet_leaf_4_clk _0139_ VSS VSS VDD VDD net422 sky130_fd_sc_hd__dfxtp_1
+X_1178_ clknet_leaf_4_clk _0140_ VSS VSS VDD VDD net433 sky130_fd_sc_hd__dfxtp_1
+X_1179_ clknet_leaf_12_clk _0141_ VSS VSS VDD VDD net444 sky130_fd_sc_hd__dfxtp_1
+X_1180_ clknet_leaf_21_clk _0142_ VSS VSS VDD VDD net447 sky130_fd_sc_hd__dfxtp_1
+X_1181_ clknet_leaf_4_clk _0143_ VSS VSS VDD VDD net448 sky130_fd_sc_hd__dfxtp_1
+X_1182_ clknet_leaf_16_clk _0144_ VSS VSS VDD VDD net449 sky130_fd_sc_hd__dfxtp_1
+X_1183_ clknet_leaf_12_clk _0145_ VSS VSS VDD VDD net450 sky130_fd_sc_hd__dfxtp_1
+X_1184_ clknet_leaf_11_clk _0146_ VSS VSS VDD VDD net451 sky130_fd_sc_hd__dfxtp_1
+X_1185_ clknet_leaf_21_clk _0147_ VSS VSS VDD VDD net452 sky130_fd_sc_hd__dfxtp_1
+X_1186_ clknet_leaf_20_clk _0148_ VSS VSS VDD VDD net453 sky130_fd_sc_hd__dfxtp_1
+X_1187_ clknet_leaf_14_clk _0149_ VSS VSS VDD VDD net423 sky130_fd_sc_hd__dfxtp_1
+X_1188_ clknet_leaf_17_clk _0150_ VSS VSS VDD VDD net424 sky130_fd_sc_hd__dfxtp_1
+X_1189_ clknet_leaf_16_clk _0151_ VSS VSS VDD VDD net425 sky130_fd_sc_hd__dfxtp_1
+X_1190_ clknet_leaf_16_clk _0152_ VSS VSS VDD VDD net426 sky130_fd_sc_hd__dfxtp_1
+X_1191_ clknet_leaf_23_clk _0153_ VSS VSS VDD VDD net427 sky130_fd_sc_hd__dfxtp_1
+X_1192_ clknet_leaf_13_clk _0154_ VSS VSS VDD VDD net428 sky130_fd_sc_hd__dfxtp_1
+X_1193_ clknet_leaf_18_clk _0155_ VSS VSS VDD VDD net429 sky130_fd_sc_hd__dfxtp_1
+X_1194_ clknet_leaf_17_clk _0156_ VSS VSS VDD VDD net430 sky130_fd_sc_hd__dfxtp_1
+X_1195_ clknet_leaf_21_clk _0157_ VSS VSS VDD VDD net431 sky130_fd_sc_hd__dfxtp_1
+X_1196_ clknet_leaf_19_clk _0158_ VSS VSS VDD VDD net432 sky130_fd_sc_hd__dfxtp_1
+X_1197_ clknet_leaf_19_clk _0159_ VSS VSS VDD VDD net434 sky130_fd_sc_hd__dfxtp_1
+X_1198_ clknet_leaf_14_clk _0160_ VSS VSS VDD VDD net435 sky130_fd_sc_hd__dfxtp_1
+X_1199_ clknet_leaf_15_clk _0161_ VSS VSS VDD VDD net436 sky130_fd_sc_hd__dfxtp_1
+X_1200_ clknet_leaf_17_clk _0162_ VSS VSS VDD VDD net437 sky130_fd_sc_hd__dfxtp_1
+X_1201_ clknet_leaf_12_clk _0163_ VSS VSS VDD VDD net438 sky130_fd_sc_hd__dfxtp_1
+X_1202_ clknet_leaf_20_clk _0164_ VSS VSS VDD VDD net439 sky130_fd_sc_hd__dfxtp_1
+X_1203_ clknet_leaf_19_clk _0165_ VSS VSS VDD VDD net440 sky130_fd_sc_hd__dfxtp_1
+X_1204_ clknet_leaf_24_clk _0166_ VSS VSS VDD VDD net441 sky130_fd_sc_hd__dfxtp_1
+X_1205_ clknet_leaf_18_clk _0167_ VSS VSS VDD VDD net442 sky130_fd_sc_hd__dfxtp_1
+X_1206_ clknet_leaf_22_clk _0168_ VSS VSS VDD VDD net443 sky130_fd_sc_hd__dfxtp_1
+X_1207_ clknet_leaf_22_clk _0169_ VSS VSS VDD VDD net445 sky130_fd_sc_hd__dfxtp_1
+X_1208_ clknet_leaf_4_clk _0136_ VSS VSS VDD VDD net446 sky130_fd_sc_hd__dfxtp_1
+X_1209_ clknet_leaf_17_clk _0135_ VSS VSS VDD VDD net470 sky130_fd_sc_hd__dfxtp_1
+X_1210_ clknet_leaf_16_clk _0138_ VSS VSS VDD VDD net401 sky130_fd_sc_hd__dfxtp_1
+X_1211_ clknet_leaf_36_clk net149 _0212_ VSS VSS VDD VDD net402 sky130_fd_sc_hd__edfxtp_1
+X_1212_ clknet_leaf_8_clk net150 _0212_ VSS VSS VDD VDD net403 sky130_fd_sc_hd__edfxtp_1
+X_1213_ clknet_leaf_3_clk net151 _0212_ VSS VSS VDD VDD net404 sky130_fd_sc_hd__edfxtp_1
+X_1214_ clknet_leaf_2_clk net152 _0212_ VSS VSS VDD VDD net405 sky130_fd_sc_hd__edfxtp_1
+X_1215_ clknet_leaf_0_clk net153 _0212_ VSS VSS VDD VDD net406 sky130_fd_sc_hd__edfxtp_1
+X_1216_ clknet_leaf_36_clk net160 _0212_ VSS VSS VDD VDD net413 sky130_fd_sc_hd__edfxtp_1
+X_1217_ clknet_leaf_39_clk net161 _0212_ VSS VSS VDD VDD net414 sky130_fd_sc_hd__edfxtp_1
+X_1218_ clknet_leaf_8_clk net162 _0212_ VSS VSS VDD VDD net415 sky130_fd_sc_hd__edfxtp_1
+X_1219_ clknet_leaf_40_clk net163 _0212_ VSS VSS VDD VDD net416 sky130_fd_sc_hd__edfxtp_1
+X_1220_ clknet_leaf_39_clk net164 _0212_ VSS VSS VDD VDD net417 sky130_fd_sc_hd__edfxtp_1
+X_1221_ clknet_leaf_7_clk net165 _0212_ VSS VSS VDD VDD net418 sky130_fd_sc_hd__edfxtp_1
+X_1222_ clknet_leaf_6_clk net166 _0212_ VSS VSS VDD VDD net419 sky130_fd_sc_hd__edfxtp_1
+X_1223_ clknet_leaf_42_clk net167 _0212_ VSS VSS VDD VDD net420 sky130_fd_sc_hd__edfxtp_1
+X_1224_ clknet_leaf_38_clk net168 _0212_ VSS VSS VDD VDD net421 sky130_fd_sc_hd__edfxtp_1
+X_1225_ clknet_leaf_40_clk net154 _0212_ VSS VSS VDD VDD net407 sky130_fd_sc_hd__edfxtp_1
+X_1226_ clknet_leaf_0_clk net155 _0212_ VSS VSS VDD VDD net408 sky130_fd_sc_hd__edfxtp_1
+X_1227_ clknet_leaf_39_clk net156 _0212_ VSS VSS VDD VDD net409 sky130_fd_sc_hd__edfxtp_1
+X_1228_ clknet_leaf_38_clk net157 _0212_ VSS VSS VDD VDD net410 sky130_fd_sc_hd__edfxtp_1
+X_1229_ clknet_leaf_38_clk net158 _0212_ VSS VSS VDD VDD net411 sky130_fd_sc_hd__edfxtp_1
+X_1230_ clknet_leaf_8_clk net159 _0212_ VSS VSS VDD VDD net412 sky130_fd_sc_hd__edfxtp_1
+X_1231_ clknet_leaf_24_clk _0207_ VSS VSS VDD VDD net661 sky130_fd_sc_hd__dfxtp_1
+X_1232_ clknet_leaf_25_clk net555 _0213_ VSS VSS VDD VDD net640 sky130_fd_sc_hd__edfxtp_1
+X_1233_ clknet_leaf_34_clk net562 _0213_ VSS VSS VDD VDD net647 sky130_fd_sc_hd__edfxtp_1
+X_1234_ clknet_leaf_25_clk net563 _0213_ VSS VSS VDD VDD net648 sky130_fd_sc_hd__edfxtp_1
+X_1235_ clknet_leaf_26_clk net564 _0213_ VSS VSS VDD VDD net649 sky130_fd_sc_hd__edfxtp_1
+X_1236_ clknet_leaf_32_clk net565 _0213_ VSS VSS VDD VDD net650 sky130_fd_sc_hd__edfxtp_1
+X_1237_ clknet_leaf_33_clk net566 _0213_ VSS VSS VDD VDD net651 sky130_fd_sc_hd__edfxtp_1
+X_1238_ clknet_leaf_33_clk net567 _0213_ VSS VSS VDD VDD net652 sky130_fd_sc_hd__edfxtp_1
+X_1239_ clknet_leaf_31_clk net568 _0213_ VSS VSS VDD VDD net653 sky130_fd_sc_hd__edfxtp_1
+X_1240_ clknet_leaf_32_clk net569 _0213_ VSS VSS VDD VDD net654 sky130_fd_sc_hd__edfxtp_1
+X_1241_ clknet_leaf_32_clk net570 _0213_ VSS VSS VDD VDD net655 sky130_fd_sc_hd__edfxtp_1
+X_1242_ clknet_leaf_31_clk net556 _0213_ VSS VSS VDD VDD net641 sky130_fd_sc_hd__edfxtp_1
+X_1243_ clknet_leaf_34_clk net557 _0213_ VSS VSS VDD VDD net642 sky130_fd_sc_hd__edfxtp_1
+X_1244_ clknet_leaf_33_clk net558 _0213_ VSS VSS VDD VDD net643 sky130_fd_sc_hd__edfxtp_1
+X_1245_ clknet_leaf_34_clk net559 _0213_ VSS VSS VDD VDD net644 sky130_fd_sc_hd__edfxtp_1
+X_1246_ clknet_leaf_34_clk net560 _0213_ VSS VSS VDD VDD net645 sky130_fd_sc_hd__edfxtp_1
+X_1247_ clknet_leaf_33_clk net561 _0213_ VSS VSS VDD VDD net646 sky130_fd_sc_hd__edfxtp_1
+X_1248_ clknet_leaf_14_clk _0173_ VSS VSS VDD VDD net608 sky130_fd_sc_hd__dfxtp_1
+X_1249_ clknet_leaf_14_clk _0174_ VSS VSS VDD VDD net619 sky130_fd_sc_hd__dfxtp_1
+X_1250_ clknet_leaf_11_clk _0175_ VSS VSS VDD VDD net630 sky130_fd_sc_hd__dfxtp_1
+X_1251_ clknet_leaf_21_clk _0176_ VSS VSS VDD VDD net633 sky130_fd_sc_hd__dfxtp_1
+X_1252_ clknet_leaf_14_clk _0177_ VSS VSS VDD VDD net634 sky130_fd_sc_hd__dfxtp_1
+X_1253_ clknet_leaf_16_clk _0178_ VSS VSS VDD VDD net635 sky130_fd_sc_hd__dfxtp_1
+X_1254_ clknet_leaf_16_clk _0179_ VSS VSS VDD VDD net636 sky130_fd_sc_hd__dfxtp_1
+X_1255_ clknet_leaf_11_clk _0180_ VSS VSS VDD VDD net637 sky130_fd_sc_hd__dfxtp_1
+X_1256_ clknet_leaf_21_clk _0181_ VSS VSS VDD VDD net638 sky130_fd_sc_hd__dfxtp_1
+X_1257_ clknet_leaf_20_clk _0182_ VSS VSS VDD VDD net639 sky130_fd_sc_hd__dfxtp_1
+X_1258_ clknet_leaf_24_clk _0183_ VSS VSS VDD VDD net609 sky130_fd_sc_hd__dfxtp_1
+X_1259_ clknet_leaf_17_clk _0184_ VSS VSS VDD VDD net610 sky130_fd_sc_hd__dfxtp_1
+X_1260_ clknet_leaf_16_clk _0185_ VSS VSS VDD VDD net611 sky130_fd_sc_hd__dfxtp_1
+X_1261_ clknet_leaf_16_clk _0186_ VSS VSS VDD VDD net612 sky130_fd_sc_hd__dfxtp_1
+X_1262_ clknet_leaf_21_clk _0187_ VSS VSS VDD VDD net613 sky130_fd_sc_hd__dfxtp_1
+X_1263_ clknet_leaf_11_clk _0188_ VSS VSS VDD VDD net614 sky130_fd_sc_hd__dfxtp_1
+X_1264_ clknet_leaf_19_clk _0189_ VSS VSS VDD VDD net615 sky130_fd_sc_hd__dfxtp_1
+X_1265_ clknet_leaf_15_clk _0190_ VSS VSS VDD VDD net616 sky130_fd_sc_hd__dfxtp_1
+X_1266_ clknet_leaf_22_clk _0191_ VSS VSS VDD VDD net617 sky130_fd_sc_hd__dfxtp_1
+X_1267_ clknet_leaf_19_clk _0192_ VSS VSS VDD VDD net618 sky130_fd_sc_hd__dfxtp_1
+X_1268_ clknet_leaf_19_clk _0193_ VSS VSS VDD VDD net620 sky130_fd_sc_hd__dfxtp_1
+X_1269_ clknet_leaf_16_clk _0194_ VSS VSS VDD VDD net621 sky130_fd_sc_hd__dfxtp_1
+X_1270_ clknet_leaf_18_clk _0195_ VSS VSS VDD VDD net622 sky130_fd_sc_hd__dfxtp_1
+X_1271_ clknet_leaf_17_clk _0196_ VSS VSS VDD VDD net623 sky130_fd_sc_hd__dfxtp_1
+X_1272_ clknet_leaf_11_clk _0197_ VSS VSS VDD VDD net624 sky130_fd_sc_hd__dfxtp_1
+X_1273_ clknet_leaf_21_clk _0198_ VSS VSS VDD VDD net625 sky130_fd_sc_hd__dfxtp_1
+X_1274_ clknet_leaf_20_clk _0199_ VSS VSS VDD VDD net626 sky130_fd_sc_hd__dfxtp_1
+X_1275_ clknet_leaf_15_clk _0200_ VSS VSS VDD VDD net627 sky130_fd_sc_hd__dfxtp_1
+X_1276_ clknet_leaf_18_clk _0201_ VSS VSS VDD VDD net628 sky130_fd_sc_hd__dfxtp_1
+X_1277_ clknet_leaf_25_clk _0202_ VSS VSS VDD VDD net629 sky130_fd_sc_hd__dfxtp_1
+X_1278_ clknet_leaf_21_clk _0203_ VSS VSS VDD VDD net631 sky130_fd_sc_hd__dfxtp_1
+X_1279_ clknet_leaf_11_clk _0172_ VSS VSS VDD VDD net632 sky130_fd_sc_hd__dfxtp_1
+X_1280_ clknet_leaf_3_clk _0204_ VSS VSS VDD VDD net656 sky130_fd_sc_hd__dfxtp_1
+X_1281_ clknet_leaf_10_clk _0205_ VSS VSS VDD VDD net657 sky130_fd_sc_hd__dfxtp_1
+X_1282_ clknet_leaf_13_clk _0206_ VSS VSS VDD VDD net658 sky130_fd_sc_hd__dfxtp_1
+X_1283_ clknet_leaf_4_clk _0171_ VSS VSS VDD VDD net659 sky130_fd_sc_hd__dfxtp_1
+X_1284_ clknet_leaf_12_clk _0170_ VSS VSS VDD VDD net660 sky130_fd_sc_hd__dfxtp_1
+X_1285_ clknet_leaf_31_clk net221 _0213_ VSS VSS VDD VDD net662 sky130_fd_sc_hd__edfxtp_1
+X_1286_ clknet_leaf_26_clk net228 _0213_ VSS VSS VDD VDD net669 sky130_fd_sc_hd__edfxtp_1
+X_1287_ clknet_leaf_31_clk net229 _0213_ VSS VSS VDD VDD net670 sky130_fd_sc_hd__edfxtp_1
+X_1288_ clknet_leaf_26_clk net230 _0213_ VSS VSS VDD VDD net671 sky130_fd_sc_hd__edfxtp_1
+X_1289_ clknet_leaf_29_clk net231 _0213_ VSS VSS VDD VDD net672 sky130_fd_sc_hd__edfxtp_1
+X_1290_ clknet_leaf_31_clk net232 _0213_ VSS VSS VDD VDD net673 sky130_fd_sc_hd__edfxtp_1
+X_1291_ clknet_leaf_30_clk net233 _0213_ VSS VSS VDD VDD net674 sky130_fd_sc_hd__edfxtp_1
+X_1292_ clknet_leaf_31_clk net234 _0213_ VSS VSS VDD VDD net675 sky130_fd_sc_hd__edfxtp_1
+X_1293_ clknet_leaf_25_clk net235 _0213_ VSS VSS VDD VDD net676 sky130_fd_sc_hd__edfxtp_1
+X_1294_ clknet_leaf_30_clk net236 _0213_ VSS VSS VDD VDD net677 sky130_fd_sc_hd__edfxtp_1
+X_1295_ clknet_leaf_31_clk net222 _0213_ VSS VSS VDD VDD net663 sky130_fd_sc_hd__edfxtp_1
+X_1296_ clknet_leaf_31_clk net223 _0213_ VSS VSS VDD VDD net664 sky130_fd_sc_hd__edfxtp_1
+X_1297_ clknet_leaf_26_clk net224 _0213_ VSS VSS VDD VDD net665 sky130_fd_sc_hd__edfxtp_1
+X_1298_ clknet_leaf_30_clk net225 _0213_ VSS VSS VDD VDD net666 sky130_fd_sc_hd__edfxtp_1
+X_1299_ clknet_leaf_29_clk net226 _0213_ VSS VSS VDD VDD net667 sky130_fd_sc_hd__edfxtp_1
+X_1300_ clknet_leaf_31_clk net227 _0213_ VSS VSS VDD VDD net668 sky130_fd_sc_hd__edfxtp_1
+Xinput1 ex_merged_exc VSS VSS VDD VDD net1 sky130_fd_sc_hd__buf_2
+Xinput2 ex_merged_exc_cause[0] VSS VSS VDD VDD net2 sky130_fd_sc_hd__buf_2
+Xinput3 ex_merged_exc_cause[1] VSS VSS VDD VDD net3 sky130_fd_sc_hd__buf_2
+Xinput4 ex_merged_exc_cause[2] VSS VSS VDD VDD net4 sky130_fd_sc_hd__buf_2
+Xinput5 ex_merged_exc_cause[3] VSS VSS VDD VDD net5 sky130_fd_sc_hd__buf_2
+Xinput6 ex_merged_exc_tval[0] VSS VSS VDD VDD net6 sky130_fd_sc_hd__buf_2
+Xinput7 ex_merged_exc_tval[10] VSS VSS VDD VDD net7 sky130_fd_sc_hd__buf_2
+Xinput8 ex_merged_exc_tval[11] VSS VSS VDD VDD net8 sky130_fd_sc_hd__buf_2
+Xinput9 ex_merged_exc_tval[12] VSS VSS VDD VDD net9 sky130_fd_sc_hd__buf_2
+Xinput10 ex_merged_exc_tval[13] VSS VSS VDD VDD net10 sky130_fd_sc_hd__buf_2
+Xinput11 ex_merged_exc_tval[14] VSS VSS VDD VDD net11 sky130_fd_sc_hd__buf_2
+Xinput12 ex_merged_exc_tval[15] VSS VSS VDD VDD net12 sky130_fd_sc_hd__buf_2
+Xinput13 ex_merged_exc_tval[1] VSS VSS VDD VDD net13 sky130_fd_sc_hd__buf_2
+Xinput14 ex_merged_exc_tval[2] VSS VSS VDD VDD net14 sky130_fd_sc_hd__buf_2
+Xinput15 ex_merged_exc_tval[3] VSS VSS VDD VDD net15 sky130_fd_sc_hd__buf_2
+Xinput16 ex_merged_exc_tval[4] VSS VSS VDD VDD net16 sky130_fd_sc_hd__buf_2
+Xinput17 ex_merged_exc_tval[5] VSS VSS VDD VDD net17 sky130_fd_sc_hd__buf_2
+Xinput18 ex_merged_exc_tval[6] VSS VSS VDD VDD net18 sky130_fd_sc_hd__buf_2
+Xinput19 ex_merged_exc_tval[7] VSS VSS VDD VDD net19 sky130_fd_sc_hd__buf_2
+Xinput20 ex_merged_exc_tval[8] VSS VSS VDD VDD net20 sky130_fd_sc_hd__buf_2
+Xinput21 ex_merged_exc_tval[9] VSS VSS VDD VDD net21 sky130_fd_sc_hd__buf_2
+Xinput22 ex_result[0] VSS VSS VDD VDD net22 sky130_fd_sc_hd__buf_2
+Xinput23 ex_result[10] VSS VSS VDD VDD net23 sky130_fd_sc_hd__buf_2
+Xinput24 ex_result[11] VSS VSS VDD VDD net24 sky130_fd_sc_hd__buf_2
+Xinput25 ex_result[12] VSS VSS VDD VDD net25 sky130_fd_sc_hd__buf_2
+Xinput26 ex_result[13] VSS VSS VDD VDD net26 sky130_fd_sc_hd__buf_2
+Xinput27 ex_result[14] VSS VSS VDD VDD net27 sky130_fd_sc_hd__buf_2
+Xinput28 ex_result[15] VSS VSS VDD VDD net28 sky130_fd_sc_hd__buf_2
+Xinput29 ex_result[1] VSS VSS VDD VDD net29 sky130_fd_sc_hd__buf_2
+Xinput30 ex_result[2] VSS VSS VDD VDD net30 sky130_fd_sc_hd__buf_2
+Xinput31 ex_result[3] VSS VSS VDD VDD net31 sky130_fd_sc_hd__buf_2
+Xinput32 ex_result[4] VSS VSS VDD VDD net32 sky130_fd_sc_hd__buf_2
+Xinput33 ex_result[5] VSS VSS VDD VDD net33 sky130_fd_sc_hd__buf_2
+Xinput34 ex_result[6] VSS VSS VDD VDD net34 sky130_fd_sc_hd__buf_2
+Xinput35 ex_result[7] VSS VSS VDD VDD net35 sky130_fd_sc_hd__buf_2
+Xinput36 ex_result[8] VSS VSS VDD VDD net36 sky130_fd_sc_hd__buf_2
+Xinput37 ex_result[9] VSS VSS VDD VDD net37 sky130_fd_sc_hd__buf_2
+Xinput38 ex_store_data[0] VSS VSS VDD VDD net38 sky130_fd_sc_hd__buf_2
+Xinput39 ex_store_data[10] VSS VSS VDD VDD net39 sky130_fd_sc_hd__buf_2
+Xinput40 ex_store_data[11] VSS VSS VDD VDD net40 sky130_fd_sc_hd__buf_2
+Xinput41 ex_store_data[12] VSS VSS VDD VDD net41 sky130_fd_sc_hd__buf_2
+Xinput42 ex_store_data[13] VSS VSS VDD VDD net42 sky130_fd_sc_hd__buf_2
+Xinput43 ex_store_data[14] VSS VSS VDD VDD net43 sky130_fd_sc_hd__buf_2
+Xinput44 ex_store_data[15] VSS VSS VDD VDD net44 sky130_fd_sc_hd__buf_2
+Xinput45 ex_store_data[1] VSS VSS VDD VDD net45 sky130_fd_sc_hd__buf_2
+Xinput46 ex_store_data[2] VSS VSS VDD VDD net46 sky130_fd_sc_hd__buf_2
+Xinput47 ex_store_data[3] VSS VSS VDD VDD net47 sky130_fd_sc_hd__buf_2
+Xinput48 ex_store_data[4] VSS VSS VDD VDD net48 sky130_fd_sc_hd__buf_2
+Xinput49 ex_store_data[5] VSS VSS VDD VDD net49 sky130_fd_sc_hd__buf_2
+Xinput50 ex_store_data[6] VSS VSS VDD VDD net50 sky130_fd_sc_hd__buf_2
+Xinput51 ex_store_data[7] VSS VSS VDD VDD net51 sky130_fd_sc_hd__buf_2
+Xinput52 ex_store_data[8] VSS VSS VDD VDD net52 sky130_fd_sc_hd__buf_2
+Xinput53 ex_store_data[9] VSS VSS VDD VDD net53 sky130_fd_sc_hd__buf_2
+Xinput54 exmem_en VSS VSS VDD VDD net54 sky130_fd_sc_hd__buf_6
+Xinput55 exmem_flush VSS VSS VDD VDD net55 sky130_fd_sc_hd__buf_2
+Xinput56 id_ctrl[0] VSS VSS VDD VDD net56 sky130_fd_sc_hd__buf_2
+Xinput57 id_ctrl[10] VSS VSS VDD VDD net57 sky130_fd_sc_hd__buf_2
+Xinput58 id_ctrl[11] VSS VSS VDD VDD net58 sky130_fd_sc_hd__buf_2
+Xinput59 id_ctrl[12] VSS VSS VDD VDD net59 sky130_fd_sc_hd__buf_2
+Xinput60 id_ctrl[13] VSS VSS VDD VDD net60 sky130_fd_sc_hd__buf_2
+Xinput61 id_ctrl[14] VSS VSS VDD VDD net61 sky130_fd_sc_hd__buf_2
+Xinput62 id_ctrl[15] VSS VSS VDD VDD net62 sky130_fd_sc_hd__buf_2
+Xinput63 id_ctrl[16] VSS VSS VDD VDD net63 sky130_fd_sc_hd__buf_2
+Xinput64 id_ctrl[17] VSS VSS VDD VDD net64 sky130_fd_sc_hd__buf_2
+Xinput65 id_ctrl[18] VSS VSS VDD VDD net65 sky130_fd_sc_hd__buf_2
+Xinput66 id_ctrl[19] VSS VSS VDD VDD net66 sky130_fd_sc_hd__buf_2
+Xinput67 id_ctrl[1] VSS VSS VDD VDD net67 sky130_fd_sc_hd__buf_2
+Xinput68 id_ctrl[20] VSS VSS VDD VDD net68 sky130_fd_sc_hd__buf_2
+Xinput69 id_ctrl[21] VSS VSS VDD VDD net69 sky130_fd_sc_hd__buf_2
+Xinput70 id_ctrl[22] VSS VSS VDD VDD net70 sky130_fd_sc_hd__buf_2
+Xinput71 id_ctrl[23] VSS VSS VDD VDD net71 sky130_fd_sc_hd__buf_2
+Xinput72 id_ctrl[24] VSS VSS VDD VDD net72 sky130_fd_sc_hd__buf_2
+Xinput73 id_ctrl[25] VSS VSS VDD VDD net73 sky130_fd_sc_hd__buf_2
+Xinput74 id_ctrl[26] VSS VSS VDD VDD net74 sky130_fd_sc_hd__buf_2
+Xinput75 id_ctrl[27] VSS VSS VDD VDD net75 sky130_fd_sc_hd__buf_2
+Xinput76 id_ctrl[28] VSS VSS VDD VDD net76 sky130_fd_sc_hd__buf_2
+Xinput77 id_ctrl[29] VSS VSS VDD VDD net77 sky130_fd_sc_hd__buf_2
+Xinput78 id_ctrl[2] VSS VSS VDD VDD net78 sky130_fd_sc_hd__buf_2
+Xinput79 id_ctrl[3] VSS VSS VDD VDD net79 sky130_fd_sc_hd__buf_2
+Xinput80 id_ctrl[4] VSS VSS VDD VDD net80 sky130_fd_sc_hd__buf_2
+Xinput81 id_ctrl[5] VSS VSS VDD VDD net81 sky130_fd_sc_hd__buf_2
+Xinput82 id_ctrl[6] VSS VSS VDD VDD net82 sky130_fd_sc_hd__buf_2
+Xinput83 id_ctrl[7] VSS VSS VDD VDD net83 sky130_fd_sc_hd__buf_2
+Xinput84 id_ctrl[8] VSS VSS VDD VDD net84 sky130_fd_sc_hd__buf_2
+Xinput85 id_ctrl[9] VSS VSS VDD VDD net85 sky130_fd_sc_hd__buf_2
+Xinput86 id_imm[0] VSS VSS VDD VDD net86 sky130_fd_sc_hd__buf_2
+Xinput87 id_imm[10] VSS VSS VDD VDD net87 sky130_fd_sc_hd__buf_2
+Xinput88 id_imm[11] VSS VSS VDD VDD net88 sky130_fd_sc_hd__buf_2
+Xinput89 id_imm[12] VSS VSS VDD VDD net89 sky130_fd_sc_hd__buf_2
+Xinput90 id_imm[13] VSS VSS VDD VDD net90 sky130_fd_sc_hd__buf_2
+Xinput91 id_imm[14] VSS VSS VDD VDD net91 sky130_fd_sc_hd__buf_2
+Xinput92 id_imm[15] VSS VSS VDD VDD net92 sky130_fd_sc_hd__buf_2
+Xinput93 id_imm[1] VSS VSS VDD VDD net93 sky130_fd_sc_hd__buf_2
+Xinput94 id_imm[2] VSS VSS VDD VDD net94 sky130_fd_sc_hd__buf_2
+Xinput95 id_imm[3] VSS VSS VDD VDD net95 sky130_fd_sc_hd__buf_2
+Xinput96 id_imm[4] VSS VSS VDD VDD net96 sky130_fd_sc_hd__buf_2
+Xinput97 id_imm[5] VSS VSS VDD VDD net97 sky130_fd_sc_hd__buf_2
+Xinput98 id_imm[6] VSS VSS VDD VDD net98 sky130_fd_sc_hd__buf_2
+Xinput99 id_imm[7] VSS VSS VDD VDD net99 sky130_fd_sc_hd__buf_2
+Xinput100 id_imm[8] VSS VSS VDD VDD net100 sky130_fd_sc_hd__buf_2
+Xinput101 id_imm[9] VSS VSS VDD VDD net101 sky130_fd_sc_hd__buf_2
+Xinput102 id_rd[0] VSS VSS VDD VDD net102 sky130_fd_sc_hd__buf_2
+Xinput103 id_rd[1] VSS VSS VDD VDD net103 sky130_fd_sc_hd__buf_2
+Xinput104 id_rd[2] VSS VSS VDD VDD net104 sky130_fd_sc_hd__buf_2
+Xinput105 id_rd[3] VSS VSS VDD VDD net105 sky130_fd_sc_hd__buf_2
+Xinput106 id_rs1[0] VSS VSS VDD VDD net106 sky130_fd_sc_hd__buf_2
+Xinput107 id_rs1[1] VSS VSS VDD VDD net107 sky130_fd_sc_hd__buf_2
+Xinput108 id_rs1[2] VSS VSS VDD VDD net108 sky130_fd_sc_hd__buf_2
+Xinput109 id_rs1[3] VSS VSS VDD VDD net109 sky130_fd_sc_hd__buf_2
+Xinput110 id_rs1_data[0] VSS VSS VDD VDD net110 sky130_fd_sc_hd__buf_2
+Xinput111 id_rs1_data[10] VSS VSS VDD VDD net111 sky130_fd_sc_hd__buf_2
+Xinput112 id_rs1_data[11] VSS VSS VDD VDD net112 sky130_fd_sc_hd__buf_2
+Xinput113 id_rs1_data[12] VSS VSS VDD VDD net113 sky130_fd_sc_hd__buf_2
+Xinput114 id_rs1_data[13] VSS VSS VDD VDD net114 sky130_fd_sc_hd__buf_2
+Xinput115 id_rs1_data[14] VSS VSS VDD VDD net115 sky130_fd_sc_hd__buf_2
+Xinput116 id_rs1_data[15] VSS VSS VDD VDD net116 sky130_fd_sc_hd__buf_2
+Xinput117 id_rs1_data[1] VSS VSS VDD VDD net117 sky130_fd_sc_hd__buf_2
+Xinput118 id_rs1_data[2] VSS VSS VDD VDD net118 sky130_fd_sc_hd__buf_2
+Xinput119 id_rs1_data[3] VSS VSS VDD VDD net119 sky130_fd_sc_hd__buf_2
+Xinput120 id_rs1_data[4] VSS VSS VDD VDD net120 sky130_fd_sc_hd__buf_2
+Xinput121 id_rs1_data[5] VSS VSS VDD VDD net121 sky130_fd_sc_hd__buf_2
+Xinput122 id_rs1_data[6] VSS VSS VDD VDD net122 sky130_fd_sc_hd__buf_2
+Xinput123 id_rs1_data[7] VSS VSS VDD VDD net123 sky130_fd_sc_hd__buf_2
+Xinput124 id_rs1_data[8] VSS VSS VDD VDD net124 sky130_fd_sc_hd__buf_2
+Xinput125 id_rs1_data[9] VSS VSS VDD VDD net125 sky130_fd_sc_hd__buf_2
+Xinput126 id_rs2[0] VSS VSS VDD VDD net126 sky130_fd_sc_hd__buf_2
+Xinput127 id_rs2[1] VSS VSS VDD VDD net127 sky130_fd_sc_hd__buf_2
+Xinput128 id_rs2[2] VSS VSS VDD VDD net128 sky130_fd_sc_hd__buf_2
+Xinput129 id_rs2[3] VSS VSS VDD VDD net129 sky130_fd_sc_hd__buf_2
+Xinput130 id_rs2_data[0] VSS VSS VDD VDD net130 sky130_fd_sc_hd__buf_2
+Xinput131 id_rs2_data[10] VSS VSS VDD VDD net131 sky130_fd_sc_hd__buf_2
+Xinput132 id_rs2_data[11] VSS VSS VDD VDD net132 sky130_fd_sc_hd__buf_2
+Xinput133 id_rs2_data[12] VSS VSS VDD VDD net133 sky130_fd_sc_hd__buf_2
+Xinput134 id_rs2_data[13] VSS VSS VDD VDD net134 sky130_fd_sc_hd__buf_2
+Xinput135 id_rs2_data[14] VSS VSS VDD VDD net135 sky130_fd_sc_hd__buf_2
+Xinput136 id_rs2_data[15] VSS VSS VDD VDD net136 sky130_fd_sc_hd__buf_2
+Xinput137 id_rs2_data[1] VSS VSS VDD VDD net137 sky130_fd_sc_hd__buf_2
+Xinput138 id_rs2_data[2] VSS VSS VDD VDD net138 sky130_fd_sc_hd__buf_2
+Xinput139 id_rs2_data[3] VSS VSS VDD VDD net139 sky130_fd_sc_hd__buf_2
+Xinput140 id_rs2_data[4] VSS VSS VDD VDD net140 sky130_fd_sc_hd__buf_2
+Xinput141 id_rs2_data[5] VSS VSS VDD VDD net141 sky130_fd_sc_hd__buf_2
+Xinput142 id_rs2_data[6] VSS VSS VDD VDD net142 sky130_fd_sc_hd__buf_2
+Xinput143 id_rs2_data[7] VSS VSS VDD VDD net143 sky130_fd_sc_hd__buf_2
+Xinput144 id_rs2_data[8] VSS VSS VDD VDD net144 sky130_fd_sc_hd__buf_2
+Xinput145 id_rs2_data[9] VSS VSS VDD VDD net145 sky130_fd_sc_hd__buf_2
+Xinput146 idex_en VSS VSS VDD VDD net146 sky130_fd_sc_hd__buf_6
+Xinput147 idex_flush VSS VSS VDD VDD net147 sky130_fd_sc_hd__buf_2
+Xinput148 if_exc VSS VSS VDD VDD net148 sky130_fd_sc_hd__buf_2
+Xinput149 if_exc_cause[0] VSS VSS VDD VDD net149 sky130_fd_sc_hd__buf_2
+Xinput150 if_exc_cause[1] VSS VSS VDD VDD net150 sky130_fd_sc_hd__buf_2
+Xinput151 if_exc_cause[2] VSS VSS VDD VDD net151 sky130_fd_sc_hd__buf_2
+Xinput152 if_exc_cause[3] VSS VSS VDD VDD net152 sky130_fd_sc_hd__buf_2
+Xinput153 if_exc_tval[0] VSS VSS VDD VDD net153 sky130_fd_sc_hd__buf_2
+Xinput154 if_exc_tval[10] VSS VSS VDD VDD net154 sky130_fd_sc_hd__buf_2
+Xinput155 if_exc_tval[11] VSS VSS VDD VDD net155 sky130_fd_sc_hd__buf_2
+Xinput156 if_exc_tval[12] VSS VSS VDD VDD net156 sky130_fd_sc_hd__buf_2
+Xinput157 if_exc_tval[13] VSS VSS VDD VDD net157 sky130_fd_sc_hd__buf_2
+Xinput158 if_exc_tval[14] VSS VSS VDD VDD net158 sky130_fd_sc_hd__buf_2
+Xinput159 if_exc_tval[15] VSS VSS VDD VDD net159 sky130_fd_sc_hd__buf_2
+Xinput160 if_exc_tval[1] VSS VSS VDD VDD net160 sky130_fd_sc_hd__buf_2
+Xinput161 if_exc_tval[2] VSS VSS VDD VDD net161 sky130_fd_sc_hd__buf_2
+Xinput162 if_exc_tval[3] VSS VSS VDD VDD net162 sky130_fd_sc_hd__buf_2
+Xinput163 if_exc_tval[4] VSS VSS VDD VDD net163 sky130_fd_sc_hd__buf_2
+Xinput164 if_exc_tval[5] VSS VSS VDD VDD net164 sky130_fd_sc_hd__buf_2
+Xinput165 if_exc_tval[6] VSS VSS VDD VDD net165 sky130_fd_sc_hd__buf_2
+Xinput166 if_exc_tval[7] VSS VSS VDD VDD net166 sky130_fd_sc_hd__buf_2
+Xinput167 if_exc_tval[8] VSS VSS VDD VDD net167 sky130_fd_sc_hd__buf_2
+Xinput168 if_exc_tval[9] VSS VSS VDD VDD net168 sky130_fd_sc_hd__buf_2
+Xinput169 if_inst[0] VSS VSS VDD VDD net169 sky130_fd_sc_hd__buf_2
+Xinput170 if_inst[10] VSS VSS VDD VDD net170 sky130_fd_sc_hd__buf_2
+Xinput171 if_inst[11] VSS VSS VDD VDD net171 sky130_fd_sc_hd__buf_2
+Xinput172 if_inst[12] VSS VSS VDD VDD net172 sky130_fd_sc_hd__buf_2
+Xinput173 if_inst[13] VSS VSS VDD VDD net173 sky130_fd_sc_hd__buf_2
+Xinput174 if_inst[14] VSS VSS VDD VDD net174 sky130_fd_sc_hd__buf_2
+Xinput175 if_inst[15] VSS VSS VDD VDD net175 sky130_fd_sc_hd__buf_2
+Xinput176 if_inst[16] VSS VSS VDD VDD net176 sky130_fd_sc_hd__buf_2
+Xinput177 if_inst[17] VSS VSS VDD VDD net177 sky130_fd_sc_hd__buf_2
+Xinput178 if_inst[18] VSS VSS VDD VDD net178 sky130_fd_sc_hd__buf_2
+Xinput179 if_inst[19] VSS VSS VDD VDD net179 sky130_fd_sc_hd__buf_2
+Xinput180 if_inst[1] VSS VSS VDD VDD net180 sky130_fd_sc_hd__buf_2
+Xinput181 if_inst[20] VSS VSS VDD VDD net181 sky130_fd_sc_hd__buf_2
+Xinput182 if_inst[21] VSS VSS VDD VDD net182 sky130_fd_sc_hd__buf_2
+Xinput183 if_inst[22] VSS VSS VDD VDD net183 sky130_fd_sc_hd__buf_2
+Xinput184 if_inst[23] VSS VSS VDD VDD net184 sky130_fd_sc_hd__buf_2
+Xinput185 if_inst[24] VSS VSS VDD VDD net185 sky130_fd_sc_hd__buf_2
+Xinput186 if_inst[25] VSS VSS VDD VDD net186 sky130_fd_sc_hd__buf_2
+Xinput187 if_inst[26] VSS VSS VDD VDD net187 sky130_fd_sc_hd__buf_2
+Xinput188 if_inst[27] VSS VSS VDD VDD net188 sky130_fd_sc_hd__buf_2
+Xinput189 if_inst[28] VSS VSS VDD VDD net189 sky130_fd_sc_hd__buf_2
+Xinput190 if_inst[29] VSS VSS VDD VDD net190 sky130_fd_sc_hd__buf_2
+Xinput191 if_inst[2] VSS VSS VDD VDD net191 sky130_fd_sc_hd__buf_2
+Xinput192 if_inst[30] VSS VSS VDD VDD net192 sky130_fd_sc_hd__buf_2
+Xinput193 if_inst[31] VSS VSS VDD VDD net193 sky130_fd_sc_hd__buf_2
+Xinput194 if_inst[3] VSS VSS VDD VDD net194 sky130_fd_sc_hd__buf_2
+Xinput195 if_inst[4] VSS VSS VDD VDD net195 sky130_fd_sc_hd__buf_2
+Xinput196 if_inst[5] VSS VSS VDD VDD net196 sky130_fd_sc_hd__buf_2
+Xinput197 if_inst[6] VSS VSS VDD VDD net197 sky130_fd_sc_hd__buf_2
+Xinput198 if_inst[7] VSS VSS VDD VDD net198 sky130_fd_sc_hd__buf_2
+Xinput199 if_inst[8] VSS VSS VDD VDD net199 sky130_fd_sc_hd__buf_2
+Xinput200 if_inst[9] VSS VSS VDD VDD net200 sky130_fd_sc_hd__buf_2
+Xinput201 if_pc[0] VSS VSS VDD VDD net201 sky130_fd_sc_hd__buf_2
+Xinput202 if_pc[10] VSS VSS VDD VDD net202 sky130_fd_sc_hd__buf_2
+Xinput203 if_pc[11] VSS VSS VDD VDD net203 sky130_fd_sc_hd__buf_2
+Xinput204 if_pc[12] VSS VSS VDD VDD net204 sky130_fd_sc_hd__buf_2
+Xinput205 if_pc[13] VSS VSS VDD VDD net205 sky130_fd_sc_hd__buf_2
+Xinput206 if_pc[14] VSS VSS VDD VDD net206 sky130_fd_sc_hd__buf_2
+Xinput207 if_pc[15] VSS VSS VDD VDD net207 sky130_fd_sc_hd__buf_2
+Xinput208 if_pc[1] VSS VSS VDD VDD net208 sky130_fd_sc_hd__buf_2
+Xinput209 if_pc[2] VSS VSS VDD VDD net209 sky130_fd_sc_hd__buf_2
+Xinput210 if_pc[3] VSS VSS VDD VDD net210 sky130_fd_sc_hd__buf_2
+Xinput211 if_pc[4] VSS VSS VDD VDD net211 sky130_fd_sc_hd__buf_2
+Xinput212 if_pc[5] VSS VSS VDD VDD net212 sky130_fd_sc_hd__buf_2
+Xinput213 if_pc[6] VSS VSS VDD VDD net213 sky130_fd_sc_hd__buf_2
+Xinput214 if_pc[7] VSS VSS VDD VDD net214 sky130_fd_sc_hd__buf_2
+Xinput215 if_pc[8] VSS VSS VDD VDD net215 sky130_fd_sc_hd__buf_2
+Xinput216 if_pc[9] VSS VSS VDD VDD net216 sky130_fd_sc_hd__buf_2
+Xinput217 if_pred_taken VSS VSS VDD VDD net217 sky130_fd_sc_hd__buf_2
+Xinput218 if_valid VSS VSS VDD VDD net218 sky130_fd_sc_hd__buf_2
+Xinput219 ifid_en VSS VSS VDD VDD net219 sky130_fd_sc_hd__buf_4
+Xinput220 ifid_flush VSS VSS VDD VDD net220 sky130_fd_sc_hd__buf_2
+Xinput221 mem_wdata[0] VSS VSS VDD VDD net221 sky130_fd_sc_hd__buf_2
+Xinput222 mem_wdata[10] VSS VSS VDD VDD net222 sky130_fd_sc_hd__buf_2
+Xinput223 mem_wdata[11] VSS VSS VDD VDD net223 sky130_fd_sc_hd__buf_2
+Xinput224 mem_wdata[12] VSS VSS VDD VDD net224 sky130_fd_sc_hd__buf_2
+Xinput225 mem_wdata[13] VSS VSS VDD VDD net225 sky130_fd_sc_hd__buf_2
+Xinput226 mem_wdata[14] VSS VSS VDD VDD net226 sky130_fd_sc_hd__buf_2
+Xinput227 mem_wdata[15] VSS VSS VDD VDD net227 sky130_fd_sc_hd__buf_2
+Xinput228 mem_wdata[1] VSS VSS VDD VDD net228 sky130_fd_sc_hd__buf_2
+Xinput229 mem_wdata[2] VSS VSS VDD VDD net229 sky130_fd_sc_hd__buf_2
+Xinput230 mem_wdata[3] VSS VSS VDD VDD net230 sky130_fd_sc_hd__buf_2
+Xinput231 mem_wdata[4] VSS VSS VDD VDD net231 sky130_fd_sc_hd__buf_2
+Xinput232 mem_wdata[5] VSS VSS VDD VDD net232 sky130_fd_sc_hd__buf_2
+Xinput233 mem_wdata[6] VSS VSS VDD VDD net233 sky130_fd_sc_hd__buf_2
+Xinput234 mem_wdata[7] VSS VSS VDD VDD net234 sky130_fd_sc_hd__buf_2
+Xinput235 mem_wdata[8] VSS VSS VDD VDD net235 sky130_fd_sc_hd__buf_2
+Xinput236 mem_wdata[9] VSS VSS VDD VDD net236 sky130_fd_sc_hd__buf_2
+Xinput237 memwb_en VSS VSS VDD VDD net237 sky130_fd_sc_hd__buf_4
+Xinput238 memwb_flush VSS VSS VDD VDD net238 sky130_fd_sc_hd__buf_2
+Xinput239 rst VSS VSS VDD VDD net239 sky130_fd_sc_hd__buf_2
+Xoutput240 net240 VSS VSS VDD VDD ex_ctrl[0] sky130_fd_sc_hd__buf_2
+Xoutput241 net241 VSS VSS VDD VDD ex_ctrl[10] sky130_fd_sc_hd__buf_2
+Xoutput242 net242 VSS VSS VDD VDD ex_ctrl[11] sky130_fd_sc_hd__buf_2
+Xoutput243 net243 VSS VSS VDD VDD ex_ctrl[12] sky130_fd_sc_hd__buf_2
+Xoutput244 net244 VSS VSS VDD VDD ex_ctrl[13] sky130_fd_sc_hd__buf_2
+Xoutput245 net245 VSS VSS VDD VDD ex_ctrl[14] sky130_fd_sc_hd__buf_2
+Xoutput246 net246 VSS VSS VDD VDD ex_ctrl[15] sky130_fd_sc_hd__buf_2
+Xoutput247 net247 VSS VSS VDD VDD ex_ctrl[16] sky130_fd_sc_hd__buf_2
+Xoutput248 net248 VSS VSS VDD VDD ex_ctrl[17] sky130_fd_sc_hd__buf_2
+Xoutput249 net249 VSS VSS VDD VDD ex_ctrl[18] sky130_fd_sc_hd__buf_2
+Xoutput250 net250 VSS VSS VDD VDD ex_ctrl[19] sky130_fd_sc_hd__buf_2
+Xoutput251 net251 VSS VSS VDD VDD ex_ctrl[1] sky130_fd_sc_hd__buf_2
+Xoutput252 net252 VSS VSS VDD VDD ex_ctrl[20] sky130_fd_sc_hd__buf_2
+Xoutput253 net253 VSS VSS VDD VDD ex_ctrl[21] sky130_fd_sc_hd__buf_2
+Xoutput254 net254 VSS VSS VDD VDD ex_ctrl[22] sky130_fd_sc_hd__buf_2
+Xoutput255 net255 VSS VSS VDD VDD ex_ctrl[23] sky130_fd_sc_hd__buf_2
+Xoutput256 net256 VSS VSS VDD VDD ex_ctrl[24] sky130_fd_sc_hd__buf_2
+Xoutput257 net257 VSS VSS VDD VDD ex_ctrl[25] sky130_fd_sc_hd__buf_2
+Xoutput258 net258 VSS VSS VDD VDD ex_ctrl[26] sky130_fd_sc_hd__buf_2
+Xoutput259 net259 VSS VSS VDD VDD ex_ctrl[27] sky130_fd_sc_hd__buf_2
+Xoutput260 net260 VSS VSS VDD VDD ex_ctrl[28] sky130_fd_sc_hd__buf_2
+Xoutput261 net261 VSS VSS VDD VDD ex_ctrl[29] sky130_fd_sc_hd__buf_2
+Xoutput262 net262 VSS VSS VDD VDD ex_ctrl[2] sky130_fd_sc_hd__buf_2
+Xoutput263 net263 VSS VSS VDD VDD ex_ctrl[3] sky130_fd_sc_hd__buf_2
+Xoutput264 net264 VSS VSS VDD VDD ex_ctrl[4] sky130_fd_sc_hd__buf_2
+Xoutput265 net265 VSS VSS VDD VDD ex_ctrl[5] sky130_fd_sc_hd__buf_2
+Xoutput266 net266 VSS VSS VDD VDD ex_ctrl[6] sky130_fd_sc_hd__buf_2
+Xoutput267 net267 VSS VSS VDD VDD ex_ctrl[7] sky130_fd_sc_hd__buf_2
+Xoutput268 net268 VSS VSS VDD VDD ex_ctrl[8] sky130_fd_sc_hd__buf_2
+Xoutput269 net269 VSS VSS VDD VDD ex_ctrl[9] sky130_fd_sc_hd__buf_2
+Xoutput270 net270 VSS VSS VDD VDD ex_exc sky130_fd_sc_hd__buf_2
+Xoutput271 net271 VSS VSS VDD VDD ex_exc_cause[0] sky130_fd_sc_hd__buf_2
+Xoutput272 net272 VSS VSS VDD VDD ex_exc_cause[1] sky130_fd_sc_hd__buf_2
+Xoutput273 net273 VSS VSS VDD VDD ex_exc_cause[2] sky130_fd_sc_hd__buf_2
+Xoutput274 net274 VSS VSS VDD VDD ex_exc_cause[3] sky130_fd_sc_hd__buf_2
+Xoutput275 net275 VSS VSS VDD VDD ex_exc_tval[0] sky130_fd_sc_hd__buf_2
+Xoutput276 net276 VSS VSS VDD VDD ex_exc_tval[10] sky130_fd_sc_hd__buf_2
+Xoutput277 net277 VSS VSS VDD VDD ex_exc_tval[11] sky130_fd_sc_hd__buf_2
+Xoutput278 net278 VSS VSS VDD VDD ex_exc_tval[12] sky130_fd_sc_hd__buf_2
+Xoutput279 net279 VSS VSS VDD VDD ex_exc_tval[13] sky130_fd_sc_hd__buf_2
+Xoutput280 net280 VSS VSS VDD VDD ex_exc_tval[14] sky130_fd_sc_hd__buf_2
+Xoutput281 net281 VSS VSS VDD VDD ex_exc_tval[15] sky130_fd_sc_hd__buf_2
+Xoutput282 net282 VSS VSS VDD VDD ex_exc_tval[1] sky130_fd_sc_hd__buf_2
+Xoutput283 net283 VSS VSS VDD VDD ex_exc_tval[2] sky130_fd_sc_hd__buf_2
+Xoutput284 net284 VSS VSS VDD VDD ex_exc_tval[3] sky130_fd_sc_hd__buf_2
+Xoutput285 net285 VSS VSS VDD VDD ex_exc_tval[4] sky130_fd_sc_hd__buf_2
+Xoutput286 net286 VSS VSS VDD VDD ex_exc_tval[5] sky130_fd_sc_hd__buf_2
+Xoutput287 net287 VSS VSS VDD VDD ex_exc_tval[6] sky130_fd_sc_hd__buf_2
+Xoutput288 net288 VSS VSS VDD VDD ex_exc_tval[7] sky130_fd_sc_hd__buf_2
+Xoutput289 net289 VSS VSS VDD VDD ex_exc_tval[8] sky130_fd_sc_hd__buf_2
+Xoutput290 net290 VSS VSS VDD VDD ex_exc_tval[9] sky130_fd_sc_hd__buf_2
+Xoutput291 net291 VSS VSS VDD VDD ex_imm[0] sky130_fd_sc_hd__buf_2
+Xoutput292 net292 VSS VSS VDD VDD ex_imm[10] sky130_fd_sc_hd__buf_2
+Xoutput293 net293 VSS VSS VDD VDD ex_imm[11] sky130_fd_sc_hd__buf_2
+Xoutput294 net294 VSS VSS VDD VDD ex_imm[12] sky130_fd_sc_hd__buf_2
+Xoutput295 net295 VSS VSS VDD VDD ex_imm[13] sky130_fd_sc_hd__buf_2
+Xoutput296 net296 VSS VSS VDD VDD ex_imm[14] sky130_fd_sc_hd__buf_2
+Xoutput297 net297 VSS VSS VDD VDD ex_imm[15] sky130_fd_sc_hd__buf_2
+Xoutput298 net298 VSS VSS VDD VDD ex_imm[1] sky130_fd_sc_hd__buf_2
+Xoutput299 net299 VSS VSS VDD VDD ex_imm[2] sky130_fd_sc_hd__buf_2
+Xoutput300 net300 VSS VSS VDD VDD ex_imm[3] sky130_fd_sc_hd__buf_2
+Xoutput301 net301 VSS VSS VDD VDD ex_imm[4] sky130_fd_sc_hd__buf_2
+Xoutput302 net302 VSS VSS VDD VDD ex_imm[5] sky130_fd_sc_hd__buf_2
+Xoutput303 net303 VSS VSS VDD VDD ex_imm[6] sky130_fd_sc_hd__buf_2
+Xoutput304 net304 VSS VSS VDD VDD ex_imm[7] sky130_fd_sc_hd__buf_2
+Xoutput305 net305 VSS VSS VDD VDD ex_imm[8] sky130_fd_sc_hd__buf_2
+Xoutput306 net306 VSS VSS VDD VDD ex_imm[9] sky130_fd_sc_hd__buf_2
+Xoutput307 net307 VSS VSS VDD VDD ex_inst[0] sky130_fd_sc_hd__buf_2
+Xoutput308 net308 VSS VSS VDD VDD ex_inst[10] sky130_fd_sc_hd__buf_2
+Xoutput309 net309 VSS VSS VDD VDD ex_inst[11] sky130_fd_sc_hd__buf_2
+Xoutput310 net310 VSS VSS VDD VDD ex_inst[12] sky130_fd_sc_hd__buf_2
+Xoutput311 net311 VSS VSS VDD VDD ex_inst[13] sky130_fd_sc_hd__buf_2
+Xoutput312 net312 VSS VSS VDD VDD ex_inst[14] sky130_fd_sc_hd__buf_2
+Xoutput313 net313 VSS VSS VDD VDD ex_inst[15] sky130_fd_sc_hd__buf_2
+Xoutput314 net314 VSS VSS VDD VDD ex_inst[16] sky130_fd_sc_hd__buf_2
+Xoutput315 net315 VSS VSS VDD VDD ex_inst[17] sky130_fd_sc_hd__buf_2
+Xoutput316 net316 VSS VSS VDD VDD ex_inst[18] sky130_fd_sc_hd__buf_2
+Xoutput317 net317 VSS VSS VDD VDD ex_inst[19] sky130_fd_sc_hd__buf_2
+Xoutput318 net318 VSS VSS VDD VDD ex_inst[1] sky130_fd_sc_hd__buf_2
+Xoutput319 net319 VSS VSS VDD VDD ex_inst[20] sky130_fd_sc_hd__buf_2
+Xoutput320 net320 VSS VSS VDD VDD ex_inst[21] sky130_fd_sc_hd__buf_2
+Xoutput321 net321 VSS VSS VDD VDD ex_inst[22] sky130_fd_sc_hd__buf_2
+Xoutput322 net322 VSS VSS VDD VDD ex_inst[23] sky130_fd_sc_hd__buf_2
+Xoutput323 net323 VSS VSS VDD VDD ex_inst[24] sky130_fd_sc_hd__buf_2
+Xoutput324 net324 VSS VSS VDD VDD ex_inst[25] sky130_fd_sc_hd__buf_2
+Xoutput325 net325 VSS VSS VDD VDD ex_inst[26] sky130_fd_sc_hd__buf_2
+Xoutput326 net326 VSS VSS VDD VDD ex_inst[27] sky130_fd_sc_hd__buf_2
+Xoutput327 net327 VSS VSS VDD VDD ex_inst[28] sky130_fd_sc_hd__buf_2
+Xoutput328 net328 VSS VSS VDD VDD ex_inst[29] sky130_fd_sc_hd__buf_2
+Xoutput329 net329 VSS VSS VDD VDD ex_inst[2] sky130_fd_sc_hd__buf_2
+Xoutput330 net330 VSS VSS VDD VDD ex_inst[30] sky130_fd_sc_hd__buf_2
+Xoutput331 net331 VSS VSS VDD VDD ex_inst[31] sky130_fd_sc_hd__buf_2
+Xoutput332 net332 VSS VSS VDD VDD ex_inst[3] sky130_fd_sc_hd__buf_2
+Xoutput333 net333 VSS VSS VDD VDD ex_inst[4] sky130_fd_sc_hd__buf_2
+Xoutput334 net334 VSS VSS VDD VDD ex_inst[5] sky130_fd_sc_hd__buf_2
+Xoutput335 net335 VSS VSS VDD VDD ex_inst[6] sky130_fd_sc_hd__buf_2
+Xoutput336 net336 VSS VSS VDD VDD ex_inst[7] sky130_fd_sc_hd__buf_2
+Xoutput337 net337 VSS VSS VDD VDD ex_inst[8] sky130_fd_sc_hd__buf_2
+Xoutput338 net338 VSS VSS VDD VDD ex_inst[9] sky130_fd_sc_hd__buf_2
+Xoutput339 net339 VSS VSS VDD VDD ex_pc[0] sky130_fd_sc_hd__buf_2
+Xoutput340 net340 VSS VSS VDD VDD ex_pc[10] sky130_fd_sc_hd__buf_2
+Xoutput341 net341 VSS VSS VDD VDD ex_pc[11] sky130_fd_sc_hd__buf_2
+Xoutput342 net342 VSS VSS VDD VDD ex_pc[12] sky130_fd_sc_hd__buf_2
+Xoutput343 net343 VSS VSS VDD VDD ex_pc[13] sky130_fd_sc_hd__buf_2
+Xoutput344 net344 VSS VSS VDD VDD ex_pc[14] sky130_fd_sc_hd__buf_2
+Xoutput345 net345 VSS VSS VDD VDD ex_pc[15] sky130_fd_sc_hd__buf_2
+Xoutput346 net346 VSS VSS VDD VDD ex_pc[1] sky130_fd_sc_hd__buf_2
+Xoutput347 net347 VSS VSS VDD VDD ex_pc[2] sky130_fd_sc_hd__buf_2
+Xoutput348 net348 VSS VSS VDD VDD ex_pc[3] sky130_fd_sc_hd__buf_2
+Xoutput349 net349 VSS VSS VDD VDD ex_pc[4] sky130_fd_sc_hd__buf_2
+Xoutput350 net350 VSS VSS VDD VDD ex_pc[5] sky130_fd_sc_hd__buf_2
+Xoutput351 net351 VSS VSS VDD VDD ex_pc[6] sky130_fd_sc_hd__buf_2
+Xoutput352 net352 VSS VSS VDD VDD ex_pc[7] sky130_fd_sc_hd__buf_2
+Xoutput353 net353 VSS VSS VDD VDD ex_pc[8] sky130_fd_sc_hd__buf_2
+Xoutput354 net354 VSS VSS VDD VDD ex_pc[9] sky130_fd_sc_hd__buf_2
+Xoutput355 net355 VSS VSS VDD VDD ex_pred_taken sky130_fd_sc_hd__buf_2
+Xoutput356 net356 VSS VSS VDD VDD ex_rd[0] sky130_fd_sc_hd__buf_2
+Xoutput357 net357 VSS VSS VDD VDD ex_rd[1] sky130_fd_sc_hd__buf_2
+Xoutput358 net358 VSS VSS VDD VDD ex_rd[2] sky130_fd_sc_hd__buf_2
+Xoutput359 net359 VSS VSS VDD VDD ex_rd[3] sky130_fd_sc_hd__buf_2
+Xoutput360 net360 VSS VSS VDD VDD ex_rs1[0] sky130_fd_sc_hd__buf_2
+Xoutput361 net361 VSS VSS VDD VDD ex_rs1[1] sky130_fd_sc_hd__buf_2
+Xoutput362 net362 VSS VSS VDD VDD ex_rs1[2] sky130_fd_sc_hd__buf_2
+Xoutput363 net363 VSS VSS VDD VDD ex_rs1[3] sky130_fd_sc_hd__buf_2
+Xoutput364 net364 VSS VSS VDD VDD ex_rs1_data[0] sky130_fd_sc_hd__buf_2
+Xoutput365 net365 VSS VSS VDD VDD ex_rs1_data[10] sky130_fd_sc_hd__buf_2
+Xoutput366 net366 VSS VSS VDD VDD ex_rs1_data[11] sky130_fd_sc_hd__buf_2
+Xoutput367 net367 VSS VSS VDD VDD ex_rs1_data[12] sky130_fd_sc_hd__buf_2
+Xoutput368 net368 VSS VSS VDD VDD ex_rs1_data[13] sky130_fd_sc_hd__buf_2
+Xoutput369 net369 VSS VSS VDD VDD ex_rs1_data[14] sky130_fd_sc_hd__buf_2
+Xoutput370 net370 VSS VSS VDD VDD ex_rs1_data[15] sky130_fd_sc_hd__buf_2
+Xoutput371 net371 VSS VSS VDD VDD ex_rs1_data[1] sky130_fd_sc_hd__buf_2
+Xoutput372 net372 VSS VSS VDD VDD ex_rs1_data[2] sky130_fd_sc_hd__buf_2
+Xoutput373 net373 VSS VSS VDD VDD ex_rs1_data[3] sky130_fd_sc_hd__buf_2
+Xoutput374 net374 VSS VSS VDD VDD ex_rs1_data[4] sky130_fd_sc_hd__buf_2
+Xoutput375 net375 VSS VSS VDD VDD ex_rs1_data[5] sky130_fd_sc_hd__buf_2
+Xoutput376 net376 VSS VSS VDD VDD ex_rs1_data[6] sky130_fd_sc_hd__buf_2
+Xoutput377 net377 VSS VSS VDD VDD ex_rs1_data[7] sky130_fd_sc_hd__buf_2
+Xoutput378 net378 VSS VSS VDD VDD ex_rs1_data[8] sky130_fd_sc_hd__buf_2
+Xoutput379 net379 VSS VSS VDD VDD ex_rs1_data[9] sky130_fd_sc_hd__buf_2
+Xoutput380 net380 VSS VSS VDD VDD ex_rs2[0] sky130_fd_sc_hd__buf_2
+Xoutput381 net381 VSS VSS VDD VDD ex_rs2[1] sky130_fd_sc_hd__buf_2
+Xoutput382 net382 VSS VSS VDD VDD ex_rs2[2] sky130_fd_sc_hd__buf_2
+Xoutput383 net383 VSS VSS VDD VDD ex_rs2[3] sky130_fd_sc_hd__buf_2
+Xoutput384 net384 VSS VSS VDD VDD ex_rs2_data[0] sky130_fd_sc_hd__buf_2
+Xoutput385 net385 VSS VSS VDD VDD ex_rs2_data[10] sky130_fd_sc_hd__buf_2
+Xoutput386 net386 VSS VSS VDD VDD ex_rs2_data[11] sky130_fd_sc_hd__buf_2
+Xoutput387 net387 VSS VSS VDD VDD ex_rs2_data[12] sky130_fd_sc_hd__buf_2
+Xoutput388 net388 VSS VSS VDD VDD ex_rs2_data[13] sky130_fd_sc_hd__buf_2
+Xoutput389 net389 VSS VSS VDD VDD ex_rs2_data[14] sky130_fd_sc_hd__buf_2
+Xoutput390 net390 VSS VSS VDD VDD ex_rs2_data[15] sky130_fd_sc_hd__buf_2
+Xoutput391 net391 VSS VSS VDD VDD ex_rs2_data[1] sky130_fd_sc_hd__buf_2
+Xoutput392 net392 VSS VSS VDD VDD ex_rs2_data[2] sky130_fd_sc_hd__buf_2
+Xoutput393 net393 VSS VSS VDD VDD ex_rs2_data[3] sky130_fd_sc_hd__buf_2
+Xoutput394 net394 VSS VSS VDD VDD ex_rs2_data[4] sky130_fd_sc_hd__buf_2
+Xoutput395 net395 VSS VSS VDD VDD ex_rs2_data[5] sky130_fd_sc_hd__buf_2
+Xoutput396 net396 VSS VSS VDD VDD ex_rs2_data[6] sky130_fd_sc_hd__buf_2
+Xoutput397 net397 VSS VSS VDD VDD ex_rs2_data[7] sky130_fd_sc_hd__buf_2
+Xoutput398 net398 VSS VSS VDD VDD ex_rs2_data[8] sky130_fd_sc_hd__buf_2
+Xoutput399 net399 VSS VSS VDD VDD ex_rs2_data[9] sky130_fd_sc_hd__buf_2
+Xoutput400 net400 VSS VSS VDD VDD ex_valid sky130_fd_sc_hd__buf_2
+Xoutput401 net401 VSS VSS VDD VDD id_exc sky130_fd_sc_hd__buf_2
+Xoutput402 net402 VSS VSS VDD VDD id_exc_cause[0] sky130_fd_sc_hd__buf_2
+Xoutput403 net403 VSS VSS VDD VDD id_exc_cause[1] sky130_fd_sc_hd__buf_2
+Xoutput404 net404 VSS VSS VDD VDD id_exc_cause[2] sky130_fd_sc_hd__buf_2
+Xoutput405 net405 VSS VSS VDD VDD id_exc_cause[3] sky130_fd_sc_hd__buf_2
+Xoutput406 net406 VSS VSS VDD VDD id_exc_tval[0] sky130_fd_sc_hd__buf_2
+Xoutput407 net407 VSS VSS VDD VDD id_exc_tval[10] sky130_fd_sc_hd__buf_2
+Xoutput408 net408 VSS VSS VDD VDD id_exc_tval[11] sky130_fd_sc_hd__buf_2
+Xoutput409 net409 VSS VSS VDD VDD id_exc_tval[12] sky130_fd_sc_hd__buf_2
+Xoutput410 net410 VSS VSS VDD VDD id_exc_tval[13] sky130_fd_sc_hd__buf_2
+Xoutput411 net411 VSS VSS VDD VDD id_exc_tval[14] sky130_fd_sc_hd__buf_2
+Xoutput412 net412 VSS VSS VDD VDD id_exc_tval[15] sky130_fd_sc_hd__buf_2
+Xoutput413 net413 VSS VSS VDD VDD id_exc_tval[1] sky130_fd_sc_hd__buf_2
+Xoutput414 net414 VSS VSS VDD VDD id_exc_tval[2] sky130_fd_sc_hd__buf_2
+Xoutput415 net415 VSS VSS VDD VDD id_exc_tval[3] sky130_fd_sc_hd__buf_2
+Xoutput416 net416 VSS VSS VDD VDD id_exc_tval[4] sky130_fd_sc_hd__buf_2
+Xoutput417 net417 VSS VSS VDD VDD id_exc_tval[5] sky130_fd_sc_hd__buf_2
+Xoutput418 net418 VSS VSS VDD VDD id_exc_tval[6] sky130_fd_sc_hd__buf_2
+Xoutput419 net419 VSS VSS VDD VDD id_exc_tval[7] sky130_fd_sc_hd__buf_2
+Xoutput420 net420 VSS VSS VDD VDD id_exc_tval[8] sky130_fd_sc_hd__buf_2
+Xoutput421 net421 VSS VSS VDD VDD id_exc_tval[9] sky130_fd_sc_hd__buf_2
+Xoutput422 net422 VSS VSS VDD VDD id_inst[0] sky130_fd_sc_hd__buf_2
+Xoutput423 net423 VSS VSS VDD VDD id_inst[10] sky130_fd_sc_hd__buf_2
+Xoutput424 net424 VSS VSS VDD VDD id_inst[11] sky130_fd_sc_hd__buf_2
+Xoutput425 net425 VSS VSS VDD VDD id_inst[12] sky130_fd_sc_hd__buf_2
+Xoutput426 net426 VSS VSS VDD VDD id_inst[13] sky130_fd_sc_hd__buf_2
+Xoutput427 net427 VSS VSS VDD VDD id_inst[14] sky130_fd_sc_hd__buf_2
+Xoutput428 net428 VSS VSS VDD VDD id_inst[15] sky130_fd_sc_hd__buf_2
+Xoutput429 net429 VSS VSS VDD VDD id_inst[16] sky130_fd_sc_hd__buf_2
+Xoutput430 net430 VSS VSS VDD VDD id_inst[17] sky130_fd_sc_hd__buf_2
+Xoutput431 net431 VSS VSS VDD VDD id_inst[18] sky130_fd_sc_hd__buf_2
+Xoutput432 net432 VSS VSS VDD VDD id_inst[19] sky130_fd_sc_hd__buf_2
+Xoutput433 net433 VSS VSS VDD VDD id_inst[1] sky130_fd_sc_hd__buf_2
+Xoutput434 net434 VSS VSS VDD VDD id_inst[20] sky130_fd_sc_hd__buf_2
+Xoutput435 net435 VSS VSS VDD VDD id_inst[21] sky130_fd_sc_hd__buf_2
+Xoutput436 net436 VSS VSS VDD VDD id_inst[22] sky130_fd_sc_hd__buf_2
+Xoutput437 net437 VSS VSS VDD VDD id_inst[23] sky130_fd_sc_hd__buf_2
+Xoutput438 net438 VSS VSS VDD VDD id_inst[24] sky130_fd_sc_hd__buf_2
+Xoutput439 net439 VSS VSS VDD VDD id_inst[25] sky130_fd_sc_hd__buf_2
+Xoutput440 net440 VSS VSS VDD VDD id_inst[26] sky130_fd_sc_hd__buf_2
+Xoutput441 net441 VSS VSS VDD VDD id_inst[27] sky130_fd_sc_hd__buf_2
+Xoutput442 net442 VSS VSS VDD VDD id_inst[28] sky130_fd_sc_hd__buf_2
+Xoutput443 net443 VSS VSS VDD VDD id_inst[29] sky130_fd_sc_hd__buf_2
+Xoutput444 net444 VSS VSS VDD VDD id_inst[2] sky130_fd_sc_hd__buf_2
+Xoutput445 net445 VSS VSS VDD VDD id_inst[30] sky130_fd_sc_hd__buf_2
+Xoutput446 net446 VSS VSS VDD VDD id_inst[31] sky130_fd_sc_hd__buf_2
+Xoutput447 net447 VSS VSS VDD VDD id_inst[3] sky130_fd_sc_hd__buf_2
+Xoutput448 net448 VSS VSS VDD VDD id_inst[4] sky130_fd_sc_hd__buf_2
+Xoutput449 net449 VSS VSS VDD VDD id_inst[5] sky130_fd_sc_hd__buf_2
+Xoutput450 net450 VSS VSS VDD VDD id_inst[6] sky130_fd_sc_hd__buf_2
+Xoutput451 net451 VSS VSS VDD VDD id_inst[7] sky130_fd_sc_hd__buf_2
+Xoutput452 net452 VSS VSS VDD VDD id_inst[8] sky130_fd_sc_hd__buf_2
+Xoutput453 net453 VSS VSS VDD VDD id_inst[9] sky130_fd_sc_hd__buf_2
+Xoutput454 net454 VSS VSS VDD VDD id_pc[0] sky130_fd_sc_hd__buf_2
+Xoutput455 net455 VSS VSS VDD VDD id_pc[10] sky130_fd_sc_hd__buf_2
+Xoutput456 net456 VSS VSS VDD VDD id_pc[11] sky130_fd_sc_hd__buf_2
+Xoutput457 net457 VSS VSS VDD VDD id_pc[12] sky130_fd_sc_hd__buf_2
+Xoutput458 net458 VSS VSS VDD VDD id_pc[13] sky130_fd_sc_hd__buf_2
+Xoutput459 net459 VSS VSS VDD VDD id_pc[14] sky130_fd_sc_hd__buf_2
+Xoutput460 net460 VSS VSS VDD VDD id_pc[15] sky130_fd_sc_hd__buf_2
+Xoutput461 net461 VSS VSS VDD VDD id_pc[1] sky130_fd_sc_hd__buf_2
+Xoutput462 net462 VSS VSS VDD VDD id_pc[2] sky130_fd_sc_hd__buf_2
+Xoutput463 net463 VSS VSS VDD VDD id_pc[3] sky130_fd_sc_hd__buf_2
+Xoutput464 net464 VSS VSS VDD VDD id_pc[4] sky130_fd_sc_hd__buf_2
+Xoutput465 net465 VSS VSS VDD VDD id_pc[5] sky130_fd_sc_hd__buf_2
+Xoutput466 net466 VSS VSS VDD VDD id_pc[6] sky130_fd_sc_hd__buf_2
+Xoutput467 net467 VSS VSS VDD VDD id_pc[7] sky130_fd_sc_hd__buf_2
+Xoutput468 net468 VSS VSS VDD VDD id_pc[8] sky130_fd_sc_hd__buf_2
+Xoutput469 net469 VSS VSS VDD VDD id_pc[9] sky130_fd_sc_hd__buf_2
+Xoutput470 net470 VSS VSS VDD VDD id_pred_taken sky130_fd_sc_hd__buf_2
+Xoutput471 net471 VSS VSS VDD VDD id_valid sky130_fd_sc_hd__buf_2
+Xoutput472 net472 VSS VSS VDD VDD mem_ctrl[0] sky130_fd_sc_hd__buf_2
+Xoutput473 net473 VSS VSS VDD VDD mem_ctrl[10] sky130_fd_sc_hd__buf_2
+Xoutput474 net474 VSS VSS VDD VDD mem_ctrl[11] sky130_fd_sc_hd__buf_2
+Xoutput475 net475 VSS VSS VDD VDD mem_ctrl[12] sky130_fd_sc_hd__buf_2
+Xoutput476 net476 VSS VSS VDD VDD mem_ctrl[13] sky130_fd_sc_hd__buf_2
+Xoutput477 net477 VSS VSS VDD VDD mem_ctrl[14] sky130_fd_sc_hd__buf_2
+Xoutput478 net478 VSS VSS VDD VDD mem_ctrl[15] sky130_fd_sc_hd__buf_2
+Xoutput479 net479 VSS VSS VDD VDD mem_ctrl[16] sky130_fd_sc_hd__buf_2
+Xoutput480 net480 VSS VSS VDD VDD mem_ctrl[17] sky130_fd_sc_hd__buf_2
+Xoutput481 net481 VSS VSS VDD VDD mem_ctrl[18] sky130_fd_sc_hd__buf_2
+Xoutput482 net482 VSS VSS VDD VDD mem_ctrl[19] sky130_fd_sc_hd__buf_2
+Xoutput483 net483 VSS VSS VDD VDD mem_ctrl[1] sky130_fd_sc_hd__buf_2
+Xoutput484 net484 VSS VSS VDD VDD mem_ctrl[20] sky130_fd_sc_hd__buf_2
+Xoutput485 net485 VSS VSS VDD VDD mem_ctrl[21] sky130_fd_sc_hd__buf_2
+Xoutput486 net486 VSS VSS VDD VDD mem_ctrl[22] sky130_fd_sc_hd__buf_2
+Xoutput487 net487 VSS VSS VDD VDD mem_ctrl[23] sky130_fd_sc_hd__buf_2
+Xoutput488 net488 VSS VSS VDD VDD mem_ctrl[24] sky130_fd_sc_hd__buf_2
+Xoutput489 net489 VSS VSS VDD VDD mem_ctrl[25] sky130_fd_sc_hd__buf_2
+Xoutput490 net490 VSS VSS VDD VDD mem_ctrl[26] sky130_fd_sc_hd__buf_2
+Xoutput491 net491 VSS VSS VDD VDD mem_ctrl[27] sky130_fd_sc_hd__buf_2
+Xoutput492 net492 VSS VSS VDD VDD mem_ctrl[28] sky130_fd_sc_hd__buf_2
+Xoutput493 net493 VSS VSS VDD VDD mem_ctrl[29] sky130_fd_sc_hd__buf_2
+Xoutput494 net494 VSS VSS VDD VDD mem_ctrl[2] sky130_fd_sc_hd__buf_2
+Xoutput495 net495 VSS VSS VDD VDD mem_ctrl[3] sky130_fd_sc_hd__buf_2
+Xoutput496 net496 VSS VSS VDD VDD mem_ctrl[4] sky130_fd_sc_hd__buf_2
+Xoutput497 net497 VSS VSS VDD VDD mem_ctrl[5] sky130_fd_sc_hd__buf_2
+Xoutput498 net498 VSS VSS VDD VDD mem_ctrl[6] sky130_fd_sc_hd__buf_2
+Xoutput499 net499 VSS VSS VDD VDD mem_ctrl[7] sky130_fd_sc_hd__buf_2
+Xoutput500 net500 VSS VSS VDD VDD mem_ctrl[8] sky130_fd_sc_hd__buf_2
+Xoutput501 net501 VSS VSS VDD VDD mem_ctrl[9] sky130_fd_sc_hd__buf_2
+Xoutput502 net502 VSS VSS VDD VDD mem_exc sky130_fd_sc_hd__buf_2
+Xoutput503 net503 VSS VSS VDD VDD mem_exc_cause[0] sky130_fd_sc_hd__buf_2
+Xoutput504 net504 VSS VSS VDD VDD mem_exc_cause[1] sky130_fd_sc_hd__buf_2
+Xoutput505 net505 VSS VSS VDD VDD mem_exc_cause[2] sky130_fd_sc_hd__buf_2
+Xoutput506 net506 VSS VSS VDD VDD mem_exc_cause[3] sky130_fd_sc_hd__buf_2
+Xoutput507 net507 VSS VSS VDD VDD mem_exc_tval[0] sky130_fd_sc_hd__buf_2
+Xoutput508 net508 VSS VSS VDD VDD mem_exc_tval[10] sky130_fd_sc_hd__buf_2
+Xoutput509 net509 VSS VSS VDD VDD mem_exc_tval[11] sky130_fd_sc_hd__buf_2
+Xoutput510 net510 VSS VSS VDD VDD mem_exc_tval[12] sky130_fd_sc_hd__buf_2
+Xoutput511 net511 VSS VSS VDD VDD mem_exc_tval[13] sky130_fd_sc_hd__buf_2
+Xoutput512 net512 VSS VSS VDD VDD mem_exc_tval[14] sky130_fd_sc_hd__buf_2
+Xoutput513 net513 VSS VSS VDD VDD mem_exc_tval[15] sky130_fd_sc_hd__buf_2
+Xoutput514 net514 VSS VSS VDD VDD mem_exc_tval[1] sky130_fd_sc_hd__buf_2
+Xoutput515 net515 VSS VSS VDD VDD mem_exc_tval[2] sky130_fd_sc_hd__buf_2
+Xoutput516 net516 VSS VSS VDD VDD mem_exc_tval[3] sky130_fd_sc_hd__buf_2
+Xoutput517 net517 VSS VSS VDD VDD mem_exc_tval[4] sky130_fd_sc_hd__buf_2
+Xoutput518 net518 VSS VSS VDD VDD mem_exc_tval[5] sky130_fd_sc_hd__buf_2
+Xoutput519 net519 VSS VSS VDD VDD mem_exc_tval[6] sky130_fd_sc_hd__buf_2
+Xoutput520 net520 VSS VSS VDD VDD mem_exc_tval[7] sky130_fd_sc_hd__buf_2
+Xoutput521 net521 VSS VSS VDD VDD mem_exc_tval[8] sky130_fd_sc_hd__buf_2
+Xoutput522 net522 VSS VSS VDD VDD mem_exc_tval[9] sky130_fd_sc_hd__buf_2
+Xoutput523 net523 VSS VSS VDD VDD mem_inst[0] sky130_fd_sc_hd__buf_2
+Xoutput524 net524 VSS VSS VDD VDD mem_inst[10] sky130_fd_sc_hd__buf_2
+Xoutput525 net525 VSS VSS VDD VDD mem_inst[11] sky130_fd_sc_hd__buf_2
+Xoutput526 net526 VSS VSS VDD VDD mem_inst[12] sky130_fd_sc_hd__buf_2
+Xoutput527 net527 VSS VSS VDD VDD mem_inst[13] sky130_fd_sc_hd__buf_2
+Xoutput528 net528 VSS VSS VDD VDD mem_inst[14] sky130_fd_sc_hd__buf_2
+Xoutput529 net529 VSS VSS VDD VDD mem_inst[15] sky130_fd_sc_hd__buf_2
+Xoutput530 net530 VSS VSS VDD VDD mem_inst[16] sky130_fd_sc_hd__buf_2
+Xoutput531 net531 VSS VSS VDD VDD mem_inst[17] sky130_fd_sc_hd__buf_2
+Xoutput532 net532 VSS VSS VDD VDD mem_inst[18] sky130_fd_sc_hd__buf_2
+Xoutput533 net533 VSS VSS VDD VDD mem_inst[19] sky130_fd_sc_hd__buf_2
+Xoutput534 net534 VSS VSS VDD VDD mem_inst[1] sky130_fd_sc_hd__buf_2
+Xoutput535 net535 VSS VSS VDD VDD mem_inst[20] sky130_fd_sc_hd__buf_2
+Xoutput536 net536 VSS VSS VDD VDD mem_inst[21] sky130_fd_sc_hd__buf_2
+Xoutput537 net537 VSS VSS VDD VDD mem_inst[22] sky130_fd_sc_hd__buf_2
+Xoutput538 net538 VSS VSS VDD VDD mem_inst[23] sky130_fd_sc_hd__buf_2
+Xoutput539 net539 VSS VSS VDD VDD mem_inst[24] sky130_fd_sc_hd__buf_2
+Xoutput540 net540 VSS VSS VDD VDD mem_inst[25] sky130_fd_sc_hd__buf_2
+Xoutput541 net541 VSS VSS VDD VDD mem_inst[26] sky130_fd_sc_hd__buf_2
+Xoutput542 net542 VSS VSS VDD VDD mem_inst[27] sky130_fd_sc_hd__buf_2
+Xoutput543 net543 VSS VSS VDD VDD mem_inst[28] sky130_fd_sc_hd__buf_2
+Xoutput544 net544 VSS VSS VDD VDD mem_inst[29] sky130_fd_sc_hd__buf_2
+Xoutput545 net545 VSS VSS VDD VDD mem_inst[2] sky130_fd_sc_hd__buf_2
+Xoutput546 net546 VSS VSS VDD VDD mem_inst[30] sky130_fd_sc_hd__buf_2
+Xoutput547 net547 VSS VSS VDD VDD mem_inst[31] sky130_fd_sc_hd__buf_2
+Xoutput548 net548 VSS VSS VDD VDD mem_inst[3] sky130_fd_sc_hd__buf_2
+Xoutput549 net549 VSS VSS VDD VDD mem_inst[4] sky130_fd_sc_hd__buf_2
+Xoutput550 net550 VSS VSS VDD VDD mem_inst[5] sky130_fd_sc_hd__buf_2
+Xoutput551 net551 VSS VSS VDD VDD mem_inst[6] sky130_fd_sc_hd__buf_2
+Xoutput552 net552 VSS VSS VDD VDD mem_inst[7] sky130_fd_sc_hd__buf_2
+Xoutput553 net553 VSS VSS VDD VDD mem_inst[8] sky130_fd_sc_hd__buf_2
+Xoutput554 net554 VSS VSS VDD VDD mem_inst[9] sky130_fd_sc_hd__buf_2
+Xoutput555 net555 VSS VSS VDD VDD mem_pc[0] sky130_fd_sc_hd__buf_2
+Xoutput556 net556 VSS VSS VDD VDD mem_pc[10] sky130_fd_sc_hd__buf_2
+Xoutput557 net557 VSS VSS VDD VDD mem_pc[11] sky130_fd_sc_hd__buf_2
+Xoutput558 net558 VSS VSS VDD VDD mem_pc[12] sky130_fd_sc_hd__buf_2
+Xoutput559 net559 VSS VSS VDD VDD mem_pc[13] sky130_fd_sc_hd__buf_2
+Xoutput560 net560 VSS VSS VDD VDD mem_pc[14] sky130_fd_sc_hd__buf_2
+Xoutput561 net561 VSS VSS VDD VDD mem_pc[15] sky130_fd_sc_hd__buf_2
+Xoutput562 net562 VSS VSS VDD VDD mem_pc[1] sky130_fd_sc_hd__buf_2
+Xoutput563 net563 VSS VSS VDD VDD mem_pc[2] sky130_fd_sc_hd__buf_2
+Xoutput564 net564 VSS VSS VDD VDD mem_pc[3] sky130_fd_sc_hd__buf_2
+Xoutput565 net565 VSS VSS VDD VDD mem_pc[4] sky130_fd_sc_hd__buf_2
+Xoutput566 net566 VSS VSS VDD VDD mem_pc[5] sky130_fd_sc_hd__buf_2
+Xoutput567 net567 VSS VSS VDD VDD mem_pc[6] sky130_fd_sc_hd__buf_2
+Xoutput568 net568 VSS VSS VDD VDD mem_pc[7] sky130_fd_sc_hd__buf_2
+Xoutput569 net569 VSS VSS VDD VDD mem_pc[8] sky130_fd_sc_hd__buf_2
+Xoutput570 net570 VSS VSS VDD VDD mem_pc[9] sky130_fd_sc_hd__buf_2
+Xoutput571 net571 VSS VSS VDD VDD mem_rd[0] sky130_fd_sc_hd__buf_2
+Xoutput572 net572 VSS VSS VDD VDD mem_rd[1] sky130_fd_sc_hd__buf_2
+Xoutput573 net573 VSS VSS VDD VDD mem_rd[2] sky130_fd_sc_hd__buf_2
+Xoutput574 net574 VSS VSS VDD VDD mem_rd[3] sky130_fd_sc_hd__buf_2
+Xoutput575 net575 VSS VSS VDD VDD mem_result[0] sky130_fd_sc_hd__buf_2
+Xoutput576 net576 VSS VSS VDD VDD mem_result[10] sky130_fd_sc_hd__buf_2
+Xoutput577 net577 VSS VSS VDD VDD mem_result[11] sky130_fd_sc_hd__buf_2
+Xoutput578 net578 VSS VSS VDD VDD mem_result[12] sky130_fd_sc_hd__buf_2
+Xoutput579 net579 VSS VSS VDD VDD mem_result[13] sky130_fd_sc_hd__buf_2
+Xoutput580 net580 VSS VSS VDD VDD mem_result[14] sky130_fd_sc_hd__buf_2
+Xoutput581 net581 VSS VSS VDD VDD mem_result[15] sky130_fd_sc_hd__buf_2
+Xoutput582 net582 VSS VSS VDD VDD mem_result[1] sky130_fd_sc_hd__buf_2
+Xoutput583 net583 VSS VSS VDD VDD mem_result[2] sky130_fd_sc_hd__buf_2
+Xoutput584 net584 VSS VSS VDD VDD mem_result[3] sky130_fd_sc_hd__buf_2
+Xoutput585 net585 VSS VSS VDD VDD mem_result[4] sky130_fd_sc_hd__buf_2
+Xoutput586 net586 VSS VSS VDD VDD mem_result[5] sky130_fd_sc_hd__buf_2
+Xoutput587 net587 VSS VSS VDD VDD mem_result[6] sky130_fd_sc_hd__buf_2
+Xoutput588 net588 VSS VSS VDD VDD mem_result[7] sky130_fd_sc_hd__buf_2
+Xoutput589 net589 VSS VSS VDD VDD mem_result[8] sky130_fd_sc_hd__buf_2
+Xoutput590 net590 VSS VSS VDD VDD mem_result[9] sky130_fd_sc_hd__buf_2
+Xoutput591 net591 VSS VSS VDD VDD mem_store_data[0] sky130_fd_sc_hd__buf_2
+Xoutput592 net592 VSS VSS VDD VDD mem_store_data[10] sky130_fd_sc_hd__buf_2
+Xoutput593 net593 VSS VSS VDD VDD mem_store_data[11] sky130_fd_sc_hd__buf_2
+Xoutput594 net594 VSS VSS VDD VDD mem_store_data[12] sky130_fd_sc_hd__buf_2
+Xoutput595 net595 VSS VSS VDD VDD mem_store_data[13] sky130_fd_sc_hd__buf_2
+Xoutput596 net596 VSS VSS VDD VDD mem_store_data[14] sky130_fd_sc_hd__buf_2
+Xoutput597 net597 VSS VSS VDD VDD mem_store_data[15] sky130_fd_sc_hd__buf_2
+Xoutput598 net598 VSS VSS VDD VDD mem_store_data[1] sky130_fd_sc_hd__buf_2
+Xoutput599 net599 VSS VSS VDD VDD mem_store_data[2] sky130_fd_sc_hd__buf_2
+Xoutput600 net600 VSS VSS VDD VDD mem_store_data[3] sky130_fd_sc_hd__buf_2
+Xoutput601 net601 VSS VSS VDD VDD mem_store_data[4] sky130_fd_sc_hd__buf_2
+Xoutput602 net602 VSS VSS VDD VDD mem_store_data[5] sky130_fd_sc_hd__buf_2
+Xoutput603 net603 VSS VSS VDD VDD mem_store_data[6] sky130_fd_sc_hd__buf_2
+Xoutput604 net604 VSS VSS VDD VDD mem_store_data[7] sky130_fd_sc_hd__buf_2
+Xoutput605 net605 VSS VSS VDD VDD mem_store_data[8] sky130_fd_sc_hd__buf_2
+Xoutput606 net606 VSS VSS VDD VDD mem_store_data[9] sky130_fd_sc_hd__buf_2
+Xoutput607 net607 VSS VSS VDD VDD mem_valid sky130_fd_sc_hd__buf_2
+Xoutput608 net608 VSS VSS VDD VDD wb_inst[0] sky130_fd_sc_hd__buf_2
+Xoutput609 net609 VSS VSS VDD VDD wb_inst[10] sky130_fd_sc_hd__buf_2
+Xoutput610 net610 VSS VSS VDD VDD wb_inst[11] sky130_fd_sc_hd__buf_2
+Xoutput611 net611 VSS VSS VDD VDD wb_inst[12] sky130_fd_sc_hd__buf_2
+Xoutput612 net612 VSS VSS VDD VDD wb_inst[13] sky130_fd_sc_hd__buf_2
+Xoutput613 net613 VSS VSS VDD VDD wb_inst[14] sky130_fd_sc_hd__buf_2
+Xoutput614 net614 VSS VSS VDD VDD wb_inst[15] sky130_fd_sc_hd__buf_2
+Xoutput615 net615 VSS VSS VDD VDD wb_inst[16] sky130_fd_sc_hd__buf_2
+Xoutput616 net616 VSS VSS VDD VDD wb_inst[17] sky130_fd_sc_hd__buf_2
+Xoutput617 net617 VSS VSS VDD VDD wb_inst[18] sky130_fd_sc_hd__buf_2
+Xoutput618 net618 VSS VSS VDD VDD wb_inst[19] sky130_fd_sc_hd__buf_2
+Xoutput619 net619 VSS VSS VDD VDD wb_inst[1] sky130_fd_sc_hd__buf_2
+Xoutput620 net620 VSS VSS VDD VDD wb_inst[20] sky130_fd_sc_hd__buf_2
+Xoutput621 net621 VSS VSS VDD VDD wb_inst[21] sky130_fd_sc_hd__buf_2
+Xoutput622 net622 VSS VSS VDD VDD wb_inst[22] sky130_fd_sc_hd__buf_2
+Xoutput623 net623 VSS VSS VDD VDD wb_inst[23] sky130_fd_sc_hd__buf_2
+Xoutput624 net624 VSS VSS VDD VDD wb_inst[24] sky130_fd_sc_hd__buf_2
+Xoutput625 net625 VSS VSS VDD VDD wb_inst[25] sky130_fd_sc_hd__buf_2
+Xoutput626 net626 VSS VSS VDD VDD wb_inst[26] sky130_fd_sc_hd__buf_2
+Xoutput627 net627 VSS VSS VDD VDD wb_inst[27] sky130_fd_sc_hd__buf_2
+Xoutput628 net628 VSS VSS VDD VDD wb_inst[28] sky130_fd_sc_hd__buf_2
+Xoutput629 net629 VSS VSS VDD VDD wb_inst[29] sky130_fd_sc_hd__buf_2
+Xoutput630 net630 VSS VSS VDD VDD wb_inst[2] sky130_fd_sc_hd__buf_2
+Xoutput631 net631 VSS VSS VDD VDD wb_inst[30] sky130_fd_sc_hd__buf_2
+Xoutput632 net632 VSS VSS VDD VDD wb_inst[31] sky130_fd_sc_hd__buf_2
+Xoutput633 net633 VSS VSS VDD VDD wb_inst[3] sky130_fd_sc_hd__buf_2
+Xoutput634 net634 VSS VSS VDD VDD wb_inst[4] sky130_fd_sc_hd__buf_2
+Xoutput635 net635 VSS VSS VDD VDD wb_inst[5] sky130_fd_sc_hd__buf_2
+Xoutput636 net636 VSS VSS VDD VDD wb_inst[6] sky130_fd_sc_hd__buf_2
+Xoutput637 net637 VSS VSS VDD VDD wb_inst[7] sky130_fd_sc_hd__buf_2
+Xoutput638 net638 VSS VSS VDD VDD wb_inst[8] sky130_fd_sc_hd__buf_2
+Xoutput639 net639 VSS VSS VDD VDD wb_inst[9] sky130_fd_sc_hd__buf_2
+Xoutput640 net640 VSS VSS VDD VDD wb_pc[0] sky130_fd_sc_hd__buf_2
+Xoutput641 net641 VSS VSS VDD VDD wb_pc[10] sky130_fd_sc_hd__buf_2
+Xoutput642 net642 VSS VSS VDD VDD wb_pc[11] sky130_fd_sc_hd__buf_2
+Xoutput643 net643 VSS VSS VDD VDD wb_pc[12] sky130_fd_sc_hd__buf_2
+Xoutput644 net644 VSS VSS VDD VDD wb_pc[13] sky130_fd_sc_hd__buf_2
+Xoutput645 net645 VSS VSS VDD VDD wb_pc[14] sky130_fd_sc_hd__buf_2
+Xoutput646 net646 VSS VSS VDD VDD wb_pc[15] sky130_fd_sc_hd__buf_2
+Xoutput647 net647 VSS VSS VDD VDD wb_pc[1] sky130_fd_sc_hd__buf_2
+Xoutput648 net648 VSS VSS VDD VDD wb_pc[2] sky130_fd_sc_hd__buf_2
+Xoutput649 net649 VSS VSS VDD VDD wb_pc[3] sky130_fd_sc_hd__buf_2
+Xoutput650 net650 VSS VSS VDD VDD wb_pc[4] sky130_fd_sc_hd__buf_2
+Xoutput651 net651 VSS VSS VDD VDD wb_pc[5] sky130_fd_sc_hd__buf_2
+Xoutput652 net652 VSS VSS VDD VDD wb_pc[6] sky130_fd_sc_hd__buf_2
+Xoutput653 net653 VSS VSS VDD VDD wb_pc[7] sky130_fd_sc_hd__buf_2
+Xoutput654 net654 VSS VSS VDD VDD wb_pc[8] sky130_fd_sc_hd__buf_2
+Xoutput655 net655 VSS VSS VDD VDD wb_pc[9] sky130_fd_sc_hd__buf_2
+Xoutput656 net656 VSS VSS VDD VDD wb_rd[0] sky130_fd_sc_hd__buf_2
+Xoutput657 net657 VSS VSS VDD VDD wb_rd[1] sky130_fd_sc_hd__buf_2
+Xoutput658 net658 VSS VSS VDD VDD wb_rd[2] sky130_fd_sc_hd__buf_2
+Xoutput659 net659 VSS VSS VDD VDD wb_rd[3] sky130_fd_sc_hd__buf_2
+Xoutput660 net660 VSS VSS VDD VDD wb_rf_wen sky130_fd_sc_hd__buf_2
+Xoutput661 net661 VSS VSS VDD VDD wb_valid sky130_fd_sc_hd__buf_2
+Xoutput662 net662 VSS VSS VDD VDD wb_wdata[0] sky130_fd_sc_hd__buf_2
+Xoutput663 net663 VSS VSS VDD VDD wb_wdata[10] sky130_fd_sc_hd__buf_2
+Xoutput664 net664 VSS VSS VDD VDD wb_wdata[11] sky130_fd_sc_hd__buf_2
+Xoutput665 net665 VSS VSS VDD VDD wb_wdata[12] sky130_fd_sc_hd__buf_2
+Xoutput666 net666 VSS VSS VDD VDD wb_wdata[13] sky130_fd_sc_hd__buf_2
+Xoutput667 net667 VSS VSS VDD VDD wb_wdata[14] sky130_fd_sc_hd__buf_2
+Xoutput668 net668 VSS VSS VDD VDD wb_wdata[15] sky130_fd_sc_hd__buf_2
+Xoutput669 net669 VSS VSS VDD VDD wb_wdata[1] sky130_fd_sc_hd__buf_2
+Xoutput670 net670 VSS VSS VDD VDD wb_wdata[2] sky130_fd_sc_hd__buf_2
+Xoutput671 net671 VSS VSS VDD VDD wb_wdata[3] sky130_fd_sc_hd__buf_2
+Xoutput672 net672 VSS VSS VDD VDD wb_wdata[4] sky130_fd_sc_hd__buf_2
+Xoutput673 net673 VSS VSS VDD VDD wb_wdata[5] sky130_fd_sc_hd__buf_2
+Xoutput674 net674 VSS VSS VDD VDD wb_wdata[6] sky130_fd_sc_hd__buf_2
+Xoutput675 net675 VSS VSS VDD VDD wb_wdata[7] sky130_fd_sc_hd__buf_2
+Xoutput676 net676 VSS VSS VDD VDD wb_wdata[8] sky130_fd_sc_hd__buf_2
+Xoutput677 net677 VSS VSS VDD VDD wb_wdata[9] sky130_fd_sc_hd__buf_2
+Xmax_cap678 _0211_ VSS VSS VDD VDD net678 sky130_fd_sc_hd__buf_12
+Xload_slew679 net146 VSS VSS VDD VDD net679 sky130_fd_sc_hd__buf_12
+Xclkbuf_leaf_0_clk clknet_2_0__leaf_clk VSS VSS VDD VDD clknet_leaf_0_clk sky130_fd_sc_hd__clkbuf_8
+Xclkbuf_leaf_1_clk clknet_2_0__leaf_clk VSS VSS VDD VDD clknet_leaf_1_clk sky130_fd_sc_hd__clkbuf_8
+Xclkbuf_leaf_2_clk clknet_2_0__leaf_clk VSS VSS VDD VDD clknet_leaf_2_clk sky130_fd_sc_hd__clkbuf_8
+Xclkbuf_leaf_3_clk clknet_2_0__leaf_clk VSS VSS VDD VDD clknet_leaf_3_clk sky130_fd_sc_hd__clkbuf_8
+Xclkbuf_leaf_4_clk clknet_2_1__leaf_clk VSS VSS VDD VDD clknet_leaf_4_clk sky130_fd_sc_hd__clkbuf_8
+Xclkbuf_leaf_5_clk clknet_2_1__leaf_clk VSS VSS VDD VDD clknet_leaf_5_clk sky130_fd_sc_hd__clkbuf_8
+Xclkbuf_leaf_6_clk clknet_2_1__leaf_clk VSS VSS VDD VDD clknet_leaf_6_clk sky130_fd_sc_hd__clkbuf_8
+Xclkbuf_leaf_7_clk clknet_2_1__leaf_clk VSS VSS VDD VDD clknet_leaf_7_clk sky130_fd_sc_hd__clkbuf_8
+Xclkbuf_leaf_8_clk clknet_2_1__leaf_clk VSS VSS VDD VDD clknet_leaf_8_clk sky130_fd_sc_hd__clkbuf_8
+Xclkbuf_leaf_9_clk clknet_2_1__leaf_clk VSS VSS VDD VDD clknet_leaf_9_clk sky130_fd_sc_hd__clkbuf_8
+Xclkbuf_leaf_10_clk clknet_2_1__leaf_clk VSS VSS VDD VDD clknet_leaf_10_clk sky130_fd_sc_hd__clkbuf_8
+Xclkbuf_leaf_11_clk clknet_2_1__leaf_clk VSS VSS VDD VDD clknet_leaf_11_clk sky130_fd_sc_hd__clkbuf_8
+Xclkbuf_leaf_12_clk clknet_2_1__leaf_clk VSS VSS VDD VDD clknet_leaf_12_clk sky130_fd_sc_hd__clkbuf_8
+Xclkbuf_leaf_13_clk clknet_2_1__leaf_clk VSS VSS VDD VDD clknet_leaf_13_clk sky130_fd_sc_hd__clkbuf_8
+Xclkbuf_leaf_14_clk clknet_2_3__leaf_clk VSS VSS VDD VDD clknet_leaf_14_clk sky130_fd_sc_hd__clkbuf_8
+Xclkbuf_leaf_15_clk clknet_2_3__leaf_clk VSS VSS VDD VDD clknet_leaf_15_clk sky130_fd_sc_hd__clkbuf_8
+Xclkbuf_leaf_16_clk clknet_2_3__leaf_clk VSS VSS VDD VDD clknet_leaf_16_clk sky130_fd_sc_hd__clkbuf_8
+Xclkbuf_leaf_17_clk clknet_2_3__leaf_clk VSS VSS VDD VDD clknet_leaf_17_clk sky130_fd_sc_hd__clkbuf_8
+Xclkbuf_leaf_18_clk clknet_2_3__leaf_clk VSS VSS VDD VDD clknet_leaf_18_clk sky130_fd_sc_hd__clkbuf_8
+Xclkbuf_leaf_19_clk clknet_2_3__leaf_clk VSS VSS VDD VDD clknet_leaf_19_clk sky130_fd_sc_hd__clkbuf_8
+Xclkbuf_leaf_20_clk clknet_2_3__leaf_clk VSS VSS VDD VDD clknet_leaf_20_clk sky130_fd_sc_hd__clkbuf_8
+Xclkbuf_leaf_21_clk clknet_2_3__leaf_clk VSS VSS VDD VDD clknet_leaf_21_clk sky130_fd_sc_hd__clkbuf_8
+Xclkbuf_leaf_22_clk clknet_2_3__leaf_clk VSS VSS VDD VDD clknet_leaf_22_clk sky130_fd_sc_hd__clkbuf_8
+Xclkbuf_leaf_23_clk clknet_2_3__leaf_clk VSS VSS VDD VDD clknet_leaf_23_clk sky130_fd_sc_hd__clkbuf_8
+Xclkbuf_leaf_24_clk clknet_2_3__leaf_clk VSS VSS VDD VDD clknet_leaf_24_clk sky130_fd_sc_hd__clkbuf_8
+Xclkbuf_leaf_25_clk clknet_2_2__leaf_clk VSS VSS VDD VDD clknet_leaf_25_clk sky130_fd_sc_hd__clkbuf_8
+Xclkbuf_leaf_26_clk clknet_2_2__leaf_clk VSS VSS VDD VDD clknet_leaf_26_clk sky130_fd_sc_hd__clkbuf_8
+Xclkbuf_leaf_27_clk clknet_2_2__leaf_clk VSS VSS VDD VDD clknet_leaf_27_clk sky130_fd_sc_hd__clkbuf_8
+Xclkbuf_leaf_28_clk clknet_2_2__leaf_clk VSS VSS VDD VDD clknet_leaf_28_clk sky130_fd_sc_hd__clkbuf_8
+Xclkbuf_leaf_29_clk clknet_2_2__leaf_clk VSS VSS VDD VDD clknet_leaf_29_clk sky130_fd_sc_hd__clkbuf_8
+Xclkbuf_leaf_30_clk clknet_2_2__leaf_clk VSS VSS VDD VDD clknet_leaf_30_clk sky130_fd_sc_hd__clkbuf_8
+Xclkbuf_leaf_31_clk clknet_2_2__leaf_clk VSS VSS VDD VDD clknet_leaf_31_clk sky130_fd_sc_hd__clkbuf_8
+Xclkbuf_leaf_32_clk clknet_2_2__leaf_clk VSS VSS VDD VDD clknet_leaf_32_clk sky130_fd_sc_hd__clkbuf_8
+Xclkbuf_leaf_33_clk clknet_2_2__leaf_clk VSS VSS VDD VDD clknet_leaf_33_clk sky130_fd_sc_hd__clkbuf_8
+Xclkbuf_leaf_34_clk clknet_2_2__leaf_clk VSS VSS VDD VDD clknet_leaf_34_clk sky130_fd_sc_hd__clkbuf_8
+Xclkbuf_leaf_35_clk clknet_2_0__leaf_clk VSS VSS VDD VDD clknet_leaf_35_clk sky130_fd_sc_hd__clkbuf_8
+Xclkbuf_leaf_36_clk clknet_2_0__leaf_clk VSS VSS VDD VDD clknet_leaf_36_clk sky130_fd_sc_hd__clkbuf_8
+Xclkbuf_leaf_37_clk clknet_2_0__leaf_clk VSS VSS VDD VDD clknet_leaf_37_clk sky130_fd_sc_hd__clkbuf_8
+Xclkbuf_leaf_38_clk clknet_2_0__leaf_clk VSS VSS VDD VDD clknet_leaf_38_clk sky130_fd_sc_hd__clkbuf_8
+Xclkbuf_leaf_39_clk clknet_2_0__leaf_clk VSS VSS VDD VDD clknet_leaf_39_clk sky130_fd_sc_hd__clkbuf_8
+Xclkbuf_leaf_40_clk clknet_2_0__leaf_clk VSS VSS VDD VDD clknet_leaf_40_clk sky130_fd_sc_hd__clkbuf_8
+Xclkbuf_leaf_41_clk clknet_2_0__leaf_clk VSS VSS VDD VDD clknet_leaf_41_clk sky130_fd_sc_hd__clkbuf_8
+Xclkbuf_leaf_42_clk clknet_2_0__leaf_clk VSS VSS VDD VDD clknet_leaf_42_clk sky130_fd_sc_hd__clkbuf_8
+Xclkbuf_0_clk clk VSS VSS VDD VDD clknet_0_clk sky130_fd_sc_hd__clkbuf_16
+Xclkbuf_2_0__f_clk clknet_0_clk VSS VSS VDD VDD clknet_2_0__leaf_clk sky130_fd_sc_hd__clkbuf_16
+Xclkbuf_2_1__f_clk clknet_0_clk VSS VSS VDD VDD clknet_2_1__leaf_clk sky130_fd_sc_hd__clkbuf_16
+Xclkbuf_2_2__f_clk clknet_0_clk VSS VSS VDD VDD clknet_2_2__leaf_clk sky130_fd_sc_hd__clkbuf_16
+Xclkbuf_2_3__f_clk clknet_0_clk VSS VSS VDD VDD clknet_2_3__leaf_clk sky130_fd_sc_hd__clkbuf_16
+Xclkload0 clknet_2_1__leaf_clk VSS VSS VDD VDD __nc1 sky130_fd_sc_hd__clkinvlp_4
+Xclkload1 clknet_2_2__leaf_clk VSS VSS VDD VDD __nc2 sky130_fd_sc_hd__clkinvlp_4
+Xclkload2 clknet_2_3__leaf_clk VSS VSS VDD VDD __nc3 sky130_fd_sc_hd__clkbuf_8
+Xclkload3 clknet_leaf_0_clk VSS VSS VDD VDD __nc4 sky130_fd_sc_hd__clkinv_1
+Xclkload4 clknet_leaf_1_clk VSS VSS VDD VDD __nc5 sky130_fd_sc_hd__clkbuf_4
+Xclkload5 clknet_leaf_2_clk VSS VSS VDD VDD __nc6 sky130_fd_sc_hd__clkinv_2
+Xclkload6 clknet_leaf_3_clk VSS VSS VDD VDD __nc7 sky130_fd_sc_hd__clkinv_2
+Xclkload7 clknet_leaf_35_clk VSS VSS VDD VDD __nc8 sky130_fd_sc_hd__clkinv_2
+Xclkload8 clknet_leaf_36_clk VSS VSS VDD VDD __nc9 sky130_fd_sc_hd__clkbuf_4
+Xclkload9 clknet_leaf_37_clk VSS VSS VDD VDD __nc10 sky130_fd_sc_hd__clkinv_1
+Xclkload10 clknet_leaf_39_clk VSS VSS VDD VDD __nc11 sky130_fd_sc_hd__clkinv_1
+Xclkload11 clknet_leaf_40_clk VSS VSS VDD VDD __nc12 sky130_fd_sc_hd__clkbuf_4
+Xclkload12 clknet_leaf_42_clk VSS VSS VDD VDD __nc13 sky130_fd_sc_hd__bufinv_16
+Xclkload13 clknet_leaf_4_clk VSS VSS VDD VDD __nc14 sky130_fd_sc_hd__clkbuf_4
+Xclkload14 clknet_leaf_5_clk VSS VSS VDD VDD __nc15 sky130_fd_sc_hd__clkinv_1
+Xclkload15 clknet_leaf_6_clk VSS VSS VDD VDD __nc16 sky130_fd_sc_hd__clkbuf_4
+Xclkload16 clknet_leaf_8_clk VSS VSS VDD VDD __nc17 sky130_fd_sc_hd__clkbuf_4
+Xclkload17 clknet_leaf_9_clk VSS VSS VDD VDD __nc18 sky130_fd_sc_hd__clkinv_1
+Xclkload18 clknet_leaf_10_clk VSS VSS VDD VDD __nc19 sky130_fd_sc_hd__clkinv_2
+Xclkload19 clknet_leaf_11_clk VSS VSS VDD VDD __nc20 sky130_fd_sc_hd__clkinv_1
+Xclkload20 clknet_leaf_12_clk VSS VSS VDD VDD __nc21 sky130_fd_sc_hd__clkinv_1
+Xclkload21 clknet_leaf_13_clk VSS VSS VDD VDD __nc22 sky130_fd_sc_hd__clkinv_1
+Xclkload22 clknet_leaf_25_clk VSS VSS VDD VDD __nc23 sky130_fd_sc_hd__clkbuf_4
+Xclkload23 clknet_leaf_26_clk VSS VSS VDD VDD __nc24 sky130_fd_sc_hd__clkinv_1
+Xclkload24 clknet_leaf_27_clk VSS VSS VDD VDD __nc25 sky130_fd_sc_hd__clkinv_1
+Xclkload25 clknet_leaf_28_clk VSS VSS VDD VDD __nc26 sky130_fd_sc_hd__clkinv_1
+Xclkload26 clknet_leaf_30_clk VSS VSS VDD VDD __nc27 sky130_fd_sc_hd__clkinv_1
+Xclkload27 clknet_leaf_32_clk VSS VSS VDD VDD __nc28 sky130_fd_sc_hd__clkinv_1
+Xclkload28 clknet_leaf_33_clk VSS VSS VDD VDD __nc29 sky130_fd_sc_hd__clkinv_2
+Xclkload29 clknet_leaf_34_clk VSS VSS VDD VDD __nc30 sky130_fd_sc_hd__clkinv_1
+Xclkload30 clknet_leaf_14_clk VSS VSS VDD VDD __nc31 sky130_fd_sc_hd__clkbuf_8
+Xclkload31 clknet_leaf_15_clk VSS VSS VDD VDD __nc32 sky130_fd_sc_hd__clkbuf_4
+Xclkload32 clknet_leaf_18_clk VSS VSS VDD VDD __nc33 sky130_fd_sc_hd__clkbuf_8
+Xclkload33 clknet_leaf_19_clk VSS VSS VDD VDD __nc34 sky130_fd_sc_hd__clkbuf_4
+Xclkload34 clknet_leaf_20_clk VSS VSS VDD VDD __nc35 sky130_fd_sc_hd__clkbuf_8
+Xclkload35 clknet_leaf_21_clk VSS VSS VDD VDD __nc36 sky130_fd_sc_hd__clkbuf_4
+Xclkload36 clknet_leaf_22_clk VSS VSS VDD VDD __nc37 sky130_fd_sc_hd__clkbuf_8
+Xclkload37 clknet_leaf_23_clk VSS VSS VDD VDD __nc38 sky130_fd_sc_hd__clkbuf_8
+Xclkload38 clknet_leaf_24_clk VSS VSS VDD VDD __nc39 sky130_fd_sc_hd__clkbuf_8
+XANTENNA_1 ex_store_data[13] VSS VSS VDD VDD sky130_fd_sc_hd__diode_2
+XANTENNA_2 id_imm[13] VSS VSS VDD VDD sky130_fd_sc_hd__diode_2
+XANTENNA_3 id_rs2_data[15] VSS VSS VDD VDD sky130_fd_sc_hd__diode_2
+XANTENNA_4 id_rs1_data[6] VSS VSS VDD VDD sky130_fd_sc_hd__diode_2
+XANTENNA_5 net220 VSS VSS VDD VDD sky130_fd_sc_hd__diode_2
+.ends

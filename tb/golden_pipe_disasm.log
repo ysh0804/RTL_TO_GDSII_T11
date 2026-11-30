@@ -1,0 +1,12 @@
+c000001 IF 0000 | ID ---- bubble | EX ---- bubble | MEM ---- bubble | WB ---- bubble | -
+c000002 IF 0004 | ID 0000 addi x1,x0,5 | EX ---- bubble | MEM ---- bubble | WB ---- bubble | -
+c000003 IF 0008 | ID 0004 lh x5,0(x2) | EX 0000 addi x1,x0,5 | MEM ---- bubble | WB ---- bubble | -
+c000004 IF 000c | ID 0008 add x6,x5,x1 | EX 0004 lh x5,0(x2) | MEM 0000 addi x1,x0,5 | WB ---- bubble | LU
+c000005 IF 000c | ID 0008 add x6,x5,x1 | EX ---- bubble | MEM 0004 lh x5,0(x2) | WB 0000 addi x1,x0,5 | MS
+c000006 IF 000c | ID 0008 add x6,x5,x1 | EX ---- bubble | MEM 0004 lh x5,0(x2) | WB ---- bubble | -
+c000007 IF 0010 | ID 000c mul x7,x6,x1 | EX 0008 add x6,x5,x1 | MEM ---- bubble | WB 0004 lh x5,0(x2) | -
+c000008 IF 0014 | ID 0010 beq x0,x0,0x0040 | EX 000c mul x7,x6,x1 | MEM 0008 add x6,x5,x1 | WB ---- bubble | MD
+c000009 IF 0014 | ID 0010 beq x0,x0,0x0040 | EX 000c mul x7,x6,x1 | MEM ---- bubble | WB 0008 add x6,x5,x1 | -
+c000010 IF 0018 | ID 0014 sh x6,2(x2) | EX 0010 beq x0,x0,0x0040 | MEM 000c mul x7,x6,x1 | WB ---- bubble | BR
+c000011 IF 0040 | ID ---- bubble | EX ---- bubble | MEM 0010 beq x0,x0,0x0040 | WB 000c mul x7,x6,x1 | TR
+c000012 IF 0080 | ID ---- bubble | EX ---- bubble | MEM ---- bubble | WB ---- bubble | LU MD MS BR TR MR

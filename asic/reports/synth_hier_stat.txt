@@ -1,0 +1,124 @@
+
+9. Printing statistics.
+
+=== pipeline_top ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       73 wires
+      684 wire bits
+       73 public wires
+      684 public wire bits
+       73 ports
+      684 port bits
+        4 submodules
+        1   pipe_ex_mem
+        1   pipe_id_ex
+        1   pipe_if_id
+        1   pipe_mem_wb
+
+=== pipe_mem_wb ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       19 wires
+      147 wire bits
+       16 public wires
+      144 public wire bits
+       16 ports
+      144 port bits
+       73 cells
+        1   $_ANDNOT_
+       32   $_DFFE_PP_
+        1   $_ORNOT_
+        1   $_OR_
+       34   $_SDFFE_PP0P_
+        3   $_SDFFE_PP1P_
+        1   $_SDFF_PP0_
+
+=== pipe_ex_mem ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       26 wires
+      278 wire bits
+       24 public wires
+      276 public wire bits
+       24 ports
+      276 port bits
+      138 cells
+        1   $_ANDNOT_
+       68   $_DFFE_PP_
+        1   $_OR_
+       65   $_SDFFE_PP0P_
+        3   $_SDFFE_PP1P_
+
+=== pipe_id_ex ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       34 wires
+      328 wire bits
+       32 public wires
+      326 public wire bits
+       32 ports
+      326 port bits
+      163 cells
+        1   $_ANDNOT_
+       92   $_DFFE_PP_
+        1   $_OR_
+       66   $_SDFFE_PP0P_
+        3   $_SDFFE_PP1P_
+
+=== pipe_if_id ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       20 wires
+      148 wire bits
+       18 public wires
+      146 public wire bits
+       18 ports
+      146 port bits
+       73 cells
+        1   $_ANDNOT_
+       36   $_DFFE_PP_
+        1   $_OR_
+       32   $_SDFFE_PP0P_
+        3   $_SDFFE_PP1P_
+
+=== design hierarchy ===
+
+        +----------Count including submodules.
+        | 
+      447 pipeline_top
+      138 pipe_ex_mem
+      163 pipe_id_ex
+       73 pipe_if_id
+       73 pipe_mem_wb
+
+        +----------Count including submodules.
+        | 
+      172 wires
+     1585 wire bits
+      163 public wires
+     1576 public wire bits
+      163 ports
+     1576 port bits
+        - memories
+        - memory bits
+        - processes
+      447 cells
+        4   $_ANDNOT_
+      228   $_DFFE_PP_
+        1   $_ORNOT_
+        4   $_OR_
+      197   $_SDFFE_PP0P_
+       12   $_SDFFE_PP1P_
+        1   $_SDFF_PP0_
+        4 submodules
+        1   pipe_ex_mem
+        1   pipe_id_ex
+        1   pipe_if_id
+        1   pipe_mem_wb
+

@@ -1,0 +1,6 @@
+die area            : 211.220 x 211.680 um = 44711 um^2
+target utilisation  : 40 % (synthesised cells 14005.9 um^2 / core)
+core area           : 34543.1 um^2
+std cells (no fill) : 2095 instances, 19049.5 um^2
+final utilisation   : 55.1 %
+filler cells        : 2611 instances, 15493.6 um^2

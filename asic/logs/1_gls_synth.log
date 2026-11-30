@@ -1,0 +1,4 @@
+VCD info: dumpfile results/gls_synth.vcd opened for output.
+GLS: 5000 cycles compared, 0 output-vector mismatches, 0 cycles with X on any output
+PASS
+../tb/tb_gls.v:193: $finish called at 100160000 (1ps)

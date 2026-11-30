@@ -1,0 +1,1986 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2026  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.71 (git sha1 b4c586fd3, Release, GNU /usr/bin/c++ 13.3.0)
+[TCL: yosys -import] Command name collision: found pre-existing command `cd' -> skip.
+[TCL: yosys -import] Command name collision: found pre-existing command `eval' -> skip.
+[TCL: yosys -import] Command name collision: found pre-existing command `exec' -> skip.
+[TCL: yosys -import] Command name collision: found pre-existing command `read' -> skip.
+[TCL: yosys -import] Command name collision: found pre-existing command `trace' -> skip.
+
+1. Executing Liberty frontend: /opt/orfs/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib
+Imported 428 cell types from liberty file.
+
+2. Executing Verilog-2005 frontend: ../rtl/pipe_if_id.v
+Parsing Verilog input from `../rtl/pipe_if_id.v' to AST representation.
+Generating RTLIL representation for module `\pipe_if_id'.
+Successfully finished Verilog frontend.
+
+3. Executing Verilog-2005 frontend: ../rtl/pipe_id_ex.v
+Parsing Verilog input from `../rtl/pipe_id_ex.v' to AST representation.
+Generating RTLIL representation for module `\pipe_id_ex'.
+Successfully finished Verilog frontend.
+
+4. Executing Verilog-2005 frontend: ../rtl/pipe_ex_mem.v
+Parsing Verilog input from `../rtl/pipe_ex_mem.v' to AST representation.
+Generating RTLIL representation for module `\pipe_ex_mem'.
+Successfully finished Verilog frontend.
+
+5. Executing Verilog-2005 frontend: ../rtl/pipe_mem_wb.v
+Parsing Verilog input from `../rtl/pipe_mem_wb.v' to AST representation.
+Generating RTLIL representation for module `\pipe_mem_wb'.
+Successfully finished Verilog frontend.
+
+6. Executing Verilog-2005 frontend: ../rtl/pipeline_top.v
+Parsing Verilog input from `../rtl/pipeline_top.v' to AST representation.
+Generating RTLIL representation for module `\pipeline_top'.
+Successfully finished Verilog frontend.
+
+7. Executing HIERARCHY pass (managing design hierarchy).
+
+7.1. Analyzing design hierarchy..
+Top module:  \pipeline_top
+Used module:     \pipe_mem_wb
+Used module:     \pipe_ex_mem
+Used module:     \pipe_id_ex
+Used module:     \pipe_if_id
+
+7.2. Analyzing design hierarchy..
+Top module:  \pipeline_top
+Used module:     \pipe_mem_wb
+Used module:     \pipe_ex_mem
+Used module:     \pipe_id_ex
+Used module:     \pipe_if_id
+Removed 0 unused modules.
+
+8. Executing SYNTH pass.
+
+8.1. Executing HIERARCHY pass (managing design hierarchy).
+
+8.1.1. Analyzing design hierarchy..
+Top module:  \pipeline_top
+Used module:     \pipe_mem_wb
+Used module:     \pipe_ex_mem
+Used module:     \pipe_id_ex
+Used module:     \pipe_if_id
+
+8.1.2. Analyzing design hierarchy..
+Top module:  \pipeline_top
+Used module:     \pipe_mem_wb
+Used module:     \pipe_ex_mem
+Used module:     \pipe_id_ex
+Used module:     \pipe_if_id
+Removed 0 unused modules.
+
+8.2. Executing PROC pass (convert processes to netlists).
+
+8.2.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+8.2.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Marked 2 switch rules as full_case in process $../rtl/pipe_mem_wb.v:18$proc$7 in module pipe_mem_wb.
+Marked 1 switch rules as full_case in process $../rtl/pipe_ex_mem.v:26$proc$5 in module pipe_ex_mem.
+Marked 1 switch rules as full_case in process $../rtl/pipe_id_ex.v:34$proc$3 in module pipe_id_ex.
+Marked 1 switch rules as full_case in process $../rtl/pipe_if_id.v:20$proc$1 in module pipe_if_id.
+Removed a total of 0 dead cases.
+
+8.2.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 1 redundant assignment.
+Promoted 0 assignments to connections.
+
+8.2.4. Executing PROC_INIT pass (extract init attributes).
+
+8.2.5. Executing PROC_ARST pass (detect async resets in processes).
+
+8.2.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+<suppressed ~8 debug messages>
+
+8.2.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+Creating decoders for process `\pipe_mem_wb.$../rtl/pipe_mem_wb.v:18$proc$7'.
+     1/6: $0\wb_valid[0:0]
+     2/6: $0\wb_wdata[15:0]
+     3/6: $0\wb_rf_wen[0:0]
+     4/6: $0\wb_rd[3:0]
+     5/6: $0\wb_inst[31:0]
+     6/6: $0\wb_pc[15:0]
+Creating decoders for process `\pipe_ex_mem.$../rtl/pipe_ex_mem.v:26$proc$5'.
+     1/10: $0\mem_exc_tval[15:0]
+     2/10: $0\mem_exc_cause[3:0]
+     3/10: $0\mem_exc[0:0]
+     4/10: $0\mem_rd[3:0]
+     5/10: $0\mem_store_data[15:0]
+     6/10: $0\mem_result[15:0]
+     7/10: $0\mem_ctrl[29:0]
+     8/10: $0\mem_inst[31:0]
+     9/10: $0\mem_pc[15:0]
+    10/10: $0\mem_valid[0:0]
+Creating decoders for process `\pipe_id_ex.$../rtl/pipe_id_ex.v:34$proc$3'.
+     1/14: $0\ex_exc_tval[15:0]
+     2/14: $0\ex_exc_cause[3:0]
+     3/14: $0\ex_exc[0:0]
+     4/14: $0\ex_rd[3:0]
+     5/14: $0\ex_rs2[3:0]
+     6/14: $0\ex_rs1[3:0]
+     7/14: $0\ex_rs2_data[15:0]
+     8/14: $0\ex_rs1_data[15:0]
+     9/14: $0\ex_imm[15:0]
+    10/14: $0\ex_ctrl[29:0]
+    11/14: $0\ex_pred_taken[0:0]
+    12/14: $0\ex_inst[31:0]
+    13/14: $0\ex_pc[15:0]
+    14/14: $0\ex_valid[0:0]
+Creating decoders for process `\pipe_if_id.$../rtl/pipe_if_id.v:20$proc$1'.
+     1/7: $0\id_exc_tval[15:0]
+     2/7: $0\id_exc_cause[3:0]
+     3/7: $0\id_exc[0:0]
+     4/7: $0\id_pred_taken[0:0]
+     5/7: $0\id_inst[31:0]
+     6/7: $0\id_pc[15:0]
+     7/7: $0\id_valid[0:0]
+
+8.2.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+
+8.2.9. Executing PROC_DFF pass (convert process syncs to FFs).
+Creating register for signal `\pipe_mem_wb.\wb_valid' using process `\pipe_mem_wb.$../rtl/pipe_mem_wb.v:18$proc$7'.
+  created $dff cell `$procdff$200' with positive edge clock.
+Creating register for signal `\pipe_mem_wb.\wb_pc' using process `\pipe_mem_wb.$../rtl/pipe_mem_wb.v:18$proc$7'.
+  created $dff cell `$procdff$201' with positive edge clock.
+Creating register for signal `\pipe_mem_wb.\wb_inst' using process `\pipe_mem_wb.$../rtl/pipe_mem_wb.v:18$proc$7'.
+  created $dff cell `$procdff$202' with positive edge clock.
+Creating register for signal `\pipe_mem_wb.\wb_rd' using process `\pipe_mem_wb.$../rtl/pipe_mem_wb.v:18$proc$7'.
+  created $dff cell `$procdff$203' with positive edge clock.
+Creating register for signal `\pipe_mem_wb.\wb_rf_wen' using process `\pipe_mem_wb.$../rtl/pipe_mem_wb.v:18$proc$7'.
+  created $dff cell `$procdff$204' with positive edge clock.
+Creating register for signal `\pipe_mem_wb.\wb_wdata' using process `\pipe_mem_wb.$../rtl/pipe_mem_wb.v:18$proc$7'.
+  created $dff cell `$procdff$205' with positive edge clock.
+Creating register for signal `\pipe_ex_mem.\mem_valid' using process `\pipe_ex_mem.$../rtl/pipe_ex_mem.v:26$proc$5'.
+  created $dff cell `$procdff$206' with positive edge clock.
+Creating register for signal `\pipe_ex_mem.\mem_pc' using process `\pipe_ex_mem.$../rtl/pipe_ex_mem.v:26$proc$5'.
+  created $dff cell `$procdff$207' with positive edge clock.
+Creating register for signal `\pipe_ex_mem.\mem_inst' using process `\pipe_ex_mem.$../rtl/pipe_ex_mem.v:26$proc$5'.
+  created $dff cell `$procdff$208' with positive edge clock.
+Creating register for signal `\pipe_ex_mem.\mem_ctrl' using process `\pipe_ex_mem.$../rtl/pipe_ex_mem.v:26$proc$5'.
+  created $dff cell `$procdff$209' with positive edge clock.
+Creating register for signal `\pipe_ex_mem.\mem_result' using process `\pipe_ex_mem.$../rtl/pipe_ex_mem.v:26$proc$5'.
+  created $dff cell `$procdff$210' with positive edge clock.
+Creating register for signal `\pipe_ex_mem.\mem_store_data' using process `\pipe_ex_mem.$../rtl/pipe_ex_mem.v:26$proc$5'.
+  created $dff cell `$procdff$211' with positive edge clock.
+Creating register for signal `\pipe_ex_mem.\mem_rd' using process `\pipe_ex_mem.$../rtl/pipe_ex_mem.v:26$proc$5'.
+  created $dff cell `$procdff$212' with positive edge clock.
+Creating register for signal `\pipe_ex_mem.\mem_exc' using process `\pipe_ex_mem.$../rtl/pipe_ex_mem.v:26$proc$5'.
+  created $dff cell `$procdff$213' with positive edge clock.
+Creating register for signal `\pipe_ex_mem.\mem_exc_cause' using process `\pipe_ex_mem.$../rtl/pipe_ex_mem.v:26$proc$5'.
+  created $dff cell `$procdff$214' with positive edge clock.
+Creating register for signal `\pipe_ex_mem.\mem_exc_tval' using process `\pipe_ex_mem.$../rtl/pipe_ex_mem.v:26$proc$5'.
+  created $dff cell `$procdff$215' with positive edge clock.
+Creating register for signal `\pipe_id_ex.\ex_valid' using process `\pipe_id_ex.$../rtl/pipe_id_ex.v:34$proc$3'.
+  created $dff cell `$procdff$216' with positive edge clock.
+Creating register for signal `\pipe_id_ex.\ex_pc' using process `\pipe_id_ex.$../rtl/pipe_id_ex.v:34$proc$3'.
+  created $dff cell `$procdff$217' with positive edge clock.
+Creating register for signal `\pipe_id_ex.\ex_inst' using process `\pipe_id_ex.$../rtl/pipe_id_ex.v:34$proc$3'.
+  created $dff cell `$procdff$218' with positive edge clock.
+Creating register for signal `\pipe_id_ex.\ex_pred_taken' using process `\pipe_id_ex.$../rtl/pipe_id_ex.v:34$proc$3'.
+  created $dff cell `$procdff$219' with positive edge clock.
+Creating register for signal `\pipe_id_ex.\ex_ctrl' using process `\pipe_id_ex.$../rtl/pipe_id_ex.v:34$proc$3'.
+  created $dff cell `$procdff$220' with positive edge clock.
+Creating register for signal `\pipe_id_ex.\ex_imm' using process `\pipe_id_ex.$../rtl/pipe_id_ex.v:34$proc$3'.
+  created $dff cell `$procdff$221' with positive edge clock.
+Creating register for signal `\pipe_id_ex.\ex_rs1_data' using process `\pipe_id_ex.$../rtl/pipe_id_ex.v:34$proc$3'.
+  created $dff cell `$procdff$222' with positive edge clock.
+Creating register for signal `\pipe_id_ex.\ex_rs2_data' using process `\pipe_id_ex.$../rtl/pipe_id_ex.v:34$proc$3'.
+  created $dff cell `$procdff$223' with positive edge clock.
+Creating register for signal `\pipe_id_ex.\ex_rs1' using process `\pipe_id_ex.$../rtl/pipe_id_ex.v:34$proc$3'.
+  created $dff cell `$procdff$224' with positive edge clock.
+Creating register for signal `\pipe_id_ex.\ex_rs2' using process `\pipe_id_ex.$../rtl/pipe_id_ex.v:34$proc$3'.
+  created $dff cell `$procdff$225' with positive edge clock.
+Creating register for signal `\pipe_id_ex.\ex_rd' using process `\pipe_id_ex.$../rtl/pipe_id_ex.v:34$proc$3'.
+  created $dff cell `$procdff$226' with positive edge clock.
+Creating register for signal `\pipe_id_ex.\ex_exc' using process `\pipe_id_ex.$../rtl/pipe_id_ex.v:34$proc$3'.
+  created $dff cell `$procdff$227' with positive edge clock.
+Creating register for signal `\pipe_id_ex.\ex_exc_cause' using process `\pipe_id_ex.$../rtl/pipe_id_ex.v:34$proc$3'.
+  created $dff cell `$procdff$228' with positive edge clock.
+Creating register for signal `\pipe_id_ex.\ex_exc_tval' using process `\pipe_id_ex.$../rtl/pipe_id_ex.v:34$proc$3'.
+  created $dff cell `$procdff$229' with positive edge clock.
+Creating register for signal `\pipe_if_id.\id_valid' using process `\pipe_if_id.$../rtl/pipe_if_id.v:20$proc$1'.
+  created $dff cell `$procdff$230' with positive edge clock.
+Creating register for signal `\pipe_if_id.\id_pc' using process `\pipe_if_id.$../rtl/pipe_if_id.v:20$proc$1'.
+  created $dff cell `$procdff$231' with positive edge clock.
+Creating register for signal `\pipe_if_id.\id_inst' using process `\pipe_if_id.$../rtl/pipe_if_id.v:20$proc$1'.
+  created $dff cell `$procdff$232' with positive edge clock.
+Creating register for signal `\pipe_if_id.\id_pred_taken' using process `\pipe_if_id.$../rtl/pipe_if_id.v:20$proc$1'.
+  created $dff cell `$procdff$233' with positive edge clock.
+Creating register for signal `\pipe_if_id.\id_exc' using process `\pipe_if_id.$../rtl/pipe_if_id.v:20$proc$1'.
+  created $dff cell `$procdff$234' with positive edge clock.
+Creating register for signal `\pipe_if_id.\id_exc_cause' using process `\pipe_if_id.$../rtl/pipe_if_id.v:20$proc$1'.
+  created $dff cell `$procdff$235' with positive edge clock.
+Creating register for signal `\pipe_if_id.\id_exc_tval' using process `\pipe_if_id.$../rtl/pipe_if_id.v:20$proc$1'.
+  created $dff cell `$procdff$236' with positive edge clock.
+
+8.2.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+8.2.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Found and cleaned up 2 empty switches in `\pipe_mem_wb.$../rtl/pipe_mem_wb.v:18$proc$7'.
+Removing empty process `pipe_mem_wb.$../rtl/pipe_mem_wb.v:18$proc$7'.
+Found and cleaned up 2 empty switches in `\pipe_ex_mem.$../rtl/pipe_ex_mem.v:26$proc$5'.
+Removing empty process `pipe_ex_mem.$../rtl/pipe_ex_mem.v:26$proc$5'.
+Found and cleaned up 2 empty switches in `\pipe_id_ex.$../rtl/pipe_id_ex.v:34$proc$3'.
+Removing empty process `pipe_id_ex.$../rtl/pipe_id_ex.v:34$proc$3'.
+Found and cleaned up 2 empty switches in `\pipe_if_id.$../rtl/pipe_if_id.v:20$proc$1'.
+Removing empty process `pipe_if_id.$../rtl/pipe_if_id.v:20$proc$1'.
+Cleaned up 8 empty switches.
+
+8.2.12. Executing OPT_EXPR pass (perform const folding).
+Optimizing module pipeline_top.
+Optimizing module pipe_mem_wb.
+Optimizing module pipe_ex_mem.
+Optimizing module pipe_id_ex.
+Optimizing module pipe_if_id.
+
+8.3. Executing OPT_EXPR pass (perform const folding).
+Optimizing module pipeline_top.
+Optimizing module pipe_mem_wb.
+Optimizing module pipe_ex_mem.
+Optimizing module pipe_id_ex.
+Optimizing module pipe_if_id.
+
+8.4. Executing CHECK pass (checking for obvious problems).
+Checking module pipeline_top...
+Checking module pipe_mem_wb...
+Checking module pipe_ex_mem...
+Checking module pipe_id_ex...
+Checking module pipe_if_id...
+Found and reported 0 problems.
+
+8.5. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \pipeline_top..
+Finding unused cells or wires in module \pipe_mem_wb..
+Finding unused cells or wires in module \pipe_ex_mem..
+Finding unused cells or wires in module \pipe_id_ex..
+Finding unused cells or wires in module \pipe_if_id..
+Removed 0 unused cells and 111 unused wires.
+<suppressed ~4 debug messages>
+
+8.6. Executing OPT pass (performing simple optimizations).
+
+8.6.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module pipeline_top.
+Optimizing module pipe_mem_wb.
+Optimizing module pipe_ex_mem.
+Optimizing module pipe_id_ex.
+Optimizing module pipe_if_id.
+
+8.6.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\pipeline_top'.
+Computing hashes of 4 cells of `\pipeline_top'.
+Finding duplicate cells in `\pipeline_top'.
+Finding identical cells in module `\pipe_mem_wb'.
+Computing hashes of 19 cells of `\pipe_mem_wb'.
+Finding duplicate cells in `\pipe_mem_wb'.
+Finding identical cells in module `\pipe_ex_mem'.
+Computing hashes of 31 cells of `\pipe_ex_mem'.
+Finding duplicate cells in `\pipe_ex_mem'.
+Finding identical cells in module `\pipe_id_ex'.
+Computing hashes of 43 cells of `\pipe_id_ex'.
+Finding duplicate cells in `\pipe_id_ex'.
+Finding identical cells in module `\pipe_if_id'.
+Computing hashes of 22 cells of `\pipe_if_id'.
+Finding duplicate cells in `\pipe_if_id'.
+Removed a total of 0 cells.
+
+8.6.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \pipeline_top..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Running muxtree optimizer on module \pipe_mem_wb..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \pipe_ex_mem..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \pipe_id_ex..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \pipe_if_id..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~111 debug messages>
+
+8.6.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \pipeline_top.
+  Optimizing cells in module \pipe_mem_wb.
+  Optimizing cells in module \pipe_ex_mem.
+  Optimizing cells in module \pipe_id_ex.
+  Optimizing cells in module \pipe_if_id.
+Performed a total of 0 changes.
+
+8.6.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\pipeline_top'.
+Computing hashes of 4 cells of `\pipeline_top'.
+Finding duplicate cells in `\pipeline_top'.
+Finding identical cells in module `\pipe_mem_wb'.
+Computing hashes of 19 cells of `\pipe_mem_wb'.
+Finding duplicate cells in `\pipe_mem_wb'.
+Finding identical cells in module `\pipe_ex_mem'.
+Computing hashes of 31 cells of `\pipe_ex_mem'.
+Finding duplicate cells in `\pipe_ex_mem'.
+Finding identical cells in module `\pipe_id_ex'.
+Computing hashes of 43 cells of `\pipe_id_ex'.
+Finding duplicate cells in `\pipe_id_ex'.
+Finding identical cells in module `\pipe_if_id'.
+Computing hashes of 22 cells of `\pipe_if_id'.
+Finding duplicate cells in `\pipe_if_id'.
+Removed a total of 0 cells.
+
+8.6.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+8.6.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \pipeline_top..
+Finding unused cells or wires in module \pipe_mem_wb..
+Finding unused cells or wires in module \pipe_ex_mem..
+Finding unused cells or wires in module \pipe_id_ex..
+Finding unused cells or wires in module \pipe_if_id..
+
+8.6.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module pipeline_top.
+Optimizing module pipe_mem_wb.
+Optimizing module pipe_ex_mem.
+Optimizing module pipe_id_ex.
+Optimizing module pipe_if_id.
+
+8.6.9. Finished fast OPT passes. (There is nothing left to do.)
+
+8.7. Executing FSM pass (extract and optimize FSM).
+
+8.7.1. Executing FSM_DETECT pass (finding FSMs in design).
+
+8.7.2. Executing FSM_EXTRACT pass (extracting FSM from design).
+
+8.7.3. Executing FSM_OPT pass (simple optimizations of FSMs).
+
+8.7.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \pipeline_top..
+Finding unused cells or wires in module \pipe_mem_wb..
+Finding unused cells or wires in module \pipe_ex_mem..
+Finding unused cells or wires in module \pipe_id_ex..
+Finding unused cells or wires in module \pipe_if_id..
+
+8.7.5. Executing FSM_OPT pass (simple optimizations of FSMs).
+
+8.7.6. Executing FSM_RECODE pass (re-assigning FSM state encoding).
+
+8.7.7. Executing FSM_INFO pass (dumping all available information on FSM cells).
+
+8.7.8. Executing FSM_MAP pass (mapping FSMs to basic logic).
+
+8.8. Executing OPT pass (performing simple optimizations).
+
+8.8.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module pipeline_top.
+Optimizing module pipe_mem_wb.
+Optimizing module pipe_ex_mem.
+Optimizing module pipe_id_ex.
+Optimizing module pipe_if_id.
+
+8.8.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\pipeline_top'.
+Computing hashes of 4 cells of `\pipeline_top'.
+Finding duplicate cells in `\pipeline_top'.
+Finding identical cells in module `\pipe_mem_wb'.
+Computing hashes of 19 cells of `\pipe_mem_wb'.
+Finding duplicate cells in `\pipe_mem_wb'.
+Finding identical cells in module `\pipe_ex_mem'.
+Computing hashes of 31 cells of `\pipe_ex_mem'.
+Finding duplicate cells in `\pipe_ex_mem'.
+Finding identical cells in module `\pipe_id_ex'.
+Computing hashes of 43 cells of `\pipe_id_ex'.
+Finding duplicate cells in `\pipe_id_ex'.
+Finding identical cells in module `\pipe_if_id'.
+Computing hashes of 22 cells of `\pipe_if_id'.
+Finding duplicate cells in `\pipe_if_id'.
+Removed a total of 0 cells.
+
+8.8.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \pipeline_top..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Running muxtree optimizer on module \pipe_mem_wb..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \pipe_ex_mem..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \pipe_id_ex..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \pipe_if_id..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~111 debug messages>
+
+8.8.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \pipeline_top.
+  Optimizing cells in module \pipe_mem_wb.
+  Optimizing cells in module \pipe_ex_mem.
+  Optimizing cells in module \pipe_id_ex.
+  Optimizing cells in module \pipe_if_id.
+Performed a total of 0 changes.
+
+8.8.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\pipeline_top'.
+Computing hashes of 4 cells of `\pipeline_top'.
+Finding duplicate cells in `\pipeline_top'.
+Finding identical cells in module `\pipe_mem_wb'.
+Computing hashes of 19 cells of `\pipe_mem_wb'.
+Finding duplicate cells in `\pipe_mem_wb'.
+Finding identical cells in module `\pipe_ex_mem'.
+Computing hashes of 31 cells of `\pipe_ex_mem'.
+Finding duplicate cells in `\pipe_ex_mem'.
+Finding identical cells in module `\pipe_id_ex'.
+Computing hashes of 43 cells of `\pipe_id_ex'.
+Finding duplicate cells in `\pipe_id_ex'.
+Finding identical cells in module `\pipe_if_id'.
+Computing hashes of 22 cells of `\pipe_if_id'.
+Finding duplicate cells in `\pipe_if_id'.
+Removed a total of 0 cells.
+
+8.8.6. Executing OPT_DFF pass (perform DFF optimizations).
+Adding SRST signal on $procdff$200 ($dff) from module pipe_mem_wb (D = \mem_valid, Q = \wb_valid, rval = 1'0).
+Adding EN signal on $procdff$201 ($dff) from module pipe_mem_wb (D = \mem_pc, Q = \wb_pc).
+Adding SRST signal on $procdff$202 ($dff) from module pipe_mem_wb (D = $procmux$34_Y, Q = \wb_inst, rval = 19).
+Adding EN signal on $auto$ff.cc:337:slice$247 ($sdff) from module pipe_mem_wb (D = \mem_inst, Q = \wb_inst).
+Adding SRST signal on $procdff$203 ($dff) from module pipe_mem_wb (D = $procmux$28_Y, Q = \wb_rd, rval = 4'0000).
+Adding EN signal on $auto$ff.cc:337:slice$249 ($sdff) from module pipe_mem_wb (D = \mem_rd, Q = \wb_rd).
+Adding SRST signal on $procdff$204 ($dff) from module pipe_mem_wb (D = $procmux$22_Y, Q = \wb_rf_wen, rval = 1'0).
+Adding EN signal on $auto$ff.cc:337:slice$251 ($sdff) from module pipe_mem_wb (D = \mem_rf_wen, Q = \wb_rf_wen).
+Adding EN signal on $procdff$205 ($dff) from module pipe_mem_wb (D = \mem_wdata, Q = \wb_wdata).
+Adding SRST signal on $procdff$206 ($dff) from module pipe_ex_mem (D = $procmux$90_Y, Q = \mem_valid, rval = 1'0).
+Adding EN signal on $auto$ff.cc:337:slice$258 ($sdff) from module pipe_ex_mem (D = \ex_valid, Q = \mem_valid).
+Adding EN signal on $procdff$207 ($dff) from module pipe_ex_mem (D = \ex_pc, Q = \mem_pc).
+Adding SRST signal on $procdff$208 ($dff) from module pipe_ex_mem (D = $procmux$80_Y, Q = \mem_inst, rval = 19).
+Adding EN signal on $auto$ff.cc:337:slice$265 ($sdff) from module pipe_ex_mem (D = \ex_inst, Q = \mem_inst).
+Adding SRST signal on $procdff$209 ($dff) from module pipe_ex_mem (D = $procmux$75_Y, Q = \mem_ctrl, rval = 30'000000000000000000000000000000).
+Adding EN signal on $auto$ff.cc:337:slice$267 ($sdff) from module pipe_ex_mem (D = \ex_ctrl, Q = \mem_ctrl).
+Adding EN signal on $procdff$210 ($dff) from module pipe_ex_mem (D = \ex_result, Q = \mem_result).
+Adding EN signal on $procdff$211 ($dff) from module pipe_ex_mem (D = \ex_store_data, Q = \mem_store_data).
+Adding SRST signal on $procdff$212 ($dff) from module pipe_ex_mem (D = $procmux$60_Y, Q = \mem_rd, rval = 4'0000).
+Adding EN signal on $auto$ff.cc:337:slice$279 ($sdff) from module pipe_ex_mem (D = \ex_rd, Q = \mem_rd).
+Adding SRST signal on $procdff$213 ($dff) from module pipe_ex_mem (D = $procmux$55_Y, Q = \mem_exc, rval = 1'0).
+Adding EN signal on $auto$ff.cc:337:slice$281 ($sdff) from module pipe_ex_mem (D = \ex_exc, Q = \mem_exc).
+Adding EN signal on $procdff$214 ($dff) from module pipe_ex_mem (D = \ex_exc_cause, Q = \mem_exc_cause).
+Adding EN signal on $procdff$215 ($dff) from module pipe_ex_mem (D = \ex_exc_tval, Q = \mem_exc_tval).
+Adding SRST signal on $procdff$216 ($dff) from module pipe_id_ex (D = $procmux$160_Y, Q = \ex_valid, rval = 1'0).
+Adding EN signal on $auto$ff.cc:337:slice$293 ($sdff) from module pipe_id_ex (D = \id_valid, Q = \ex_valid).
+Adding EN signal on $procdff$217 ($dff) from module pipe_id_ex (D = \id_pc, Q = \ex_pc).
+Adding SRST signal on $procdff$218 ($dff) from module pipe_id_ex (D = $procmux$150_Y, Q = \ex_inst, rval = 19).
+Adding EN signal on $auto$ff.cc:337:slice$300 ($sdff) from module pipe_id_ex (D = \id_inst, Q = \ex_inst).
+Adding SRST signal on $procdff$219 ($dff) from module pipe_id_ex (D = $procmux$145_Y, Q = \ex_pred_taken, rval = 1'0).
+Adding EN signal on $auto$ff.cc:337:slice$302 ($sdff) from module pipe_id_ex (D = \id_pred_taken, Q = \ex_pred_taken).
+Adding SRST signal on $procdff$220 ($dff) from module pipe_id_ex (D = $procmux$140_Y, Q = \ex_ctrl, rval = 30'000000000000000000000000000000).
+Adding EN signal on $auto$ff.cc:337:slice$304 ($sdff) from module pipe_id_ex (D = \id_ctrl, Q = \ex_ctrl).
+Adding EN signal on $procdff$221 ($dff) from module pipe_id_ex (D = \id_imm, Q = \ex_imm).
+Adding EN signal on $procdff$222 ($dff) from module pipe_id_ex (D = \id_rs1_data, Q = \ex_rs1_data).
+Adding EN signal on $procdff$223 ($dff) from module pipe_id_ex (D = \id_rs2_data, Q = \ex_rs2_data).
+Adding EN signal on $procdff$224 ($dff) from module pipe_id_ex (D = \id_rs1, Q = \ex_rs1).
+Adding EN signal on $procdff$225 ($dff) from module pipe_id_ex (D = \id_rs2, Q = \ex_rs2).
+Adding SRST signal on $procdff$226 ($dff) from module pipe_id_ex (D = $procmux$110_Y, Q = \ex_rd, rval = 4'0000).
+Adding EN signal on $auto$ff.cc:337:slice$331 ($sdff) from module pipe_id_ex (D = \id_rd, Q = \ex_rd).
+Adding SRST signal on $procdff$227 ($dff) from module pipe_id_ex (D = $procmux$105_Y, Q = \ex_exc, rval = 1'0).
+Adding EN signal on $auto$ff.cc:337:slice$333 ($sdff) from module pipe_id_ex (D = \id_exc, Q = \ex_exc).
+Adding EN signal on $procdff$228 ($dff) from module pipe_id_ex (D = \id_exc_cause, Q = \ex_exc_cause).
+Adding EN signal on $procdff$229 ($dff) from module pipe_id_ex (D = \id_exc_tval, Q = \ex_exc_tval).
+Adding SRST signal on $procdff$230 ($dff) from module pipe_if_id (D = $procmux$195_Y, Q = \id_valid, rval = 1'0).
+Adding EN signal on $auto$ff.cc:337:slice$345 ($sdff) from module pipe_if_id (D = \if_valid, Q = \id_valid).
+Adding EN signal on $procdff$231 ($dff) from module pipe_if_id (D = \if_pc, Q = \id_pc).
+Adding SRST signal on $procdff$232 ($dff) from module pipe_if_id (D = $procmux$185_Y, Q = \id_inst, rval = 19).
+Adding EN signal on $auto$ff.cc:337:slice$352 ($sdff) from module pipe_if_id (D = \if_inst, Q = \id_inst).
+Adding SRST signal on $procdff$233 ($dff) from module pipe_if_id (D = $procmux$180_Y, Q = \id_pred_taken, rval = 1'0).
+Adding EN signal on $auto$ff.cc:337:slice$354 ($sdff) from module pipe_if_id (D = \if_pred_taken, Q = \id_pred_taken).
+Adding SRST signal on $procdff$234 ($dff) from module pipe_if_id (D = $procmux$175_Y, Q = \id_exc, rval = 1'0).
+Adding EN signal on $auto$ff.cc:337:slice$356 ($sdff) from module pipe_if_id (D = \if_exc, Q = \id_exc).
+Adding EN signal on $procdff$235 ($dff) from module pipe_if_id (D = \if_exc_cause, Q = \id_exc_cause).
+Adding EN signal on $procdff$236 ($dff) from module pipe_if_id (D = \if_exc_tval, Q = \id_exc_tval).
+
+8.8.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \pipeline_top..
+Finding unused cells or wires in module \pipe_mem_wb..
+Finding unused cells or wires in module \pipe_ex_mem..
+Finding unused cells or wires in module \pipe_id_ex..
+Finding unused cells or wires in module \pipe_if_id..
+Removed 74 unused cells and 74 unused wires.
+<suppressed ~78 debug messages>
+
+8.8.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module pipeline_top.
+Optimizing module pipe_mem_wb.
+Optimizing module pipe_ex_mem.
+Optimizing module pipe_id_ex.
+Optimizing module pipe_if_id.
+
+8.8.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+8.8.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \pipeline_top..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Running muxtree optimizer on module \pipe_mem_wb..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Running muxtree optimizer on module \pipe_ex_mem..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Running muxtree optimizer on module \pipe_id_ex..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Running muxtree optimizer on module \pipe_if_id..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+
+8.8.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \pipeline_top.
+  Optimizing cells in module \pipe_mem_wb.
+  Optimizing cells in module \pipe_ex_mem.
+  Optimizing cells in module \pipe_id_ex.
+  Optimizing cells in module \pipe_if_id.
+Performed a total of 0 changes.
+
+8.8.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\pipeline_top'.
+Computing hashes of 4 cells of `\pipeline_top'.
+Finding duplicate cells in `\pipeline_top'.
+Finding identical cells in module `\pipe_mem_wb'.
+Computing hashes of 13 cells of `\pipe_mem_wb'.
+Finding duplicate cells in `\pipe_mem_wb'.
+Computing hashes of 12 cells of `\pipe_mem_wb'.
+Finding duplicate cells in `\pipe_mem_wb'.
+Computing hashes of 11 cells of `\pipe_mem_wb'.
+Finding duplicate cells in `\pipe_mem_wb'.
+<suppressed ~6 debug messages>
+Finding identical cells in module `\pipe_ex_mem'.
+Computing hashes of 21 cells of `\pipe_ex_mem'.
+Finding duplicate cells in `\pipe_ex_mem'.
+Computing hashes of 17 cells of `\pipe_ex_mem'.
+Finding duplicate cells in `\pipe_ex_mem'.
+Computing hashes of 13 cells of `\pipe_ex_mem'.
+Finding duplicate cells in `\pipe_ex_mem'.
+<suppressed ~24 debug messages>
+Finding identical cells in module `\pipe_id_ex'.
+Computing hashes of 31 cells of `\pipe_id_ex'.
+Finding duplicate cells in `\pipe_id_ex'.
+Computing hashes of 24 cells of `\pipe_id_ex'.
+Finding duplicate cells in `\pipe_id_ex'.
+Computing hashes of 17 cells of `\pipe_id_ex'.
+Finding duplicate cells in `\pipe_id_ex'.
+<suppressed ~42 debug messages>
+Finding identical cells in module `\pipe_if_id'.
+Computing hashes of 14 cells of `\pipe_if_id'.
+Finding duplicate cells in `\pipe_if_id'.
+Computing hashes of 12 cells of `\pipe_if_id'.
+Finding duplicate cells in `\pipe_if_id'.
+Computing hashes of 10 cells of `\pipe_if_id'.
+Finding duplicate cells in `\pipe_if_id'.
+<suppressed ~12 debug messages>
+Removed a total of 28 cells.
+
+8.8.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+8.8.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \pipeline_top..
+Finding unused cells or wires in module \pipe_mem_wb..
+Finding unused cells or wires in module \pipe_ex_mem..
+Finding unused cells or wires in module \pipe_id_ex..
+Finding unused cells or wires in module \pipe_if_id..
+Removed 0 unused cells and 28 unused wires.
+<suppressed ~4 debug messages>
+
+8.8.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module pipeline_top.
+Optimizing module pipe_mem_wb.
+Optimizing module pipe_ex_mem.
+Optimizing module pipe_id_ex.
+Optimizing module pipe_if_id.
+
+8.8.16. Rerunning OPT passes. (Maybe there is more to do..)
+
+8.8.17. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \pipeline_top..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Running muxtree optimizer on module \pipe_mem_wb..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Running muxtree optimizer on module \pipe_ex_mem..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Running muxtree optimizer on module \pipe_id_ex..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Running muxtree optimizer on module \pipe_if_id..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+
+8.8.18. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \pipeline_top.
+  Optimizing cells in module \pipe_mem_wb.
+  Optimizing cells in module \pipe_ex_mem.
+  Optimizing cells in module \pipe_id_ex.
+  Optimizing cells in module \pipe_if_id.
+Performed a total of 0 changes.
+
+8.8.19. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\pipeline_top'.
+Computing hashes of 4 cells of `\pipeline_top'.
+Finding duplicate cells in `\pipeline_top'.
+Finding identical cells in module `\pipe_mem_wb'.
+Computing hashes of 11 cells of `\pipe_mem_wb'.
+Finding duplicate cells in `\pipe_mem_wb'.
+Finding identical cells in module `\pipe_ex_mem'.
+Computing hashes of 13 cells of `\pipe_ex_mem'.
+Finding duplicate cells in `\pipe_ex_mem'.
+Finding identical cells in module `\pipe_id_ex'.
+Computing hashes of 17 cells of `\pipe_id_ex'.
+Finding duplicate cells in `\pipe_id_ex'.
+Finding identical cells in module `\pipe_if_id'.
+Computing hashes of 10 cells of `\pipe_if_id'.
+Finding duplicate cells in `\pipe_if_id'.
+Removed a total of 0 cells.
+
+8.8.20. Executing OPT_DFF pass (perform DFF optimizations).
+
+8.8.21. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \pipeline_top..
+Finding unused cells or wires in module \pipe_mem_wb..
+Finding unused cells or wires in module \pipe_ex_mem..
+Finding unused cells or wires in module \pipe_id_ex..
+Finding unused cells or wires in module \pipe_if_id..
+
+8.8.22. Executing OPT_EXPR pass (perform const folding).
+Optimizing module pipeline_top.
+Optimizing module pipe_mem_wb.
+Optimizing module pipe_ex_mem.
+Optimizing module pipe_id_ex.
+Optimizing module pipe_if_id.
+
+8.8.23. Finished fast OPT passes. (There is nothing left to do.)
+
+8.9. Executing WREDUCE pass (reducing word size of cells).
+
+8.10. Executing PEEPOPT pass (run peephole optimizers).
+
+8.11. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \pipeline_top..
+Finding unused cells or wires in module \pipe_mem_wb..
+Finding unused cells or wires in module \pipe_ex_mem..
+Finding unused cells or wires in module \pipe_id_ex..
+Finding unused cells or wires in module \pipe_if_id..
+
+8.12. Executing ALUMACC pass (create $alu and $macc cells).
+Extracting $alu and $macc cells in module pipeline_top:
+  created 0 $alu and 0 $macc cells.
+Extracting $alu and $macc cells in module pipe_mem_wb:
+  created 0 $alu and 0 $macc cells.
+Extracting $alu and $macc cells in module pipe_ex_mem:
+  created 0 $alu and 0 $macc cells.
+Extracting $alu and $macc cells in module pipe_id_ex:
+  created 0 $alu and 0 $macc cells.
+Extracting $alu and $macc cells in module pipe_if_id:
+  created 0 $alu and 0 $macc cells.
+
+8.13. Executing SHARE pass (SAT-based resource sharing).
+
+8.14. Executing OPT pass (performing simple optimizations).
+
+8.14.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module pipeline_top.
+Optimizing module pipe_mem_wb.
+Optimizing module pipe_ex_mem.
+Optimizing module pipe_id_ex.
+Optimizing module pipe_if_id.
+
+8.14.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\pipeline_top'.
+Computing hashes of 4 cells of `\pipeline_top'.
+Finding duplicate cells in `\pipeline_top'.
+Finding identical cells in module `\pipe_mem_wb'.
+Computing hashes of 11 cells of `\pipe_mem_wb'.
+Finding duplicate cells in `\pipe_mem_wb'.
+Finding identical cells in module `\pipe_ex_mem'.
+Computing hashes of 13 cells of `\pipe_ex_mem'.
+Finding duplicate cells in `\pipe_ex_mem'.
+Finding identical cells in module `\pipe_id_ex'.
+Computing hashes of 17 cells of `\pipe_id_ex'.
+Finding duplicate cells in `\pipe_id_ex'.
+Finding identical cells in module `\pipe_if_id'.
+Computing hashes of 10 cells of `\pipe_if_id'.
+Finding duplicate cells in `\pipe_if_id'.
+Removed a total of 0 cells.
+
+8.14.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \pipeline_top..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Running muxtree optimizer on module \pipe_mem_wb..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Running muxtree optimizer on module \pipe_ex_mem..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Running muxtree optimizer on module \pipe_id_ex..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Running muxtree optimizer on module \pipe_if_id..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+
+8.14.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \pipeline_top.
+  Optimizing cells in module \pipe_mem_wb.
+  Optimizing cells in module \pipe_ex_mem.
+  Optimizing cells in module \pipe_id_ex.
+  Optimizing cells in module \pipe_if_id.
+Performed a total of 0 changes.
+
+8.14.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\pipeline_top'.
+Computing hashes of 4 cells of `\pipeline_top'.
+Finding duplicate cells in `\pipeline_top'.
+Finding identical cells in module `\pipe_mem_wb'.
+Computing hashes of 11 cells of `\pipe_mem_wb'.
+Finding duplicate cells in `\pipe_mem_wb'.
+Finding identical cells in module `\pipe_ex_mem'.
+Computing hashes of 13 cells of `\pipe_ex_mem'.
+Finding duplicate cells in `\pipe_ex_mem'.
+Finding identical cells in module `\pipe_id_ex'.
+Computing hashes of 17 cells of `\pipe_id_ex'.
+Finding duplicate cells in `\pipe_id_ex'.
+Finding identical cells in module `\pipe_if_id'.
+Computing hashes of 10 cells of `\pipe_if_id'.
+Finding duplicate cells in `\pipe_if_id'.
+Removed a total of 0 cells.
+
+8.14.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+8.14.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \pipeline_top..
+Finding unused cells or wires in module \pipe_mem_wb..
+Finding unused cells or wires in module \pipe_ex_mem..
+Finding unused cells or wires in module \pipe_id_ex..
+Finding unused cells or wires in module \pipe_if_id..
+
+8.14.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module pipeline_top.
+Optimizing module pipe_mem_wb.
+Optimizing module pipe_ex_mem.
+Optimizing module pipe_id_ex.
+Optimizing module pipe_if_id.
+
+8.14.9. Finished fast OPT passes. (There is nothing left to do.)
+
+8.15. Executing MEMORY pass.
+
+8.15.1. Executing OPT_MEM pass (optimize memories).
+Performed a total of 0 transformations.
+
+8.15.2. Executing OPT_MEM_PRIORITY pass (removing unnecessary memory write priority relations).
+Performed a total of 0 transformations.
+
+8.15.3. Executing OPT_MEM_FEEDBACK pass (finding memory read-to-write feedback paths).
+
+8.15.4. Executing MEMORY_BMUX2ROM pass (converting muxes to ROMs).
+
+8.15.5. Executing MEMORY_DFF pass (merging $dff cells to $memrd).
+
+8.15.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \pipeline_top..
+Finding unused cells or wires in module \pipe_mem_wb..
+Finding unused cells or wires in module \pipe_ex_mem..
+Finding unused cells or wires in module \pipe_id_ex..
+Finding unused cells or wires in module \pipe_if_id..
+
+8.15.7. Executing MEMORY_SHARE pass (consolidating $memrd/$memwr cells).
+
+8.15.8. Executing OPT_MEM_WIDEN pass (optimize memories where all ports are wide).
+Performed a total of 0 transformations.
+
+8.15.9. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \pipeline_top..
+Finding unused cells or wires in module \pipe_mem_wb..
+Finding unused cells or wires in module \pipe_ex_mem..
+Finding unused cells or wires in module \pipe_id_ex..
+Finding unused cells or wires in module \pipe_if_id..
+
+8.15.10. Executing MEMORY_COLLECT pass (generating $mem cells).
+
+8.16. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \pipeline_top..
+Finding unused cells or wires in module \pipe_mem_wb..
+Finding unused cells or wires in module \pipe_ex_mem..
+Finding unused cells or wires in module \pipe_id_ex..
+Finding unused cells or wires in module \pipe_if_id..
+
+8.17. Executing OPT pass (performing simple optimizations).
+
+8.17.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module pipeline_top.
+Optimizing module pipe_mem_wb.
+Optimizing module pipe_ex_mem.
+Optimizing module pipe_id_ex.
+Optimizing module pipe_if_id.
+
+8.17.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\pipeline_top'.
+Computing hashes of 4 cells of `\pipeline_top'.
+Finding duplicate cells in `\pipeline_top'.
+Finding identical cells in module `\pipe_mem_wb'.
+Computing hashes of 11 cells of `\pipe_mem_wb'.
+Finding duplicate cells in `\pipe_mem_wb'.
+Finding identical cells in module `\pipe_ex_mem'.
+Computing hashes of 13 cells of `\pipe_ex_mem'.
+Finding duplicate cells in `\pipe_ex_mem'.
+Finding identical cells in module `\pipe_id_ex'.
+Computing hashes of 17 cells of `\pipe_id_ex'.
+Finding duplicate cells in `\pipe_id_ex'.
+Finding identical cells in module `\pipe_if_id'.
+Computing hashes of 10 cells of `\pipe_if_id'.
+Finding duplicate cells in `\pipe_if_id'.
+Removed a total of 0 cells.
+
+8.17.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+8.17.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \pipeline_top..
+Finding unused cells or wires in module \pipe_mem_wb..
+Finding unused cells or wires in module \pipe_ex_mem..
+Finding unused cells or wires in module \pipe_id_ex..
+Finding unused cells or wires in module \pipe_if_id..
+
+8.17.5. Finished fast OPT passes.
+
+8.18. Executing MEMORY_MAP pass (converting memories to logic and flip-flops).
+
+8.19. Executing OPT pass (performing simple optimizations).
+
+8.19.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module pipeline_top.
+Optimizing module pipe_mem_wb.
+Optimizing module pipe_ex_mem.
+Optimizing module pipe_id_ex.
+Optimizing module pipe_if_id.
+
+8.19.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\pipeline_top'.
+Computing hashes of 4 cells of `\pipeline_top'.
+Finding duplicate cells in `\pipeline_top'.
+Finding identical cells in module `\pipe_mem_wb'.
+Computing hashes of 11 cells of `\pipe_mem_wb'.
+Finding duplicate cells in `\pipe_mem_wb'.
+Finding identical cells in module `\pipe_ex_mem'.
+Computing hashes of 13 cells of `\pipe_ex_mem'.
+Finding duplicate cells in `\pipe_ex_mem'.
+Finding identical cells in module `\pipe_id_ex'.
+Computing hashes of 17 cells of `\pipe_id_ex'.
+Finding duplicate cells in `\pipe_id_ex'.
+Finding identical cells in module `\pipe_if_id'.
+Computing hashes of 10 cells of `\pipe_if_id'.
+Finding duplicate cells in `\pipe_if_id'.
+Removed a total of 0 cells.
+
+8.19.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \pipeline_top..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Running muxtree optimizer on module \pipe_mem_wb..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Running muxtree optimizer on module \pipe_ex_mem..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Running muxtree optimizer on module \pipe_id_ex..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Running muxtree optimizer on module \pipe_if_id..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+
+8.19.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \pipeline_top.
+  Optimizing cells in module \pipe_mem_wb.
+  Optimizing cells in module \pipe_ex_mem.
+  Optimizing cells in module \pipe_id_ex.
+  Optimizing cells in module \pipe_if_id.
+Performed a total of 0 changes.
+
+8.19.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\pipeline_top'.
+Computing hashes of 4 cells of `\pipeline_top'.
+Finding duplicate cells in `\pipeline_top'.
+Finding identical cells in module `\pipe_mem_wb'.
+Computing hashes of 11 cells of `\pipe_mem_wb'.
+Finding duplicate cells in `\pipe_mem_wb'.
+Finding identical cells in module `\pipe_ex_mem'.
+Computing hashes of 13 cells of `\pipe_ex_mem'.
+Finding duplicate cells in `\pipe_ex_mem'.
+Finding identical cells in module `\pipe_id_ex'.
+Computing hashes of 17 cells of `\pipe_id_ex'.
+Finding duplicate cells in `\pipe_id_ex'.
+Finding identical cells in module `\pipe_if_id'.
+Computing hashes of 10 cells of `\pipe_if_id'.
+Finding duplicate cells in `\pipe_if_id'.
+Removed a total of 0 cells.
+
+8.19.6. Executing OPT_SHARE pass.
+
+8.19.7. Executing OPT_DFF pass (perform DFF optimizations).
+
+8.19.8. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \pipeline_top..
+Finding unused cells or wires in module \pipe_mem_wb..
+Finding unused cells or wires in module \pipe_ex_mem..
+Finding unused cells or wires in module \pipe_id_ex..
+Finding unused cells or wires in module \pipe_if_id..
+
+8.19.9. Executing OPT_EXPR pass (perform const folding).
+Optimizing module pipeline_top.
+Optimizing module pipe_mem_wb.
+Optimizing module pipe_ex_mem.
+Optimizing module pipe_id_ex.
+Optimizing module pipe_if_id.
+
+8.19.10. Finished fast OPT passes. (There is nothing left to do.)
+
+8.20. Executing TECHMAP pass (map to technology primitives).
+
+8.20.1. Executing Verilog-2005 frontend: /opt/yosys71/bin/../share/yosys/techmap.v
+Parsing Verilog input from `/opt/yosys71/bin/../share/yosys/techmap.v' to AST representation.
+Generating RTLIL representation for module `\_90_simplemap_bool_ops'.
+Generating RTLIL representation for module `\_90_simplemap_reduce_ops'.
+Generating RTLIL representation for module `\_90_simplemap_logic_ops'.
+Generating RTLIL representation for module `\_90_simplemap_compare_ops'.
+Generating RTLIL representation for module `\_90_simplemap_various'.
+Generating RTLIL representation for module `\_90_simplemap_registers'.
+Generating RTLIL representation for module `\_90_shift_ops_shr_shl_sshl_sshr'.
+Generating RTLIL representation for module `\_90_shift_shiftx'.
+Generating RTLIL representation for module `\_90_fa'.
+Generating RTLIL representation for module `\_90_lcu_brent_kung'.
+Generating RTLIL representation for module `\_90_alu'.
+Generating RTLIL representation for module `\_90_macc'.
+Generating RTLIL representation for module `\_90_alumacc'.
+Generating RTLIL representation for module `$__div_mod_u'.
+Generating RTLIL representation for module `$__div_mod_trunc'.
+Generating RTLIL representation for module `\_90_div'.
+Generating RTLIL representation for module `\_90_mod'.
+Generating RTLIL representation for module `$__div_mod_floor'.
+Generating RTLIL representation for module `\_90_divfloor'.
+Generating RTLIL representation for module `\_90_modfloor'.
+Generating RTLIL representation for module `\_90_pow'.
+Generating RTLIL representation for module `\_90_demux'.
+Generating RTLIL representation for module `\_90_lut'.
+Generating RTLIL representation for module `$connect'.
+Generating RTLIL representation for module `$input_port'.
+Successfully finished Verilog frontend.
+
+8.20.2. Continuing TECHMAP pass.
+Using extmapper simplemap for cells of type $or.
+Using extmapper simplemap for cells of type $sdffe.
+Using extmapper simplemap for cells of type $dffe.
+Using extmapper simplemap for cells of type $not.
+Using extmapper simplemap for cells of type $reduce_and.
+Using extmapper simplemap for cells of type $sdff.
+Using extmapper simplemap for cells of type $reduce_or.
+No more expansions possible.
+<suppressed ~128 debug messages>
+
+8.21. Executing OPT pass (performing simple optimizations).
+
+8.21.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module pipeline_top.
+Optimizing module pipe_mem_wb.
+Optimizing module pipe_ex_mem.
+Optimizing module pipe_id_ex.
+Optimizing module pipe_if_id.
+
+8.21.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\pipeline_top'.
+Computing hashes of 4 cells of `\pipeline_top'.
+Finding duplicate cells in `\pipeline_top'.
+Finding identical cells in module `\pipe_mem_wb'.
+Computing hashes of 75 cells of `\pipe_mem_wb'.
+Finding duplicate cells in `\pipe_mem_wb'.
+Finding identical cells in module `\pipe_ex_mem'.
+Computing hashes of 139 cells of `\pipe_ex_mem'.
+Finding duplicate cells in `\pipe_ex_mem'.
+Finding identical cells in module `\pipe_id_ex'.
+Computing hashes of 164 cells of `\pipe_id_ex'.
+Finding duplicate cells in `\pipe_id_ex'.
+Finding identical cells in module `\pipe_if_id'.
+Computing hashes of 74 cells of `\pipe_if_id'.
+Finding duplicate cells in `\pipe_if_id'.
+Removed a total of 0 cells.
+
+8.21.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+8.21.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \pipeline_top..
+Finding unused cells or wires in module \pipe_mem_wb..
+Finding unused cells or wires in module \pipe_ex_mem..
+Finding unused cells or wires in module \pipe_id_ex..
+Finding unused cells or wires in module \pipe_if_id..
+Removed 0 unused cells and 5 unused wires.
+<suppressed ~4 debug messages>
+
+8.21.5. Finished fast OPT passes.
+
+8.22. Executing ABC pass (technology mapping using ABC).
+
+8.22.1. Summary of detected clock domains:
+  70 cells in clk=\clk, en=\en, arst={ }, srst=$../rtl/pipe_id_ex.v:35$or$4_Y
+  94 cells in clk=\clk, en=$auto$simple.cc:230:make_patterns_logic$298, arst={ }, srst={ }
+
+8.22.2. Extracting gate netlist of module `\pipe_id_ex' to `<abc-temp-dir>/input.blif'..
+Found matching posedge clock domain: \clk, enabled by \en, synchronously reset by $../rtl/pipe_id_ex.v:35$or$4_Y
+
+8.22.3. Extracting gate netlist of module `\pipe_id_ex' to `<abc-temp-dir>/input.blif'..
+Found matching posedge clock domain: \clk, enabled by $auto$simple.cc:230:make_patterns_logic$298
+
+8.22.4. Summary of detected clock domains:
+  69 cells in clk=\clk, en=\en, arst={ }, srst=$../rtl/pipe_ex_mem.v:27$or$6_Y
+  70 cells in clk=\clk, en=$auto$simple.cc:230:make_patterns_logic$263, arst={ }, srst={ }
+
+8.22.5. Extracting gate netlist of module `\pipe_ex_mem' to `<abc-temp-dir>/input.blif'..
+Found matching posedge clock domain: \clk, enabled by \en, synchronously reset by $../rtl/pipe_ex_mem.v:27$or$6_Y
+
+8.22.5.1. Executed ABC.
+Extracted 1 gates and 3 wires to a netlist network with 2 inputs and 1 outputs.
+Running ABC script: <abc-temp-dir>/abc.script
+ABC: UC Berkeley, ABC 1.01 (compiled Nov 29 2026 21:41:50)
+ABC: abc 01> empty
+ABC: abc 01> source <abc-temp-dir>/abc.script
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_library <abc-temp-dir>/stdcells.genlib 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &fraig -x 
+ABC: + &put 
+ABC: + scorr 
+ABC: Warning: The network is combinational (run "fraig" or "fraig_sweep").
+ABC: + dc2 
+ABC: + dretime 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &dch -f 
+ABC: + &nf 
+ABC: + &put 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+ABC: 
+ABC: YOSYS_ABC_DONE 
+ABC: abc 07> echo YOSYS_ABC_END
+
+8.22.5.2. Re-integrating ABC results.
+ABC RESULTS:                OR cells:        1
+ABC RESULTS:        internal signals:        0
+ABC RESULTS:           input signals:        2
+ABC RESULTS:          output signals:        1
+Removing temp directory.
+
+8.22.6. Extracting gate netlist of module `\pipe_ex_mem' to `<abc-temp-dir>/input.blif'..
+Found matching posedge clock domain: \clk, enabled by $auto$simple.cc:230:make_patterns_logic$263
+
+8.22.7. Summary of detected clock domains:
+  3 cells in clk=\clk, en={ }, arst={ }, srst=$auto$simple.cc:254:combine_resets$240
+  38 cells in clk=\clk, en=\en, arst={ }, srst=$../rtl/pipe_mem_wb.v:19$or$8_Y
+  34 cells in clk=\clk, en=$auto$simple.cc:230:make_patterns_logic$245, arst={ }, srst={ }
+
+8.22.7.1. Executed ABC.
+Extracted 2 gates and 4 wires to a netlist network with 2 inputs and 1 outputs.
+Running ABC script: <abc-temp-dir>/abc.script
+ABC: empty
+ABC: abc 07> source <abc-temp-dir>/abc.script
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_library <abc-temp-dir>/stdcells.genlib 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &fraig -x 
+ABC: + &put 
+ABC: + scorr 
+ABC: Warning: The network is combinational (run "fraig" or "fraig_sweep").
+ABC: + dc2 
+ABC: + dretime 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &dch -f 
+ABC: + &nf 
+ABC: + &put 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+ABC: 
+ABC: YOSYS_ABC_DONE 
+ABC: abc 13> echo YOSYS_ABC_END
+
+8.22.7.2. Re-integrating ABC results.
+ABC RESULTS:            ANDNOT cells:        1
+ABC RESULTS:        internal signals:        1
+ABC RESULTS:           input signals:        2
+ABC RESULTS:          output signals:        1
+Removing temp directory.
+
+8.22.8. Extracting gate netlist of module `\pipe_mem_wb' to `<abc-temp-dir>/input.blif'..
+Found matching posedge clock domain: \clk, synchronously reset by $auto$simple.cc:254:combine_resets$240
+
+8.22.8.1. Executed ABC.
+Extracted 1 gates and 3 wires to a netlist network with 2 inputs and 1 outputs.
+Running ABC script: <abc-temp-dir>/abc.script
+ABC: abc 13> empty
+ABC: abc 13> source <abc-temp-dir>/abc.script
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_library <abc-temp-dir>/stdcells.genlib 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &fraig -x 
+ABC: + &put 
+ABC: + scorr 
+ABC: Warning: The network is combinational (run "fraig" or "fraig_sweep").
+ABC: + dc2 
+ABC: + dretime 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &dch -f 
+ABC: + &nf 
+ABC: + &put 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+ABC: 
+ABC: YOSYS_ABC_DONE 
+ABC: abc 19> echo YOSYS_ABC_END
+
+8.22.8.2. Re-integrating ABC results.
+ABC RESULTS:                OR cells:        1
+ABC RESULTS:        internal signals:        0
+ABC RESULTS:           input signals:        2
+ABC RESULTS:          output signals:        1
+Removing temp directory.
+
+8.22.9. Extracting gate netlist of module `\pipe_mem_wb' to `<abc-temp-dir>/input.blif'..
+Found matching posedge clock domain: \clk, enabled by \en, synchronously reset by $../rtl/pipe_mem_wb.v:19$or$8_Y
+
+8.22.9.1. Executed ABC.
+Extracted 2 gates and 4 wires to a netlist network with 2 inputs and 1 outputs.
+Running ABC script: <abc-temp-dir>/abc.script
+ABC: abc 19> empty
+ABC: abc 19> source <abc-temp-dir>/abc.script
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_library <abc-temp-dir>/stdcells.genlib 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &fraig -x 
+ABC: + &put 
+ABC: + scorr 
+ABC: Warning: The network is combinational (run "fraig" or "fraig_sweep").
+ABC: + dc2 
+ABC: + dretime 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &dch -f 
+ABC: + &nf 
+ABC: + &put 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+ABC: 
+ABC: YOSYS_ABC_DONE 
+ABC: abc 25> echo YOSYS_ABC_END
+
+8.22.9.2. Re-integrating ABC results.
+ABC RESULTS:            ANDNOT cells:        1
+ABC RESULTS:        internal signals:        1
+ABC RESULTS:           input signals:        2
+ABC RESULTS:          output signals:        1
+Removing temp directory.
+
+8.22.10. Extracting gate netlist of module `\pipe_mem_wb' to `<abc-temp-dir>/input.blif'..
+Found matching posedge clock domain: \clk, enabled by $auto$simple.cc:230:make_patterns_logic$245
+
+8.22.11. Summary of detected clock domains:
+  36 cells in clk=\clk, en=\en, arst={ }, srst=$../rtl/pipe_if_id.v:21$or$2_Y
+  38 cells in clk=\clk, en=$auto$simple.cc:230:make_patterns_logic$350, arst={ }, srst={ }
+
+8.22.11.1. Executed ABC.
+Extracted 2 gates and 4 wires to a netlist network with 2 inputs and 1 outputs.
+Running ABC script: <abc-temp-dir>/abc.script
+ABC: empty
+ABC: abc 25> source <abc-temp-dir>/abc.script
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_library <abc-temp-dir>/stdcells.genlib 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &fraig -x 
+ABC: + &put 
+ABC: + scorr 
+ABC: Warning: The network is combinational (run "fraig" or "fraig_sweep").
+ABC: + dc2 
+ABC: + dretime 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &dch -f 
+ABC: + &nf 
+ABC: + &put 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+ABC: 
+ABC: YOSYS_ABC_DONE 
+ABC: abc 31> echo YOSYS_ABC_END
+
+8.22.11.2. Re-integrating ABC results.
+ABC RESULTS:             ORNOT cells:        1
+ABC RESULTS:        internal signals:        1
+ABC RESULTS:           input signals:        2
+ABC RESULTS:          output signals:        1
+Removing temp directory.
+
+8.22.12. Extracting gate netlist of module `\pipe_if_id' to `<abc-temp-dir>/input.blif'..
+Found matching posedge clock domain: \clk, enabled by \en, synchronously reset by $../rtl/pipe_if_id.v:21$or$2_Y
+
+8.22.12.1. Executed ABC.
+Extracted 1 gates and 3 wires to a netlist network with 2 inputs and 1 outputs.
+Running ABC script: <abc-temp-dir>/abc.script
+ABC: abc 31> empty
+ABC: abc 31> source <abc-temp-dir>/abc.script
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_library <abc-temp-dir>/stdcells.genlib 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &fraig -x 
+ABC: + &put 
+ABC: + scorr 
+ABC: Warning: The network is combinational (run "fraig" or "fraig_sweep").
+ABC: + dc2 
+ABC: + dretime 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &dch -f 
+ABC: + &nf 
+ABC: + &put 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+ABC: 
+ABC: YOSYS_ABC_DONE 
+ABC: abc 37> echo YOSYS_ABC_END
+
+8.22.12.2. Re-integrating ABC results.
+ABC RESULTS:                OR cells:        1
+ABC RESULTS:        internal signals:        0
+ABC RESULTS:           input signals:        2
+ABC RESULTS:          output signals:        1
+Removing temp directory.
+
+8.22.13. Extracting gate netlist of module `\pipe_if_id' to `<abc-temp-dir>/input.blif'..
+Found matching posedge clock domain: \clk, enabled by $auto$simple.cc:230:make_patterns_logic$350
+
+8.22.14. Summary of detected clock domains:
+  4 cells in clk={ }, en={ }, arst={ }, srst={ }
+
+8.22.14.1. Executed ABC.
+Extracted 2 gates and 4 wires to a netlist network with 2 inputs and 1 outputs.
+Running ABC script: <abc-temp-dir>/abc.script
+ABC: empty
+ABC: abc 37> source <abc-temp-dir>/abc.script
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_library <abc-temp-dir>/stdcells.genlib 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &fraig -x 
+ABC: + &put 
+ABC: + scorr 
+ABC: Warning: The network is combinational (run "fraig" or "fraig_sweep").
+ABC: + dc2 
+ABC: + dretime 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &dch -f 
+ABC: + &nf 
+ABC: + &put 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+ABC: 
+ABC: YOSYS_ABC_DONE 
+ABC: abc 43> echo YOSYS_ABC_END
+
+8.22.14.2. Re-integrating ABC results.
+ABC RESULTS:            ANDNOT cells:        1
+ABC RESULTS:        internal signals:        1
+ABC RESULTS:           input signals:        2
+ABC RESULTS:          output signals:        1
+Removing temp directory.
+
+8.22.15. Extracting gate netlist of module `\pipeline_top' to `<abc-temp-dir>/input.blif'..
+No matching clock domain found. Not extracting any FF cells.
+
+8.22.15.1. Executed ABC.
+Extracted 1 gates and 3 wires to a netlist network with 2 inputs and 1 outputs.
+Running ABC script: <abc-temp-dir>/abc.script
+ABC: abc 43> empty
+ABC: abc 43> source <abc-temp-dir>/abc.script
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_library <abc-temp-dir>/stdcells.genlib 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &fraig -x 
+ABC: + &put 
+ABC: + scorr 
+ABC: Warning: The network is combinational (run "fraig" or "fraig_sweep").
+ABC: + dc2 
+ABC: + dretime 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &dch -f 
+ABC: + &nf 
+ABC: + &put 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+ABC: 
+ABC: YOSYS_ABC_DONE 
+ABC: abc 49> echo YOSYS_ABC_END
+
+8.22.15.2. Re-integrating ABC results.
+ABC RESULTS:                OR cells:        1
+ABC RESULTS:        internal signals:        0
+ABC RESULTS:           input signals:        2
+ABC RESULTS:          output signals:        1
+Removing temp directory.
+
+8.22.15.1. Executed ABC.
+Extracted 2 gates and 4 wires to a netlist network with 2 inputs and 1 outputs.
+Running ABC script: <abc-temp-dir>/abc.script
+ABC: abc 49> empty
+ABC: abc 49> source <abc-temp-dir>/abc.script
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_library <abc-temp-dir>/stdcells.genlib 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &fraig -x 
+ABC: + &put 
+ABC: + scorr 
+ABC: Warning: The network is combinational (run "fraig" or "fraig_sweep").
+ABC: + dc2 
+ABC: + dretime 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &dch -f 
+ABC: + &nf 
+ABC: + &put 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+ABC: 
+ABC: YOSYS_ABC_DONE 
+ABC: abc 55> echo YOSYS_ABC_END
+
+8.22.15.2. Re-integrating ABC results.
+ABC RESULTS:            ANDNOT cells:        1
+ABC RESULTS:        internal signals:        1
+ABC RESULTS:           input signals:        2
+ABC RESULTS:          output signals:        1
+Removing temp directory.
+
+8.22.15.1. Executed ABC.
+Extracted 0 gates and 0 wires to a netlist network with 0 inputs and 0 outputs.
+Don't call ABC as there is nothing to map.
+Removing temp directory.
+Removing global temp directory.
+
+8.23. Executing OPT pass (performing simple optimizations).
+
+8.23.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module pipeline_top.
+Optimizing module pipe_mem_wb.
+Optimizing module pipe_ex_mem.
+Optimizing module pipe_id_ex.
+Optimizing module pipe_if_id.
+
+8.23.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\pipeline_top'.
+Computing hashes of 4 cells of `\pipeline_top'.
+Finding duplicate cells in `\pipeline_top'.
+Finding identical cells in module `\pipe_mem_wb'.
+Computing hashes of 73 cells of `\pipe_mem_wb'.
+Finding duplicate cells in `\pipe_mem_wb'.
+Finding identical cells in module `\pipe_ex_mem'.
+Computing hashes of 138 cells of `\pipe_ex_mem'.
+Finding duplicate cells in `\pipe_ex_mem'.
+Finding identical cells in module `\pipe_id_ex'.
+Computing hashes of 163 cells of `\pipe_id_ex'.
+Finding duplicate cells in `\pipe_id_ex'.
+Finding identical cells in module `\pipe_if_id'.
+Computing hashes of 73 cells of `\pipe_if_id'.
+Finding duplicate cells in `\pipe_if_id'.
+Removed a total of 0 cells.
+
+8.23.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+8.23.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \pipeline_top..
+Finding unused cells or wires in module \pipe_mem_wb..
+Finding unused cells or wires in module \pipe_ex_mem..
+Finding unused cells or wires in module \pipe_id_ex..
+Finding unused cells or wires in module \pipe_if_id..
+Removed 0 unused cells and 32 unused wires.
+<suppressed ~4 debug messages>
+
+8.23.5. Finished fast OPT passes.
+
+8.24. Executing HIERARCHY pass (managing design hierarchy).
+Attribute `top' found on module `pipeline_top'. Setting top module to pipeline_top.
+
+8.24.1. Analyzing design hierarchy..
+Top module:  \pipeline_top
+Used module:     \pipe_mem_wb
+Used module:     \pipe_ex_mem
+Used module:     \pipe_id_ex
+Used module:     \pipe_if_id
+
+8.24.2. Analyzing design hierarchy..
+Top module:  \pipeline_top
+Used module:     \pipe_mem_wb
+Used module:     \pipe_ex_mem
+Used module:     \pipe_id_ex
+Used module:     \pipe_if_id
+Removed 0 unused modules.
+
+8.25. Printing statistics.
+
+=== pipeline_top ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       73 wires
+      684 wire bits
+       73 public wires
+      684 public wire bits
+       73 ports
+      684 port bits
+        4 submodules
+        1   pipe_ex_mem
+        1   pipe_id_ex
+        1   pipe_if_id
+        1   pipe_mem_wb
+
+=== pipe_mem_wb ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       19 wires
+      147 wire bits
+       16 public wires
+      144 public wire bits
+       16 ports
+      144 port bits
+       73 cells
+        1   $_ANDNOT_
+       32   $_DFFE_PP_
+        1   $_ORNOT_
+        1   $_OR_
+       34   $_SDFFE_PP0P_
+        3   $_SDFFE_PP1P_
+        1   $_SDFF_PP0_
+
+=== pipe_ex_mem ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       26 wires
+      278 wire bits
+       24 public wires
+      276 public wire bits
+       24 ports
+      276 port bits
+      138 cells
+        1   $_ANDNOT_
+       68   $_DFFE_PP_
+        1   $_OR_
+       65   $_SDFFE_PP0P_
+        3   $_SDFFE_PP1P_
+
+=== pipe_id_ex ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       34 wires
+      328 wire bits
+       32 public wires
+      326 public wire bits
+       32 ports
+      326 port bits
+      163 cells
+        1   $_ANDNOT_
+       92   $_DFFE_PP_
+        1   $_OR_
+       66   $_SDFFE_PP0P_
+        3   $_SDFFE_PP1P_
+
+=== pipe_if_id ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       20 wires
+      148 wire bits
+       18 public wires
+      146 public wire bits
+       18 ports
+      146 port bits
+       73 cells
+        1   $_ANDNOT_
+       36   $_DFFE_PP_
+        1   $_OR_
+       32   $_SDFFE_PP0P_
+        3   $_SDFFE_PP1P_
+
+=== design hierarchy ===
+
+        +----------Count including submodules.
+        | 
+      447 pipeline_top
+      138 pipe_ex_mem
+      163 pipe_id_ex
+       73 pipe_if_id
+       73 pipe_mem_wb
+
+        +----------Count including submodules.
+        | 
+      172 wires
+     1585 wire bits
+      163 public wires
+     1576 public wire bits
+      163 ports
+     1576 port bits
+        - memories
+        - memory bits
+        - processes
+      447 cells
+        4   $_ANDNOT_
+      228   $_DFFE_PP_
+        1   $_ORNOT_
+        4   $_OR_
+      197   $_SDFFE_PP0P_
+       12   $_SDFFE_PP1P_
+        1   $_SDFF_PP0_
+        4 submodules
+        1   pipe_ex_mem
+        1   pipe_id_ex
+        1   pipe_if_id
+        1   pipe_mem_wb
+
+8.26. Executing CHECK pass (checking for obvious problems).
+Checking module pipeline_top...
+Checking module pipe_mem_wb...
+Checking module pipe_ex_mem...
+Checking module pipe_id_ex...
+Checking module pipe_if_id...
+Found and reported 0 problems.
+
+9. Printing statistics.
+
+=== pipeline_top ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       73 wires
+      684 wire bits
+       73 public wires
+      684 public wire bits
+       73 ports
+      684 port bits
+        4 submodules
+        1   pipe_ex_mem
+        1   pipe_id_ex
+        1   pipe_if_id
+        1   pipe_mem_wb
+
+=== pipe_mem_wb ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       19 wires
+      147 wire bits
+       16 public wires
+      144 public wire bits
+       16 ports
+      144 port bits
+       73 cells
+        1   $_ANDNOT_
+       32   $_DFFE_PP_
+        1   $_ORNOT_
+        1   $_OR_
+       34   $_SDFFE_PP0P_
+        3   $_SDFFE_PP1P_
+        1   $_SDFF_PP0_
+
+=== pipe_ex_mem ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       26 wires
+      278 wire bits
+       24 public wires
+      276 public wire bits
+       24 ports
+      276 port bits
+      138 cells
+        1   $_ANDNOT_
+       68   $_DFFE_PP_
+        1   $_OR_
+       65   $_SDFFE_PP0P_
+        3   $_SDFFE_PP1P_
+
+=== pipe_id_ex ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       34 wires
+      328 wire bits
+       32 public wires
+      326 public wire bits
+       32 ports
+      326 port bits
+      163 cells
+        1   $_ANDNOT_
+       92   $_DFFE_PP_
+        1   $_OR_
+       66   $_SDFFE_PP0P_
+        3   $_SDFFE_PP1P_
+
+=== pipe_if_id ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       20 wires
+      148 wire bits
+       18 public wires
+      146 public wire bits
+       18 ports
+      146 port bits
+       73 cells
+        1   $_ANDNOT_
+       36   $_DFFE_PP_
+        1   $_OR_
+       32   $_SDFFE_PP0P_
+        3   $_SDFFE_PP1P_
+
+=== design hierarchy ===
+
+        +----------Count including submodules.
+        | 
+      447 pipeline_top
+      138 pipe_ex_mem
+      163 pipe_id_ex
+       73 pipe_if_id
+       73 pipe_mem_wb
+
+        +----------Count including submodules.
+        | 
+      172 wires
+     1585 wire bits
+      163 public wires
+     1576 public wire bits
+      163 ports
+     1576 port bits
+        - memories
+        - memory bits
+        - processes
+      447 cells
+        4   $_ANDNOT_
+      228   $_DFFE_PP_
+        1   $_ORNOT_
+        4   $_OR_
+      197   $_SDFFE_PP0P_
+       12   $_SDFFE_PP1P_
+        1   $_SDFF_PP0_
+        4 submodules
+        1   pipe_ex_mem
+        1   pipe_id_ex
+        1   pipe_if_id
+        1   pipe_mem_wb
+
+10. Executing FLATTEN pass (flatten design).
+Deleting now unused module pipe_mem_wb.
+Deleting now unused module pipe_ex_mem.
+Deleting now unused module pipe_id_ex.
+Deleting now unused module pipe_if_id.
+<suppressed ~4 debug messages>
+
+11. Executing OPT pass (performing simple optimizations).
+
+11.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module pipeline_top.
+
+11.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\pipeline_top'.
+Computing hashes of 451 cells of `\pipeline_top'.
+Finding duplicate cells in `\pipeline_top'.
+Removed a total of 0 cells.
+
+11.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \pipeline_top..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+
+11.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \pipeline_top.
+Performed a total of 0 changes.
+
+11.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\pipeline_top'.
+Computing hashes of 451 cells of `\pipeline_top'.
+Finding duplicate cells in `\pipeline_top'.
+Removed a total of 0 cells.
+
+11.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+11.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \pipeline_top..
+Removed 4 unused cells and 89 unused wires.
+<suppressed ~93 debug messages>
+
+11.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module pipeline_top.
+
+11.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+11.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \pipeline_top..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+
+11.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \pipeline_top.
+Performed a total of 0 changes.
+
+11.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\pipeline_top'.
+Computing hashes of 447 cells of `\pipeline_top'.
+Finding duplicate cells in `\pipeline_top'.
+Removed a total of 0 cells.
+
+11.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+11.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \pipeline_top..
+
+11.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module pipeline_top.
+
+11.16. Finished fast OPT passes. (There is nothing left to do.)
+
+12. Executing DFFLIBMAP pass (mapping DFF/DLATCH cells to sequential cells from liberty file).
+  cell sky130_fd_sc_hd__dfxtp_1 (noninv, pins=3, area=20.02) is a direct match for cell type $_DFF_P_.
+  cell sky130_fd_sc_hd__dfrtn_1 (noninv, pins=4, area=25.02) is a direct match for cell type $_DFF_NN0_.
+  cell sky130_fd_sc_hd__dfrtp_1 (noninv, pins=4, area=25.02) is a direct match for cell type $_DFF_PN0_.
+  cell sky130_fd_sc_hd__dfstp_1 (noninv, pins=4, area=26.28) is a direct match for cell type $_DFF_PN1_.
+  cell sky130_fd_sc_hd__edfxtp_1 (noninv, pins=4, area=30.03) is a direct match for cell type $_DFFE_PP_.
+  cell sky130_fd_sc_hd__dfbbn_1 (noninv, pins=6, area=32.53) is a direct match for cell type $_DFFSR_NNN_.
+  cell sky130_fd_sc_hd__dfbbp_1 (noninv, pins=6, area=32.53) is a direct match for cell type $_DFFSR_PNN_.
+  cell sky130_fd_sc_hd__dlxtn_1 (noninv, pins=3, area=15.01) is a direct match for cell type $_DLATCH_N_.
+  cell sky130_fd_sc_hd__dlxtp_1 (noninv, pins=3, area=15.01) is a direct match for cell type $_DLATCH_P_.
+  cell sky130_fd_sc_hd__dlrtn_1 (noninv, pins=4, area=17.52) is a direct match for cell type $_DLATCH_NN0_.
+  cell sky130_fd_sc_hd__dlrtp_1 (noninv, pins=4, area=16.27) is a direct match for cell type $_DLATCH_PN0_.
+  final dff/dlatch cell mappings:
+    unmapped dff/dlatch cell: $_DFF_N_
+    \sky130_fd_sc_hd__dfxtp_1 _DFF_P_ (.CLK( C), .D( D), .Q( Q));
+    \sky130_fd_sc_hd__dfrtn_1 _DFF_NN0_ (.CLK_N( C), .D( D), .Q( Q), .RESET_B( R));
+    unmapped dff/dlatch cell: $_DFF_NN1_
+    unmapped dff/dlatch cell: $_DFF_NP0_
+    unmapped dff/dlatch cell: $_DFF_NP1_
+    \sky130_fd_sc_hd__dfrtp_1 _DFF_PN0_ (.CLK( C), .D( D), .Q( Q), .RESET_B( R));
+    \sky130_fd_sc_hd__dfstp_1 _DFF_PN1_ (.CLK( C), .D( D), .Q( Q), .SET_B( R));
+    unmapped dff/dlatch cell: $_DFF_PP0_
+    unmapped dff/dlatch cell: $_DFF_PP1_
+    unmapped dff/dlatch cell: $_DFFE_NN_
+    unmapped dff/dlatch cell: $_DFFE_NP_
+    unmapped dff/dlatch cell: $_DFFE_PN_
+    \sky130_fd_sc_hd__edfxtp_1 _DFFE_PP_ (.CLK( C), .D( D), .DE( E), .Q( Q));
+    \sky130_fd_sc_hd__dfbbn_1 _DFFSR_NNN_ (.CLK_N( C), .D( D), .Q( Q), .Q_N(~Q), .RESET_B( R), .SET_B( S));
+    unmapped dff/dlatch cell: $_DFFSR_NNP_
+    unmapped dff/dlatch cell: $_DFFSR_NPN_
+    unmapped dff/dlatch cell: $_DFFSR_NPP_
+    \sky130_fd_sc_hd__dfbbp_1 _DFFSR_PNN_ (.CLK( C), .D( D), .Q( Q), .Q_N(~Q), .RESET_B( R), .SET_B( S));
+    unmapped dff/dlatch cell: $_DFFSR_PNP_
+    unmapped dff/dlatch cell: $_DFFSR_PPN_
+    unmapped dff/dlatch cell: $_DFFSR_PPP_
+    \sky130_fd_sc_hd__dlxtn_1 _DLATCH_N_ (.D( D), .GATE_N( E), .Q( Q));
+    \sky130_fd_sc_hd__dlxtp_1 _DLATCH_P_ (.D( D), .GATE( E), .Q( Q));
+    \sky130_fd_sc_hd__dlrtn_1 _DLATCH_NN0_ (.D( D), .GATE_N( E), .Q( Q), .RESET_B( R));
+    unmapped dff/dlatch cell: $_DLATCH_NN1_
+    unmapped dff/dlatch cell: $_DLATCH_NP0_
+    unmapped dff/dlatch cell: $_DLATCH_NP1_
+    \sky130_fd_sc_hd__dlrtp_1 _DLATCH_PN0_ (.D( D), .GATE( E), .Q( Q), .RESET_B( R));
+    unmapped dff/dlatch cell: $_DLATCH_PN1_
+    unmapped dff/dlatch cell: $_DLATCH_PP0_
+    unmapped dff/dlatch cell: $_DLATCH_PP1_
+    unmapped dff/dlatch cell: $_DLATCHSR_NNN_
+    unmapped dff/dlatch cell: $_DLATCHSR_NNP_
+    unmapped dff/dlatch cell: $_DLATCHSR_NPN_
+    unmapped dff/dlatch cell: $_DLATCHSR_NPP_
+    unmapped dff/dlatch cell: $_DLATCHSR_PNN_
+    unmapped dff/dlatch cell: $_DLATCHSR_PNP_
+    unmapped dff/dlatch cell: $_DLATCHSR_PPN_
+    unmapped dff/dlatch cell: $_DLATCHSR_PPP_
+
+12.1. Executing DFFLEGALIZE pass (convert FFs and LATCHes to types supported by the target).
+<suppressed ~24 debug messages>
+Mapping DFF/DLATCH cells in module `\pipeline_top':
+  mapped 228 $_DFFE_PP_ cells to \sky130_fd_sc_hd__edfxtp_1 cells.
+  mapped 210 $_DFF_P_ cells to \sky130_fd_sc_hd__dfxtp_1 cells.
+
+13. Executing OPT pass (performing simple optimizations).
+
+13.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module pipeline_top.
+
+13.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\pipeline_top'.
+Computing hashes of 866 cells of `\pipeline_top'.
+Finding duplicate cells in `\pipeline_top'.
+Removed a total of 0 cells.
+
+13.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \pipeline_top..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+
+13.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \pipeline_top.
+Performed a total of 0 changes.
+
+13.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\pipeline_top'.
+Computing hashes of 866 cells of `\pipeline_top'.
+Finding duplicate cells in `\pipeline_top'.
+Removed a total of 0 cells.
+
+13.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+13.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \pipeline_top..
+
+13.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module pipeline_top.
+
+13.9. Finished fast OPT passes. (There is nothing left to do.)
+
+14. Executing ABC pass (technology mapping using ABC).
+
+14.1. Summary of detected clock domains:
+  866 cells in clk={ }, en={ }, arst={ }, srst={ }
+
+14.2. Extracting gate netlist of module `\pipeline_top' to `<abc-temp-dir>/input.blif'..
+ABC: using cached merged SCL: /tmp/yosys-liberty-scl-cache-0/yosys_merged_955caecd.scl (1 files)
+No matching clock domain found. Not extracting any FF cells.
+
+14.2.1. Executed ABC.
+Extracted 428 gates and 718 wires to a netlist network with 288 inputs and 214 outputs.
+Running ABC script: <abc-temp-dir>/abc.script
+ABC: UC Berkeley, ABC 1.01 (compiled Nov 29 2026 21:41:50)
+ABC: abc 01> empty
+ABC: abc 01> source <abc-temp-dir>/abc.script
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_scl /tmp/yosys-liberty-scl-cache-0/yosys_merged_955caecd.scl 
+ABC: Warning: Detected 9 multi-output cells (for example, "sky130_fd_sc_hd__fa_1").
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &fraig -x 
+ABC: + &put 
+ABC: + scorr 
+ABC: Warning: The network is combinational (run "fraig" or "fraig_sweep").
+ABC: + dc2 
+ABC: + dretime 
+ABC: + retime -o -D 20000 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &dch -f 
+ABC: + &nf -D 20000 
+ABC: Warning: Relaxing user-specified delay target from 20000.00 to 20000.00.
+ABC: Warning: Relaxing user-specified delay target from 20000.00 to 20000.00.
+ABC: Warning: Relaxing user-specified delay target from 20000.00 to 20000.00.
+ABC: Warning: Relaxing user-specified delay target from 20000.00 to 20000.00.
+ABC: Warning: Relaxing user-specified delay target from 20000.00 to 20000.00.
+ABC: + &put 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+ABC: 
+ABC: YOSYS_ABC_DONE 
+ABC: abc 07> echo YOSYS_ABC_END
+
+14.2.2. Re-integrating ABC results.
+ABC RESULTS:   sky130_fd_sc_hd__and2_0 cells:        4
+ABC RESULTS:   sky130_fd_sc_hd__and3_1 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__mux2i_1 cells:      209
+ABC RESULTS:   sky130_fd_sc_hd__nand2_1 cells:       12
+ABC RESULTS:   sky130_fd_sc_hd__nor2_1 cells:      201
+ABC RESULTS:   sky130_fd_sc_hd__or2_0 cells:        4
+ABC RESULTS:        internal signals:      216
+ABC RESULTS:           input signals:      288
+ABC RESULTS:          output signals:      214
+Removing temp directory.
+Removing global temp directory.
+
+15. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \pipeline_top..
+Removed 0 unused cells and 716 unused wires.
+<suppressed ~1 debug messages>
+
+16. Executing HILOMAP pass (mapping to constant drivers).
+
+17. Executing SETUNDEF pass (replace undef values with defined constants).
+
+18. Executing SPLITNETS pass (splitting up multi-bit signals).
+
+19. Executing INSBUF pass (insert buffer cells for connected wires).
+Add pipeline_top/$auto$insbuf.cc:97:execute$1678: \u_memwb.mem_rf_wen -> \mem_ctrl [0]
+
+20. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \pipeline_top..
+
+21. Executing CHECK pass (checking for obvious problems).
+Checking module pipeline_top...
+Found and reported 0 problems.
+
+22. Printing statistics.
+
+=== pipeline_top ===
+
+        +----------Local Count, excluding submodules.
+        |        +-Local Area, excluding submodules.
+        |        | 
+      505        - wires
+     1116        - wire bits
+       74        - public wires
+      685        - public wire bits
+       73        - ports
+      684        - port bits
+      870  1.4E+04 cells
+        4   25.024   sky130_fd_sc_hd__and2_0
+        1    6.256   sky130_fd_sc_hd__and3_1
+        1    7.507   sky130_fd_sc_hd__buf_4
+      210  4.2E+03   sky130_fd_sc_hd__dfxtp_1
+      228 6.85E+03   sky130_fd_sc_hd__edfxtp_1
+      209 2.09E+03   sky130_fd_sc_hd__mux2i_1
+       12   45.043   sky130_fd_sc_hd__nand2_1
+      201  754.474   sky130_fd_sc_hd__nor2_1
+        4   25.024   sky130_fd_sc_hd__or2_0
+
+   Chip area for module '\pipeline_top': 14005.932800
+     of which used for sequential elements: 11050.598400 (78.90%)
+
+23. Executing Verilog backend.
+Dumping module `\pipeline_top'.
+
+End of script. Logfile hash: 8c0ea8c7e2, time: 0.54s, user: 0.29s, system: 0.11s, MEM: 27.76 MB peak
+Yosys 0.71 (git sha1 b4c586fd3, Release, GNU /usr/bin/c++ 13.3.0)
+Time spent: 30% 2x abc (0 sec), 14% 20x opt_clean (0 sec), ...

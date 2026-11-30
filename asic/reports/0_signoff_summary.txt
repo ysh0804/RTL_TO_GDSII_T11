@@ -1,0 +1,20 @@
+==================== pipeline_top -- SKY130HD sign-off summary ====================
+flip-flops (synthesis)       : 438  (dfxtp_1 210, edfxtp_1 228)
+post-synthesis (Yosys netlist, ideal clock, no wires):
+   post-synthesis tt_025C_1v80  setup WNS  10.984 ns  TNS  0.000  |  hold WNS  0.269 ns  TNS  0.000  |  slew/cap/fanout violations 481
+   gate-level sim vs RTL : GLS: 5000 cycles compared, 0 output-vector mismatches, 0 cycles with X on any output
+post-layout:
+die area            : 211.220 x 211.680 um = 44711 um^2
+target utilisation  : 40 % (synthesised cells 14005.9 um^2 / core)
+core area           : 34543.1 um^2
+std cells (no fill) : 2095 instances, 19049.5 um^2
+final utilisation   : 55.1 %
+filler cells        : 2611 instances, 15493.6 um^2
+detailed-route DRC (TritonRoute) : 0
+antenna violations (nets/pins)   : 0 / 0
+Magic DRC, drc(full), sky130A    : 0
+LVS (Magic extract + netgen)     : CLEAN (circuits match uniquely), 1640 cell instances
+STA at 50 MHz (20 ns), 4 ns I/O delay, OpenRCX parasitics, typical corner:
+   tt  tt_025C_1v80    setup WNS  14.186 ns  TNS  0.000  |  hold WNS  0.198 ns  TNS  0.000  |  slew/cap/fanout violations 0
+gate-level sim of routed netlist vs RTL: GLS: 5000 cycles compared, 0 output-vector mismatches, 0 cycles with X on any output
+RESULT: DRC CLEAN, LVS CLEAN, ANTENNA CLEAN, TIMING MET

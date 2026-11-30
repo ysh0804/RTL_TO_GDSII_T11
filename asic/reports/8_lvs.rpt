@@ -1,0 +1,1318 @@
+
+Subcircuit summary:
+Circuit 1: sky130_fd_sc_hd__nor2_1         |Circuit 2: sky130_fd_sc_hd__nor2_1         
+-------------------------------------------|-------------------------------------------
+sky130_fd_pr__pfet_01v8_hvt (2)            |sky130_fd_pr__pfet_01v8_hvt (2)            
+sky130_fd_pr__nfet_01v8 (2)                |sky130_fd_pr__nfet_01v8 (2)                
+Number of devices: 4                       |Number of devices: 4                       
+Number of nets: 8                          |Number of nets: 8                          
+---------------------------------------------------------------------------------------
+Circuits match uniquely.
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: sky130_fd_sc_hd__nor2_1         |Circuit 2: sky130_fd_sc_hd__nor2_1         
+-------------------------------------------|-------------------------------------------
+Y                                          |Y                                          
+A                                          |A                                          
+VPB                                        |VPB                                        
+VGND                                       |VGND                                       
+VNB                                        |VNB                                        
+B                                          |B                                          
+VPWR                                       |VPWR                                       
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_sc_hd__nor2_1 and sky130_fd_sc_hd__nor2_1 are equivalent.
+Class sky130_fd_sc_hd__clkinv_1:  Merged 1 devices.
+Class sky130_fd_sc_hd__clkinv_1:  Merged 1 devices.
+
+Subcircuit summary:
+Circuit 1: sky130_fd_sc_hd__clkinv_1       |Circuit 2: sky130_fd_sc_hd__clkinv_1       
+-------------------------------------------|-------------------------------------------
+sky130_fd_pr__pfet_01v8_hvt (1)            |sky130_fd_pr__pfet_01v8_hvt (1)            
+sky130_fd_pr__nfet_01v8 (1)                |sky130_fd_pr__nfet_01v8 (1)                
+Number of devices: 2                       |Number of devices: 2                       
+Number of nets: 6                          |Number of nets: 6                          
+---------------------------------------------------------------------------------------
+Circuits match uniquely.
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: sky130_fd_sc_hd__clkinv_1       |Circuit 2: sky130_fd_sc_hd__clkinv_1       
+-------------------------------------------|-------------------------------------------
+VPWR                                       |VPWR                                       
+VPB                                        |VPB                                        
+VGND                                       |VGND                                       
+VNB                                        |VNB                                        
+Y                                          |Y                                          
+A                                          |A                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_sc_hd__clkinv_1 and sky130_fd_sc_hd__clkinv_1 are equivalent.
+
+Subcircuit summary:
+Circuit 1: sky130_fd_sc_hd__dfxtp_1        |Circuit 2: sky130_fd_sc_hd__dfxtp_1        
+-------------------------------------------|-------------------------------------------
+sky130_fd_pr__nfet_01v8 (8)                |sky130_fd_pr__nfet_01v8 (8)                
+sky130_fd_pr__special_nfet_01v8 (4)        |sky130_fd_pr__special_nfet_01v8 (4)        
+sky130_fd_pr__pfet_01v8_hvt (12)           |sky130_fd_pr__pfet_01v8_hvt (12)           
+Number of devices: 24                      |Number of devices: 24                      
+Number of nets: 18                         |Number of nets: 18                         
+---------------------------------------------------------------------------------------
+Circuits match uniquely.
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: sky130_fd_sc_hd__dfxtp_1        |Circuit 2: sky130_fd_sc_hd__dfxtp_1        
+-------------------------------------------|-------------------------------------------
+VPB                                        |VPB                                        
+VNB                                        |VNB                                        
+VGND                                       |VGND                                       
+VPWR                                       |VPWR                                       
+D                                          |D                                          
+Q                                          |Q                                          
+CLK                                        |CLK                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_sc_hd__dfxtp_1 and sky130_fd_sc_hd__dfxtp_1 are equivalent.
+Class sky130_fd_sc_hd__buf_2:  Merged 2 devices.
+Class sky130_fd_sc_hd__buf_2:  Merged 2 devices.
+
+Subcircuit summary:
+Circuit 1: sky130_fd_sc_hd__buf_2          |Circuit 2: sky130_fd_sc_hd__buf_2          
+-------------------------------------------|-------------------------------------------
+sky130_fd_pr__pfet_01v8_hvt (2)            |sky130_fd_pr__pfet_01v8_hvt (2)            
+sky130_fd_pr__nfet_01v8 (2)                |sky130_fd_pr__nfet_01v8 (2)                
+Number of devices: 4                       |Number of devices: 4                       
+Number of nets: 7                          |Number of nets: 7                          
+---------------------------------------------------------------------------------------
+Circuits match uniquely.
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: sky130_fd_sc_hd__buf_2          |Circuit 2: sky130_fd_sc_hd__buf_2          
+-------------------------------------------|-------------------------------------------
+X                                          |X                                          
+VGND                                       |VGND                                       
+VNB                                        |VNB                                        
+A                                          |A                                          
+VPWR                                       |VPWR                                       
+VPB                                        |VPB                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_sc_hd__buf_2 and sky130_fd_sc_hd__buf_2 are equivalent.
+
+Subcircuit summary:
+Circuit 1: sky130_fd_sc_hd__mux2i_1        |Circuit 2: sky130_fd_sc_hd__mux2i_1        
+-------------------------------------------|-------------------------------------------
+sky130_fd_pr__pfet_01v8_hvt (5)            |sky130_fd_pr__pfet_01v8_hvt (5)            
+sky130_fd_pr__nfet_01v8 (5)                |sky130_fd_pr__nfet_01v8 (5)                
+Number of devices: 10                      |Number of devices: 10                      
+Number of nets: 13                         |Number of nets: 13                         
+---------------------------------------------------------------------------------------
+Circuits match uniquely.
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: sky130_fd_sc_hd__mux2i_1        |Circuit 2: sky130_fd_sc_hd__mux2i_1        
+-------------------------------------------|-------------------------------------------
+VPB                                        |VPB                                        
+VNB                                        |VNB                                        
+VPWR                                       |VPWR                                       
+VGND                                       |VGND                                       
+S                                          |S                                          
+Y                                          |Y                                          
+A0                                         |A0                                         
+A1                                         |A1                                         
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_sc_hd__mux2i_1 and sky130_fd_sc_hd__mux2i_1 are equivalent.
+
+Subcircuit summary:
+Circuit 1: sky130_fd_sc_hd__edfxtp_1       |Circuit 2: sky130_fd_sc_hd__edfxtp_1       
+-------------------------------------------|-------------------------------------------
+sky130_fd_pr__pfet_01v8_hvt (17)           |sky130_fd_pr__pfet_01v8_hvt (17)           
+sky130_fd_pr__nfet_01v8 (13)               |sky130_fd_pr__nfet_01v8 (13)               
+sky130_fd_pr__special_nfet_01v8 (4)        |sky130_fd_pr__special_nfet_01v8 (4)        
+Number of devices: 34                      |Number of devices: 34                      
+Number of nets: 26                         |Number of nets: 26                         
+---------------------------------------------------------------------------------------
+Circuits match uniquely.
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: sky130_fd_sc_hd__edfxtp_1       |Circuit 2: sky130_fd_sc_hd__edfxtp_1       
+-------------------------------------------|-------------------------------------------
+DE                                         |DE                                         
+VGND                                       |VGND                                       
+VPWR                                       |VPWR                                       
+VPB                                        |VPB                                        
+VNB                                        |VNB                                        
+D                                          |D                                          
+Q                                          |Q                                          
+CLK                                        |CLK                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_sc_hd__edfxtp_1 and sky130_fd_sc_hd__edfxtp_1 are equivalent.
+
+Subcircuit summary:
+Circuit 1: sky130_fd_sc_hd__nand2_1        |Circuit 2: sky130_fd_sc_hd__nand2_1        
+-------------------------------------------|-------------------------------------------
+sky130_fd_pr__pfet_01v8_hvt (2)            |sky130_fd_pr__pfet_01v8_hvt (2)            
+sky130_fd_pr__nfet_01v8 (2)                |sky130_fd_pr__nfet_01v8 (2)                
+Number of devices: 4                       |Number of devices: 4                       
+Number of nets: 8                          |Number of nets: 8                          
+---------------------------------------------------------------------------------------
+Circuits match uniquely.
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: sky130_fd_sc_hd__nand2_1        |Circuit 2: sky130_fd_sc_hd__nand2_1        
+-------------------------------------------|-------------------------------------------
+VGND                                       |VGND                                       
+Y                                          |Y                                          
+A                                          |A                                          
+VPWR                                       |VPWR                                       
+VPB                                        |VPB                                        
+B                                          |B                                          
+VNB                                        |VNB                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_sc_hd__nand2_1 and sky130_fd_sc_hd__nand2_1 are equivalent.
+Class sky130_fd_sc_hd__clkbuf_8:  Merged 16 devices.
+Class sky130_fd_sc_hd__clkbuf_8:  Merged 16 devices.
+
+Subcircuit summary:
+Circuit 1: sky130_fd_sc_hd__clkbuf_8       |Circuit 2: sky130_fd_sc_hd__clkbuf_8       
+-------------------------------------------|-------------------------------------------
+sky130_fd_pr__pfet_01v8_hvt (2)            |sky130_fd_pr__pfet_01v8_hvt (2)            
+sky130_fd_pr__nfet_01v8 (2)                |sky130_fd_pr__nfet_01v8 (2)                
+Number of devices: 4                       |Number of devices: 4                       
+Number of nets: 7                          |Number of nets: 7                          
+---------------------------------------------------------------------------------------
+Circuits match uniquely.
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: sky130_fd_sc_hd__clkbuf_8       |Circuit 2: sky130_fd_sc_hd__clkbuf_8       
+-------------------------------------------|-------------------------------------------
+X                                          |X                                          
+VGND                                       |VGND                                       
+VNB                                        |VNB                                        
+A                                          |A                                          
+VPWR                                       |VPWR                                       
+VPB                                        |VPB                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_sc_hd__clkbuf_8 and sky130_fd_sc_hd__clkbuf_8 are equivalent.
+Class sky130_fd_sc_hd__clkinvlp_4:  Merged 3 devices.
+Class sky130_fd_sc_hd__clkinvlp_4:  Merged 3 devices.
+
+Subcircuit summary:
+Circuit 1: sky130_fd_sc_hd__clkinvlp_4     |Circuit 2: sky130_fd_sc_hd__clkinvlp_4     
+-------------------------------------------|-------------------------------------------
+sky130_fd_pr__pfet_01v8_hvt (1)            |sky130_fd_pr__pfet_01v8_hvt (1)            
+sky130_fd_pr__nfet_01v8 (4)                |sky130_fd_pr__nfet_01v8 (4)                
+Number of devices: 5                       |Number of devices: 5                       
+Number of nets: 8                          |Number of nets: 8                          
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+Circuits match correctly.
+
+Subcircuit pins:
+Circuit 1: sky130_fd_sc_hd__clkinvlp_4     |Circuit 2: sky130_fd_sc_hd__clkinvlp_4     
+-------------------------------------------|-------------------------------------------
+VNB                                        |VNB                                        
+VGND                                       |VGND                                       
+VPWR                                       |VPWR                                       
+VPB                                        |VPB                                        
+A                                          |A                                          
+Y                                          |Y                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_sc_hd__clkinvlp_4 and sky130_fd_sc_hd__clkinvlp_4 are equivalent.
+Class sky130_fd_sc_hd__clkbuf_4:  Merged 6 devices.
+Class sky130_fd_sc_hd__clkbuf_4:  Merged 6 devices.
+
+Subcircuit summary:
+Circuit 1: sky130_fd_sc_hd__clkbuf_4       |Circuit 2: sky130_fd_sc_hd__clkbuf_4       
+-------------------------------------------|-------------------------------------------
+sky130_fd_pr__pfet_01v8_hvt (2)            |sky130_fd_pr__pfet_01v8_hvt (2)            
+sky130_fd_pr__nfet_01v8 (2)                |sky130_fd_pr__nfet_01v8 (2)                
+Number of devices: 4                       |Number of devices: 4                       
+Number of nets: 7                          |Number of nets: 7                          
+---------------------------------------------------------------------------------------
+Circuits match uniquely.
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: sky130_fd_sc_hd__clkbuf_4       |Circuit 2: sky130_fd_sc_hd__clkbuf_4       
+-------------------------------------------|-------------------------------------------
+VPWR                                       |VPWR                                       
+X                                          |X                                          
+VPB                                        |VPB                                        
+A                                          |A                                          
+VGND                                       |VGND                                       
+VNB                                        |VNB                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_sc_hd__clkbuf_4 and sky130_fd_sc_hd__clkbuf_4 are equivalent.
+Class sky130_fd_sc_hd__buf_6:  Merged 12 devices.
+Class sky130_fd_sc_hd__buf_6:  Merged 12 devices.
+
+Subcircuit summary:
+Circuit 1: sky130_fd_sc_hd__buf_6          |Circuit 2: sky130_fd_sc_hd__buf_6          
+-------------------------------------------|-------------------------------------------
+sky130_fd_pr__pfet_01v8_hvt (2)            |sky130_fd_pr__pfet_01v8_hvt (2)            
+sky130_fd_pr__nfet_01v8 (2)                |sky130_fd_pr__nfet_01v8 (2)                
+Number of devices: 4                       |Number of devices: 4                       
+Number of nets: 7                          |Number of nets: 7                          
+---------------------------------------------------------------------------------------
+Circuits match uniquely.
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: sky130_fd_sc_hd__buf_6          |Circuit 2: sky130_fd_sc_hd__buf_6          
+-------------------------------------------|-------------------------------------------
+VGND                                       |VGND                                       
+X                                          |X                                          
+VNB                                        |VNB                                        
+A                                          |A                                          
+VPWR                                       |VPWR                                       
+VPB                                        |VPB                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_sc_hd__buf_6 and sky130_fd_sc_hd__buf_6 are equivalent.
+Class sky130_fd_sc_hd__clkinv_2:  Merged 3 devices.
+Class sky130_fd_sc_hd__clkinv_2:  Merged 3 devices.
+
+Subcircuit summary:
+Circuit 1: sky130_fd_sc_hd__clkinv_2       |Circuit 2: sky130_fd_sc_hd__clkinv_2       
+-------------------------------------------|-------------------------------------------
+sky130_fd_pr__nfet_01v8 (1)                |sky130_fd_pr__nfet_01v8 (1)                
+sky130_fd_pr__pfet_01v8_hvt (1)            |sky130_fd_pr__pfet_01v8_hvt (1)            
+Number of devices: 2                       |Number of devices: 2                       
+Number of nets: 6                          |Number of nets: 6                          
+---------------------------------------------------------------------------------------
+Circuits match uniquely.
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: sky130_fd_sc_hd__clkinv_2       |Circuit 2: sky130_fd_sc_hd__clkinv_2       
+-------------------------------------------|-------------------------------------------
+VPWR                                       |VPWR                                       
+VPB                                        |VPB                                        
+VGND                                       |VGND                                       
+VNB                                        |VNB                                        
+Y                                          |Y                                          
+A                                          |A                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_sc_hd__clkinv_2 and sky130_fd_sc_hd__clkinv_2 are equivalent.
+Class sky130_fd_sc_hd__buf_4:  Merged 6 devices.
+Class sky130_fd_sc_hd__buf_4:  Merged 6 devices.
+
+Subcircuit summary:
+Circuit 1: sky130_fd_sc_hd__buf_4          |Circuit 2: sky130_fd_sc_hd__buf_4          
+-------------------------------------------|-------------------------------------------
+sky130_fd_pr__pfet_01v8_hvt (2)            |sky130_fd_pr__pfet_01v8_hvt (2)            
+sky130_fd_pr__nfet_01v8 (2)                |sky130_fd_pr__nfet_01v8 (2)                
+Number of devices: 4                       |Number of devices: 4                       
+Number of nets: 7                          |Number of nets: 7                          
+---------------------------------------------------------------------------------------
+Circuits match uniquely.
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: sky130_fd_sc_hd__buf_4          |Circuit 2: sky130_fd_sc_hd__buf_4          
+-------------------------------------------|-------------------------------------------
+X                                          |X                                          
+VGND                                       |VGND                                       
+VNB                                        |VNB                                        
+VPWR                                       |VPWR                                       
+VPB                                        |VPB                                        
+A                                          |A                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_sc_hd__buf_4 and sky130_fd_sc_hd__buf_4 are equivalent.
+
+Cell sky130_fd_sc_hd__diode_2 disconnected node: VPB
+Cell sky130_fd_sc_hd__diode_2 disconnected node: VGND
+Cell sky130_fd_sc_hd__diode_2 disconnected node: VPWR
+
+Cell sky130_fd_sc_hd__diode_2 disconnected node: VGND
+Cell sky130_fd_sc_hd__diode_2 disconnected node: VPB
+Cell sky130_fd_sc_hd__diode_2 disconnected node: VPWR
+
+Subcircuit summary:
+Circuit 1: sky130_fd_sc_hd__diode_2        |Circuit 2: sky130_fd_sc_hd__diode_2        
+-------------------------------------------|-------------------------------------------
+sky130_fd_pr__diode_pw2nd_05v5 (1)         |sky130_fd_pr__diode_pw2nd_05v5 (1)         
+Number of devices: 1                       |Number of devices: 1                       
+Number of nets: 2                          |Number of nets: 2                          
+---------------------------------------------------------------------------------------
+Circuits match uniquely.
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: sky130_fd_sc_hd__diode_2        |Circuit 2: sky130_fd_sc_hd__diode_2        
+-------------------------------------------|-------------------------------------------
+VNB                                        |VNB                                        
+DIODE                                      |DIODE                                      
+VPB                                        |VPB                                        
+VGND                                       |VGND                                       
+VPWR                                       |VPWR                                       
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_sc_hd__diode_2 and sky130_fd_sc_hd__diode_2 are equivalent.
+Class sky130_fd_sc_hd__buf_12:  Merged 28 devices.
+Class sky130_fd_sc_hd__buf_12:  Merged 28 devices.
+
+Subcircuit summary:
+Circuit 1: sky130_fd_sc_hd__buf_12         |Circuit 2: sky130_fd_sc_hd__buf_12         
+-------------------------------------------|-------------------------------------------
+sky130_fd_pr__nfet_01v8 (2)                |sky130_fd_pr__nfet_01v8 (2)                
+sky130_fd_pr__pfet_01v8_hvt (2)            |sky130_fd_pr__pfet_01v8_hvt (2)            
+Number of devices: 4                       |Number of devices: 4                       
+Number of nets: 7                          |Number of nets: 7                          
+---------------------------------------------------------------------------------------
+Circuits match uniquely.
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: sky130_fd_sc_hd__buf_12         |Circuit 2: sky130_fd_sc_hd__buf_12         
+-------------------------------------------|-------------------------------------------
+X                                          |X                                          
+VPWR                                       |VPWR                                       
+VPB                                        |VPB                                        
+VGND                                       |VGND                                       
+VNB                                        |VNB                                        
+A                                          |A                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_sc_hd__buf_12 and sky130_fd_sc_hd__buf_12 are equivalent.
+Class sky130_fd_sc_hd__clkbuf_16:  Merged 36 devices.
+Class sky130_fd_sc_hd__clkbuf_16:  Merged 36 devices.
+
+Subcircuit summary:
+Circuit 1: sky130_fd_sc_hd__clkbuf_16      |Circuit 2: sky130_fd_sc_hd__clkbuf_16      
+-------------------------------------------|-------------------------------------------
+sky130_fd_pr__pfet_01v8_hvt (2)            |sky130_fd_pr__pfet_01v8_hvt (2)            
+sky130_fd_pr__nfet_01v8 (2)                |sky130_fd_pr__nfet_01v8 (2)                
+Number of devices: 4                       |Number of devices: 4                       
+Number of nets: 7                          |Number of nets: 7                          
+---------------------------------------------------------------------------------------
+Circuits match uniquely.
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: sky130_fd_sc_hd__clkbuf_16      |Circuit 2: sky130_fd_sc_hd__clkbuf_16      
+-------------------------------------------|-------------------------------------------
+VPWR                                       |VPWR                                       
+X                                          |X                                          
+VPB                                        |VPB                                        
+VGND                                       |VGND                                       
+VNB                                        |VNB                                        
+A                                          |A                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_sc_hd__clkbuf_16 and sky130_fd_sc_hd__clkbuf_16 are equivalent.
+Class sky130_fd_sc_hd__and2_4:  Merged 6 devices.
+Class sky130_fd_sc_hd__and2_4:  Merged 6 devices.
+
+Subcircuit summary:
+Circuit 1: sky130_fd_sc_hd__and2_4         |Circuit 2: sky130_fd_sc_hd__and2_4         
+-------------------------------------------|-------------------------------------------
+sky130_fd_pr__pfet_01v8_hvt (3)            |sky130_fd_pr__pfet_01v8_hvt (3)            
+sky130_fd_pr__nfet_01v8 (3)                |sky130_fd_pr__nfet_01v8 (3)                
+Number of devices: 6                       |Number of devices: 6                       
+Number of nets: 9                          |Number of nets: 9                          
+---------------------------------------------------------------------------------------
+Circuits match uniquely.
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: sky130_fd_sc_hd__and2_4         |Circuit 2: sky130_fd_sc_hd__and2_4         
+-------------------------------------------|-------------------------------------------
+B                                          |B                                          
+A                                          |A                                          
+VGND                                       |VGND                                       
+X                                          |X                                          
+VPWR                                       |VPWR                                       
+VPB                                        |VPB                                        
+VNB                                        |VNB                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_sc_hd__and2_4 and sky130_fd_sc_hd__and2_4 are equivalent.
+Class sky130_fd_sc_hd__and2_2:  Merged 2 devices.
+Class sky130_fd_sc_hd__and2_2:  Merged 2 devices.
+
+Subcircuit summary:
+Circuit 1: sky130_fd_sc_hd__and2_2         |Circuit 2: sky130_fd_sc_hd__and2_2         
+-------------------------------------------|-------------------------------------------
+sky130_fd_pr__pfet_01v8_hvt (3)            |sky130_fd_pr__pfet_01v8_hvt (3)            
+sky130_fd_pr__nfet_01v8 (3)                |sky130_fd_pr__nfet_01v8 (3)                
+Number of devices: 6                       |Number of devices: 6                       
+Number of nets: 9                          |Number of nets: 9                          
+---------------------------------------------------------------------------------------
+Circuits match uniquely.
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: sky130_fd_sc_hd__and2_2         |Circuit 2: sky130_fd_sc_hd__and2_2         
+-------------------------------------------|-------------------------------------------
+VPWR                                       |VPWR                                       
+VPB                                        |VPB                                        
+VNB                                        |VNB                                        
+X                                          |X                                          
+A                                          |A                                          
+B                                          |B                                          
+VGND                                       |VGND                                       
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_sc_hd__and2_2 and sky130_fd_sc_hd__and2_2 are equivalent.
+Class sky130_fd_sc_hd__or2_4:  Merged 6 devices.
+Class sky130_fd_sc_hd__or2_4:  Merged 6 devices.
+
+Subcircuit summary:
+Circuit 1: sky130_fd_sc_hd__or2_4          |Circuit 2: sky130_fd_sc_hd__or2_4          
+-------------------------------------------|-------------------------------------------
+sky130_fd_pr__pfet_01v8_hvt (3)            |sky130_fd_pr__pfet_01v8_hvt (3)            
+sky130_fd_pr__nfet_01v8 (3)                |sky130_fd_pr__nfet_01v8 (3)                
+Number of devices: 6                       |Number of devices: 6                       
+Number of nets: 9                          |Number of nets: 9                          
+---------------------------------------------------------------------------------------
+Circuits match uniquely.
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: sky130_fd_sc_hd__or2_4          |Circuit 2: sky130_fd_sc_hd__or2_4          
+-------------------------------------------|-------------------------------------------
+VPB                                        |VPB                                        
+VGND                                       |VGND                                       
+VNB                                        |VNB                                        
+B                                          |B                                          
+X                                          |X                                          
+VPWR                                       |VPWR                                       
+A                                          |A                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_sc_hd__or2_4 and sky130_fd_sc_hd__or2_4 are equivalent.
+Class sky130_fd_sc_hd__or2_2:  Merged 2 devices.
+Class sky130_fd_sc_hd__or2_2:  Merged 2 devices.
+
+Subcircuit summary:
+Circuit 1: sky130_fd_sc_hd__or2_2          |Circuit 2: sky130_fd_sc_hd__or2_2          
+-------------------------------------------|-------------------------------------------
+sky130_fd_pr__pfet_01v8_hvt (3)            |sky130_fd_pr__pfet_01v8_hvt (3)            
+sky130_fd_pr__nfet_01v8 (3)                |sky130_fd_pr__nfet_01v8 (3)                
+Number of devices: 6                       |Number of devices: 6                       
+Number of nets: 9                          |Number of nets: 9                          
+---------------------------------------------------------------------------------------
+Circuits match uniquely.
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: sky130_fd_sc_hd__or2_2          |Circuit 2: sky130_fd_sc_hd__or2_2          
+-------------------------------------------|-------------------------------------------
+VPB                                        |VPB                                        
+VGND                                       |VGND                                       
+VNB                                        |VNB                                        
+B                                          |B                                          
+X                                          |X                                          
+VPWR                                       |VPWR                                       
+A                                          |A                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_sc_hd__or2_2 and sky130_fd_sc_hd__or2_2 are equivalent.
+
+Subcircuit summary:
+Circuit 1: sky130_fd_sc_hd__and3_1         |Circuit 2: sky130_fd_sc_hd__and3_1         
+-------------------------------------------|-------------------------------------------
+sky130_fd_pr__pfet_01v8_hvt (4)            |sky130_fd_pr__pfet_01v8_hvt (4)            
+sky130_fd_pr__nfet_01v8 (4)                |sky130_fd_pr__nfet_01v8 (4)                
+Number of devices: 8                       |Number of devices: 8                       
+Number of nets: 11                         |Number of nets: 11                         
+---------------------------------------------------------------------------------------
+Circuits match uniquely.
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: sky130_fd_sc_hd__and3_1         |Circuit 2: sky130_fd_sc_hd__and3_1         
+-------------------------------------------|-------------------------------------------
+VGND                                       |VGND                                       
+A                                          |A                                          
+B                                          |B                                          
+C                                          |C                                          
+X                                          |X                                          
+VNB                                        |VNB                                        
+VPWR                                       |VPWR                                       
+VPB                                        |VPB                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_sc_hd__and3_1 and sky130_fd_sc_hd__and3_1 are equivalent.
+Class sky130_fd_sc_hd__bufinv_16:  Merged 44 devices.
+Class sky130_fd_sc_hd__bufinv_16:  Merged 44 devices.
+
+Subcircuit summary:
+Circuit 1: sky130_fd_sc_hd__bufinv_16      |Circuit 2: sky130_fd_sc_hd__bufinv_16      
+-------------------------------------------|-------------------------------------------
+sky130_fd_pr__nfet_01v8 (3)                |sky130_fd_pr__nfet_01v8 (3)                
+sky130_fd_pr__pfet_01v8_hvt (3)            |sky130_fd_pr__pfet_01v8_hvt (3)            
+Number of devices: 6                       |Number of devices: 6                       
+Number of nets: 8                          |Number of nets: 8                          
+---------------------------------------------------------------------------------------
+Circuits match uniquely.
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: sky130_fd_sc_hd__bufinv_16      |Circuit 2: sky130_fd_sc_hd__bufinv_16      
+-------------------------------------------|-------------------------------------------
+Y                                          |Y                                          
+A                                          |A                                          
+VPWR                                       |VPWR                                       
+VPB                                        |VPB                                        
+VGND                                       |VGND                                       
+VNB                                        |VNB                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_sc_hd__bufinv_16 and sky130_fd_sc_hd__bufinv_16 are equivalent.
+
+Cell pipeline_top disconnected node: load_use
+Cell pipeline_top disconnected node: md_stall
+Cell pipeline_top disconnected node: ex_redirect
+Cell pipeline_top disconnected node: mem_stall
+Cell pipeline_top disconnected node: mret_take
+Cell pipeline_top disconnected node: trap_take
+
+Cell pipeline_top disconnected node: ex_redirect
+Cell pipeline_top disconnected node: load_use
+Cell pipeline_top disconnected node: md_stall
+Cell pipeline_top disconnected node: mem_stall
+Cell pipeline_top disconnected node: mret_take
+Cell pipeline_top disconnected node: trap_take
+
+Subcircuit summary:
+Circuit 1: pipeline_top                    |Circuit 2: pipeline_top                    
+-------------------------------------------|-------------------------------------------
+sky130_fd_sc_hd__nor2_1 (201)              |sky130_fd_sc_hd__nor2_1 (201)              
+sky130_fd_sc_hd__clkinv_1 (14)             |sky130_fd_sc_hd__clkinv_1 (14)             
+sky130_fd_sc_hd__dfxtp_1 (210)             |sky130_fd_sc_hd__dfxtp_1 (210)             
+sky130_fd_sc_hd__buf_2 (673)               |sky130_fd_sc_hd__buf_2 (673)               
+sky130_fd_sc_hd__mux2i_1 (209)             |sky130_fd_sc_hd__mux2i_1 (209)             
+sky130_fd_sc_hd__edfxtp_1 (228)            |sky130_fd_sc_hd__edfxtp_1 (228)            
+sky130_fd_sc_hd__nand2_1 (12)              |sky130_fd_sc_hd__nand2_1 (12)              
+sky130_fd_sc_hd__clkbuf_8 (50)             |sky130_fd_sc_hd__clkbuf_8 (50)             
+sky130_fd_sc_hd__clkinvlp_4 (2)            |sky130_fd_sc_hd__clkinvlp_4 (2)            
+sky130_fd_sc_hd__clkbuf_4 (10)             |sky130_fd_sc_hd__clkbuf_4 (10)             
+sky130_fd_sc_hd__buf_6 (2)                 |sky130_fd_sc_hd__buf_6 (2)                 
+sky130_fd_sc_hd__clkinv_2 (5)              |sky130_fd_sc_hd__clkinv_2 (5)              
+sky130_fd_sc_hd__buf_4 (2)                 |sky130_fd_sc_hd__buf_4 (2)                 
+sky130_fd_sc_hd__diode_2 (5)               |sky130_fd_sc_hd__diode_2 (5)               
+sky130_fd_sc_hd__buf_12 (2)                |sky130_fd_sc_hd__buf_12 (2)                
+sky130_fd_sc_hd__clkbuf_16 (5)             |sky130_fd_sc_hd__clkbuf_16 (5)             
+sky130_fd_sc_hd__and2_4 (2)                |sky130_fd_sc_hd__and2_4 (2)                
+sky130_fd_sc_hd__and2_2 (2)                |sky130_fd_sc_hd__and2_2 (2)                
+sky130_fd_sc_hd__or2_4 (2)                 |sky130_fd_sc_hd__or2_4 (2)                 
+sky130_fd_sc_hd__or2_2 (2)                 |sky130_fd_sc_hd__or2_2 (2)                 
+sky130_fd_sc_hd__and3_1 (1)                |sky130_fd_sc_hd__and3_1 (1)                
+sky130_fd_sc_hd__bufinv_16 (1)             |sky130_fd_sc_hd__bufinv_16 (1)             
+Number of devices: 1640                    |Number of devices: 1640                    
+Number of nets: 1877                       |Number of nets: 1877                       
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+Circuits match correctly.
+
+Subcircuit pins:
+Circuit 1: pipeline_top                    |Circuit 2: pipeline_top                    
+-------------------------------------------|-------------------------------------------
+exmem_en                                   |exmem_en                                   
+idex_en                                    |idex_en                                    
+ifid_en                                    |ifid_en                                    
+ifid_flush                                 |ifid_flush                                 
+mem_wdata[12]                              |mem_wdata[12]                              
+mem_wdata[1]                               |mem_wdata[1]                               
+mem_wdata[3]                               |mem_wdata[3]                               
+mem_wdata[13]                              |mem_wdata[13]                              
+mem_wdata[6]                               |mem_wdata[6]                               
+mem_wdata[9]                               |mem_wdata[9]                               
+mem_wdata[14]                              |mem_wdata[14]                              
+mem_wdata[4]                               |mem_wdata[4]                               
+mem_wdata[0]                               |mem_wdata[0]                               
+mem_wdata[10]                              |mem_wdata[10]                              
+mem_wdata[11]                              |mem_wdata[11]                              
+mem_wdata[15]                              |mem_wdata[15]                              
+mem_wdata[2]                               |mem_wdata[2]                               
+mem_wdata[5]                               |mem_wdata[5]                               
+mem_wdata[7]                               |mem_wdata[7]                               
+mem_wdata[8]                               |mem_wdata[8]                               
+ex_merged_exc_tval[11]                     |ex_merged_exc_tval[11]                     
+ex_result[4]                               |ex_result[4]                               
+ex_merged_exc_tval[4]                      |ex_merged_exc_tval[4]                      
+ex_merged_exc_tval[7]                      |ex_merged_exc_tval[7]                      
+ex_store_data[15]                          |ex_store_data[15]                          
+ex_merged_exc_cause[0]                     |ex_merged_exc_cause[0]                     
+ex_merged_exc_cause[1]                     |ex_merged_exc_cause[1]                     
+ex_merged_exc_tval[5]                      |ex_merged_exc_tval[5]                      
+ex_merged_exc_tval[8]                      |ex_merged_exc_tval[8]                      
+ex_merged_exc_tval[9]                      |ex_merged_exc_tval[9]                      
+ex_store_data[14]                          |ex_store_data[14]                          
+ex_store_data[2]                           |ex_store_data[2]                           
+ex_store_data[8]                           |ex_store_data[8]                           
+ex_store_data[9]                           |ex_store_data[9]                           
+if_exc_tval[8]                             |if_exc_tval[8]                             
+ex_merged_exc_cause[3]                     |ex_merged_exc_cause[3]                     
+ex_merged_exc_tval[0]                      |ex_merged_exc_tval[0]                      
+ex_merged_exc_tval[10]                     |ex_merged_exc_tval[10]                     
+ex_merged_exc_tval[12]                     |ex_merged_exc_tval[12]                     
+ex_merged_exc_tval[15]                     |ex_merged_exc_tval[15]                     
+ex_merged_exc_tval[6]                      |ex_merged_exc_tval[6]                      
+ex_result[8]                               |ex_result[8]                               
+ex_merged_exc_cause[2]                     |ex_merged_exc_cause[2]                     
+ex_result[12]                              |ex_result[12]                              
+ex_result[15]                              |ex_result[15]                              
+ex_result[6]                               |ex_result[6]                               
+ex_store_data[12]                          |ex_store_data[12]                          
+ex_merged_exc_tval[13]                     |ex_merged_exc_tval[13]                     
+ex_merged_exc_tval[1]                      |ex_merged_exc_tval[1]                      
+ex_merged_exc_tval[2]                      |ex_merged_exc_tval[2]                      
+ex_merged_exc_tval[3]                      |ex_merged_exc_tval[3]                      
+ex_result[0]                               |ex_result[0]                               
+ex_result[10]                              |ex_result[10]                              
+ex_result[11]                              |ex_result[11]                              
+ex_result[13]                              |ex_result[13]                              
+ex_result[14]                              |ex_result[14]                              
+ex_result[2]                               |ex_result[2]                               
+ex_result[3]                               |ex_result[3]                               
+ex_result[5]                               |ex_result[5]                               
+ex_result[7]                               |ex_result[7]                               
+ex_result[9]                               |ex_result[9]                               
+ex_store_data[0]                           |ex_store_data[0]                           
+ex_store_data[10]                          |ex_store_data[10]                          
+ex_store_data[1]                           |ex_store_data[1]                           
+ex_store_data[4]                           |ex_store_data[4]                           
+ex_store_data[6]                           |ex_store_data[6]                           
+ex_store_data[7]                           |ex_store_data[7]                           
+ex_merged_exc                              |ex_merged_exc                              
+ex_store_data[11]                          |ex_store_data[11]                          
+ex_merged_exc_tval[14]                     |ex_merged_exc_tval[14]                     
+ex_result[1]                               |ex_result[1]                               
+ex_store_data[3]                           |ex_store_data[3]                           
+ex_store_data[5]                           |ex_store_data[5]                           
+id_rs1_data[10]                            |id_rs1_data[10]                            
+id_rs1_data[15]                            |id_rs1_data[15]                            
+id_imm[11]                                 |id_imm[11]                                 
+id_rs1_data[11]                            |id_rs1_data[11]                            
+id_rs1_data[13]                            |id_rs1_data[13]                            
+id_rs1_data[5]                             |id_rs1_data[5]                             
+id_rs1_data[7]                             |id_rs1_data[7]                             
+id_rs2_data[2]                             |id_rs2_data[2]                             
+id_rs2_data[3]                             |id_rs2_data[3]                             
+id_rs2_data[7]                             |id_rs2_data[7]                             
+id_imm[0]                                  |id_imm[0]                                  
+id_imm[3]                                  |id_imm[3]                                  
+id_rs1[2]                                  |id_rs1[2]                                  
+id_rs1_data[0]                             |id_rs1_data[0]                             
+id_rs1_data[2]                             |id_rs1_data[2]                             
+id_rs2[3]                                  |id_rs2[3]                                  
+id_rs2_data[10]                            |id_rs2_data[10]                            
+if_inst[19]                                |if_inst[19]                                
+if_inst[20]                                |if_inst[20]                                
+if_inst[26]                                |if_inst[26]                                
+if_inst[22]                                |if_inst[22]                                
+if_inst[16]                                |if_inst[16]                                
+if_inst[28]                                |if_inst[28]                                
+if_inst[31]                                |if_inst[31]                                
+if_inst[1]                                 |if_inst[1]                                 
+if_inst[0]                                 |if_inst[0]                                 
+if_inst[4]                                 |if_inst[4]                                 
+if_inst[7]                                 |if_inst[7]                                 
+if_inst[15]                                |if_inst[15]                                
+if_inst[2]                                 |if_inst[2]                                 
+if_inst[6]                                 |if_inst[6]                                 
+if_inst[24]                                |if_inst[24]                                
+if_inst[12]                                |if_inst[12]                                
+if_inst[13]                                |if_inst[13]                                
+if_inst[5]                                 |if_inst[5]                                 
+if_inst[11]                                |if_inst[11]                                
+if_inst[17]                                |if_inst[17]                                
+if_inst[23]                                |if_inst[23]                                
+if_inst[18]                                |if_inst[18]                                
+if_inst[3]                                 |if_inst[3]                                 
+if_inst[8]                                 |if_inst[8]                                 
+if_pred_taken                              |if_pred_taken                              
+if_exc                                     |if_exc                                     
+if_inst[14]                                |if_inst[14]                                
+if_inst[25]                                |if_inst[25]                                
+if_inst[9]                                 |if_inst[9]                                 
+if_inst[29]                                |if_inst[29]                                
+if_inst[30]                                |if_inst[30]                                
+if_inst[27]                                |if_inst[27]                                
+if_valid                                   |if_valid                                   
+if_inst[10]                                |if_inst[10]                                
+if_inst[21]                                |if_inst[21]                                
+if_exc_cause[2]                            |if_exc_cause[2]                            
+if_exc_cause[3]                            |if_exc_cause[3]                            
+if_pc[1]                                   |if_pc[1]                                   
+if_pc[0]                                   |if_pc[0]                                   
+if_pc[2]                                   |if_pc[2]                                   
+if_pc[3]                                   |if_pc[3]                                   
+if_exc_tval[0]                             |if_exc_tval[0]                             
+if_exc_tval[11]                            |if_exc_tval[11]                            
+if_exc_tval[12]                            |if_exc_tval[12]                            
+if_exc_tval[2]                             |if_exc_tval[2]                             
+if_exc_tval[5]                             |if_exc_tval[5]                             
+if_pc[5]                                   |if_pc[5]                                   
+if_pc[11]                                  |if_pc[11]                                  
+if_pc[7]                                   |if_pc[7]                                   
+if_pc[15]                                  |if_pc[15]                                  
+if_pc[8]                                   |if_pc[8]                                   
+id_imm[8]                                  |id_imm[8]                                  
+id_rs1_data[8]                             |id_rs1_data[8]                             
+id_imm[12]                                 |id_imm[12]                                 
+id_rs1[1]                                  |id_rs1[1]                                  
+id_rs1_data[14]                            |id_rs1_data[14]                            
+id_rs1_data[3]                             |id_rs1_data[3]                             
+id_rs1_data[4]                             |id_rs1_data[4]                             
+id_rs1_data[9]                             |id_rs1_data[9]                             
+id_rs2[2]                                  |id_rs2[2]                                  
+id_rs2_data[11]                            |id_rs2_data[11]                            
+id_imm[1]                                  |id_imm[1]                                  
+id_imm[2]                                  |id_imm[2]                                  
+id_imm[4]                                  |id_imm[4]                                  
+id_imm[9]                                  |id_imm[9]                                  
+id_rs1[0]                                  |id_rs1[0]                                  
+id_rs2[0]                                  |id_rs2[0]                                  
+id_rs2_data[0]                             |id_rs2_data[0]                             
+id_rs2_data[14]                            |id_rs2_data[14]                            
+id_rs2_data[4]                             |id_rs2_data[4]                             
+id_rs2_data[5]                             |id_rs2_data[5]                             
+id_rs2_data[6]                             |id_rs2_data[6]                             
+id_imm[10]                                 |id_imm[10]                                 
+id_imm[14]                                 |id_imm[14]                                 
+id_imm[15]                                 |id_imm[15]                                 
+id_imm[6]                                  |id_imm[6]                                  
+id_imm[7]                                  |id_imm[7]                                  
+id_rs1_data[1]                             |id_rs1_data[1]                             
+id_rs2[1]                                  |id_rs2[1]                                  
+id_rs2_data[13]                            |id_rs2_data[13]                            
+id_rs2_data[1]                             |id_rs2_data[1]                             
+id_rs2_data[8]                             |id_rs2_data[8]                             
+id_imm[5]                                  |id_imm[5]                                  
+id_rs1[3]                                  |id_rs1[3]                                  
+id_rs1_data[12]                            |id_rs1_data[12]                            
+id_rs2_data[12]                            |id_rs2_data[12]                            
+id_rs2_data[9]                             |id_rs2_data[9]                             
+if_exc_cause[0]                            |if_exc_cause[0]                            
+if_exc_tval[1]                             |if_exc_tval[1]                             
+if_exc_tval[10]                            |if_exc_tval[10]                            
+if_exc_tval[4]                             |if_exc_tval[4]                             
+if_exc_tval[6]                             |if_exc_tval[6]                             
+if_exc_tval[7]                             |if_exc_tval[7]                             
+if_exc_tval[13]                            |if_exc_tval[13]                            
+if_exc_tval[14]                            |if_exc_tval[14]                            
+if_exc_tval[9]                             |if_exc_tval[9]                             
+if_pc[13]                                  |if_pc[13]                                  
+if_pc[4]                                   |if_pc[4]                                   
+if_pc[14]                                  |if_pc[14]                                  
+if_pc[10]                                  |if_pc[10]                                  
+if_pc[12]                                  |if_pc[12]                                  
+if_pc[6]                                   |if_pc[6]                                   
+if_pc[9]                                   |if_pc[9]                                   
+if_exc_cause[1]                            |if_exc_cause[1]                            
+if_exc_tval[15]                            |if_exc_tval[15]                            
+if_exc_tval[3]                             |if_exc_tval[3]                             
+id_ctrl[18]                                |id_ctrl[18]                                
+id_ctrl[25]                                |id_ctrl[25]                                
+id_ctrl[17]                                |id_ctrl[17]                                
+id_ctrl[1]                                 |id_ctrl[1]                                 
+id_ctrl[27]                                |id_ctrl[27]                                
+id_ctrl[29]                                |id_ctrl[29]                                
+id_ctrl[15]                                |id_ctrl[15]                                
+id_ctrl[21]                                |id_ctrl[21]                                
+id_ctrl[14]                                |id_ctrl[14]                                
+id_ctrl[16]                                |id_ctrl[16]                                
+id_ctrl[24]                                |id_ctrl[24]                                
+id_ctrl[26]                                |id_ctrl[26]                                
+id_ctrl[3]                                 |id_ctrl[3]                                 
+id_ctrl[11]                                |id_ctrl[11]                                
+id_ctrl[22]                                |id_ctrl[22]                                
+id_ctrl[28]                                |id_ctrl[28]                                
+id_ctrl[6]                                 |id_ctrl[6]                                 
+id_ctrl[4]                                 |id_ctrl[4]                                 
+id_ctrl[7]                                 |id_ctrl[7]                                 
+id_ctrl[8]                                 |id_ctrl[8]                                 
+id_ctrl[10]                                |id_ctrl[10]                                
+id_ctrl[5]                                 |id_ctrl[5]                                 
+id_ctrl[13]                                |id_ctrl[13]                                
+id_ctrl[2]                                 |id_ctrl[2]                                 
+id_ctrl[19]                                |id_ctrl[19]                                
+id_ctrl[20]                                |id_ctrl[20]                                
+id_ctrl[12]                                |id_ctrl[12]                                
+id_ctrl[23]                                |id_ctrl[23]                                
+id_ctrl[9]                                 |id_ctrl[9]                                 
+id_rd[1]                                   |id_rd[1]                                   
+id_ctrl[0]                                 |id_ctrl[0]                                 
+id_rd[0]                                   |id_rd[0]                                   
+id_rd[3]                                   |id_rd[3]                                   
+id_rd[2]                                   |id_rd[2]                                   
+memwb_en                                   |memwb_en                                   
+exmem_flush                                |exmem_flush                                
+memwb_flush                                |memwb_flush                                
+idex_flush                                 |idex_flush                                 
+rst                                        |rst                                        
+id_inst[28]                                |id_inst[28]                                
+id_inst[16]                                |id_inst[16]                                
+id_inst[20]                                |id_inst[20]                                
+id_inst[19]                                |id_inst[19]                                
+id_inst[22]                                |id_inst[22]                                
+id_inst[26]                                |id_inst[26]                                
+ex_rd[2]                                   |ex_rd[2]                                   
+ex_rd[3]                                   |ex_rd[3]                                   
+ex_inst[10]                                |ex_inst[10]                                
+ex_inst[19]                                |ex_inst[19]                                
+ex_inst[20]                                |ex_inst[20]                                
+ex_ctrl[0]                                 |ex_ctrl[0]                                 
+ex_rd[0]                                   |ex_rd[0]                                   
+ex_rd[1]                                   |ex_rd[1]                                   
+ex_inst[29]                                |ex_inst[29]                                
+ex_inst[30]                                |ex_inst[30]                                
+ex_inst[8]                                 |ex_inst[8]                                 
+ex_inst[1]                                 |ex_inst[1]                                 
+ex_inst[31]                                |ex_inst[31]                                
+ex_inst[0]                                 |ex_inst[0]                                 
+ex_inst[4]                                 |ex_inst[4]                                 
+id_inst[3]                                 |id_inst[3]                                 
+id_inst[18]                                |id_inst[18]                                
+id_inst[8]                                 |id_inst[8]                                 
+ex_ctrl[4]                                 |ex_ctrl[4]                                 
+ex_ctrl[7]                                 |ex_ctrl[7]                                 
+ex_ctrl[22]                                |ex_ctrl[22]                                
+ex_ctrl[28]                                |ex_ctrl[28]                                
+ex_ctrl[6]                                 |ex_ctrl[6]                                 
+ex_ctrl[8]                                 |ex_ctrl[8]                                 
+mem_valid                                  |mem_valid                                  
+id_exc                                     |id_exc                                     
+id_pred_taken                              |id_pred_taken                              
+ex_inst[11]                                |ex_inst[11]                                
+ex_inst[17]                                |ex_inst[17]                                
+ex_inst[12]                                |ex_inst[12]                                
+ex_inst[13]                                |ex_inst[13]                                
+ex_inst[23]                                |ex_inst[23]                                
+ex_inst[5]                                 |ex_inst[5]                                 
+ex_inst[15]                                |ex_inst[15]                                
+ex_inst[6]                                 |ex_inst[6]                                 
+ex_inst[24]                                |ex_inst[24]                                
+ex_inst[7]                                 |ex_inst[7]                                 
+ex_inst[2]                                 |ex_inst[2]                                 
+mem_ctrl[0]                                |mem_ctrl[0]                                
+mem_inst[16]                               |mem_inst[16]                               
+mem_inst[17]                               |mem_inst[17]                               
+mem_inst[12]                               |mem_inst[12]                               
+mem_inst[13]                               |mem_inst[13]                               
+mem_inst[20]                               |mem_inst[20]                               
+mem_inst[23]                               |mem_inst[23]                               
+mem_inst[15]                               |mem_inst[15]                               
+mem_inst[24]                               |mem_inst[24]                               
+mem_inst[30]                               |mem_inst[30]                               
+mem_inst[5]                                |mem_inst[5]                                
+mem_inst[2]                                |mem_inst[2]                                
+mem_inst[7]                                |mem_inst[7]                                
+mem_inst[6]                                |mem_inst[6]                                
+mem_rd[2]                                  |mem_rd[2]                                  
+mem_rd[3]                                  |mem_rd[3]                                  
+id_inst[10]                                |id_inst[10]                                
+id_inst[14]                                |id_inst[14]                                
+id_inst[21]                                |id_inst[21]                                
+id_inst[29]                                |id_inst[29]                                
+id_inst[30]                                |id_inst[30]                                
+id_inst[9]                                 |id_inst[9]                                 
+id_inst[25]                                |id_inst[25]                                
+id_inst[27]                                |id_inst[27]                                
+id_valid                                   |id_valid                                   
+id_inst[15]                                |id_inst[15]                                
+id_inst[23]                                |id_inst[23]                                
+id_inst[11]                                |id_inst[11]                                
+id_inst[17]                                |id_inst[17]                                
+id_inst[5]                                 |id_inst[5]                                 
+id_inst[12]                                |id_inst[12]                                
+id_inst[13]                                |id_inst[13]                                
+id_inst[2]                                 |id_inst[2]                                 
+id_inst[24]                                |id_inst[24]                                
+id_inst[6]                                 |id_inst[6]                                 
+id_inst[7]                                 |id_inst[7]                                 
+mem_inst[1]                                |mem_inst[1]                                
+mem_inst[29]                               |mem_inst[29]                               
+mem_inst[31]                               |mem_inst[31]                               
+mem_inst[8]                                |mem_inst[8]                                
+ex_ctrl[15]                                |ex_ctrl[15]                                
+ex_ctrl[21]                                |ex_ctrl[21]                                
+ex_ctrl[18]                                |ex_ctrl[18]                                
+ex_ctrl[25]                                |ex_ctrl[25]                                
+ex_ctrl[17]                                |ex_ctrl[17]                                
+ex_ctrl[1]                                 |ex_ctrl[1]                                 
+ex_ctrl[27]                                |ex_ctrl[27]                                
+ex_ctrl[29]                                |ex_ctrl[29]                                
+ex_inst[18]                                |ex_inst[18]                                
+ex_inst[21]                                |ex_inst[21]                                
+ex_inst[22]                                |ex_inst[22]                                
+ex_inst[25]                                |ex_inst[25]                                
+ex_inst[14]                                |ex_inst[14]                                
+ex_inst[26]                                |ex_inst[26]                                
+ex_inst[27]                                |ex_inst[27]                                
+ex_inst[3]                                 |ex_inst[3]                                 
+ex_inst[9]                                 |ex_inst[9]                                 
+ex_valid                                   |ex_valid                                   
+ex_ctrl[19]                                |ex_ctrl[19]                                
+ex_ctrl[20]                                |ex_ctrl[20]                                
+ex_ctrl[12]                                |ex_ctrl[12]                                
+ex_ctrl[23]                                |ex_ctrl[23]                                
+ex_ctrl[13]                                |ex_ctrl[13]                                
+ex_ctrl[2]                                 |ex_ctrl[2]                                 
+ex_ctrl[10]                                |ex_ctrl[10]                                
+ex_ctrl[5]                                 |ex_ctrl[5]                                 
+ex_ctrl[9]                                 |ex_ctrl[9]                                 
+mem_inst[10]                               |mem_inst[10]                               
+mem_inst[11]                               |mem_inst[11]                               
+mem_inst[18]                               |mem_inst[18]                               
+mem_inst[19]                               |mem_inst[19]                               
+mem_inst[21]                               |mem_inst[21]                               
+mem_inst[22]                               |mem_inst[22]                               
+mem_inst[26]                               |mem_inst[26]                               
+mem_inst[27]                               |mem_inst[27]                               
+mem_inst[28]                               |mem_inst[28]                               
+mem_inst[14]                               |mem_inst[14]                               
+mem_inst[25]                               |mem_inst[25]                               
+mem_inst[3]                                |mem_inst[3]                                
+mem_inst[0]                                |mem_inst[0]                                
+mem_inst[4]                                |mem_inst[4]                                
+mem_inst[9]                                |mem_inst[9]                                
+mem_rd[0]                                  |mem_rd[0]                                  
+mem_rd[1]                                  |mem_rd[1]                                  
+ex_ctrl[11]                                |ex_ctrl[11]                                
+ex_ctrl[14]                                |ex_ctrl[14]                                
+ex_ctrl[16]                                |ex_ctrl[16]                                
+ex_ctrl[24]                                |ex_ctrl[24]                                
+ex_ctrl[26]                                |ex_ctrl[26]                                
+ex_ctrl[3]                                 |ex_ctrl[3]                                 
+id_inst[31]                                |id_inst[31]                                
+id_inst[1]                                 |id_inst[1]                                 
+id_inst[0]                                 |id_inst[0]                                 
+id_inst[4]                                 |id_inst[4]                                 
+ex_inst[16]                                |ex_inst[16]                                
+ex_inst[28]                                |ex_inst[28]                                
+id_exc_tval[0]                             |id_exc_tval[0]                             
+id_exc_cause[0]                            |id_exc_cause[0]                            
+id_exc_cause[1]                            |id_exc_cause[1]                            
+id_exc_tval[15]                            |id_exc_tval[15]                            
+ex_pred_taken                              |ex_pred_taken                              
+ex_exc                                     |ex_exc                                     
+mem_exc                                    |mem_exc                                    
+id_pc[9]                                   |id_pc[9]                                   
+id_exc_cause[3]                            |id_exc_cause[3]                            
+ex_pc[9]                                   |ex_pc[9]                                   
+ex_pc[0]                                   |ex_pc[0]                                   
+ex_pc[2]                                   |ex_pc[2]                                   
+ex_pc[3]                                   |ex_pc[3]                                   
+mem_pc[5]                                  |mem_pc[5]                                  
+mem_pc[12]                                 |mem_pc[12]                                 
+mem_pc[6]                                  |mem_pc[6]                                  
+id_exc_tval[11]                            |id_exc_tval[11]                            
+mem_pc[11]                                 |mem_pc[11]                                 
+mem_pc[14]                                 |mem_pc[14]                                 
+mem_pc[13]                                 |mem_pc[13]                                 
+mem_pc[1]                                  |mem_pc[1]                                  
+mem_pc[4]                                  |mem_pc[4]                                  
+mem_pc[8]                                  |mem_pc[8]                                  
+mem_pc[9]                                  |mem_pc[9]                                  
+mem_pc[3]                                  |mem_pc[3]                                  
+mem_pc[15]                                 |mem_pc[15]                                 
+ex_pc[10]                                  |ex_pc[10]                                  
+ex_pc[5]                                   |ex_pc[5]                                   
+ex_pc[12]                                  |ex_pc[12]                                  
+ex_pc[6]                                   |ex_pc[6]                                   
+ex_pc[7]                                   |ex_pc[7]                                   
+mem_pc[7]                                  |mem_pc[7]                                  
+mem_pc[10]                                 |mem_pc[10]                                 
+ex_pc[11]                                  |ex_pc[11]                                  
+ex_pc[14]                                  |ex_pc[14]                                  
+ex_pc[15]                                  |ex_pc[15]                                  
+ex_pc[4]                                   |ex_pc[4]                                   
+ex_pc[8]                                   |ex_pc[8]                                   
+ex_pc[13]                                  |ex_pc[13]                                  
+ex_pc[1]                                   |ex_pc[1]                                   
+id_pc[11]                                  |id_pc[11]                                  
+id_pc[5]                                   |id_pc[5]                                   
+id_pc[7]                                   |id_pc[7]                                   
+id_pc[15]                                  |id_pc[15]                                  
+id_pc[8]                                   |id_pc[8]                                   
+id_pc[1]                                   |id_pc[1]                                   
+id_pc[0]                                   |id_pc[0]                                   
+id_pc[2]                                   |id_pc[2]                                   
+id_pc[3]                                   |id_pc[3]                                   
+id_pc[13]                                  |id_pc[13]                                  
+id_exc_tval[8]                             |id_exc_tval[8]                             
+id_exc_cause[2]                            |id_exc_cause[2]                            
+id_pc[14]                                  |id_pc[14]                                  
+id_pc[4]                                   |id_pc[4]                                   
+id_pc[12]                                  |id_pc[12]                                  
+id_pc[6]                                   |id_pc[6]                                   
+id_pc[10]                                  |id_pc[10]                                  
+id_exc_tval[7]                             |id_exc_tval[7]                             
+wb_inst[10]                                |wb_inst[10]                                
+wb_inst[18]                                |wb_inst[18]                                
+wb_inst[1]                                 |wb_inst[1]                                 
+wb_inst[28]                                |wb_inst[28]                                
+wb_inst[22]                                |wb_inst[22]                                
+wb_inst[0]                                 |wb_inst[0]                                 
+wb_inst[4]                                 |wb_inst[4]                                 
+wb_inst[9]                                 |wb_inst[9]                                 
+wb_inst[26]                                |wb_inst[26]                                
+wb_rd[0]                                   |wb_rd[0]                                   
+wb_rd[1]                                   |wb_rd[1]                                   
+mem_pc[0]                                  |mem_pc[0]                                  
+mem_pc[2]                                  |mem_pc[2]                                  
+mem_ctrl[14]                               |mem_ctrl[14]                               
+wb_inst[11]                                |wb_inst[11]                                
+wb_inst[17]                                |wb_inst[17]                                
+wb_inst[19]                                |wb_inst[19]                                
+wb_inst[20]                                |wb_inst[20]                                
+wb_inst[16]                                |wb_inst[16]                                
+wb_inst[21]                                |wb_inst[21]                                
+wb_inst[23]                                |wb_inst[23]                                
+wb_inst[27]                                |wb_inst[27]                                
+wb_inst[31]                                |wb_inst[31]                                
+wb_inst[6]                                 |wb_inst[6]                                 
+wb_inst[5]                                 |wb_inst[5]                                 
+wb_inst[12]                                |wb_inst[12]                                
+wb_inst[13]                                |wb_inst[13]                                
+wb_inst[2]                                 |wb_inst[2]                                 
+wb_inst[7]                                 |wb_inst[7]                                 
+wb_inst[24]                                |wb_inst[24]                                
+wb_inst[15]                                |wb_inst[15]                                
+wb_rd[2]                                   |wb_rd[2]                                   
+wb_rf_wen                                  |wb_rf_wen                                  
+id_exc_tval[1]                             |id_exc_tval[1]                             
+id_exc_tval[10]                            |id_exc_tval[10]                            
+id_exc_tval[4]                             |id_exc_tval[4]                             
+id_exc_tval[6]                             |id_exc_tval[6]                             
+id_exc_tval[13]                            |id_exc_tval[13]                            
+id_exc_tval[14]                            |id_exc_tval[14]                            
+id_exc_tval[9]                             |id_exc_tval[9]                             
+mem_ctrl[19]                               |mem_ctrl[19]                               
+mem_ctrl[20]                               |mem_ctrl[20]                               
+mem_ctrl[12]                               |mem_ctrl[12]                               
+mem_ctrl[23]                               |mem_ctrl[23]                               
+mem_ctrl[18]                               |mem_ctrl[18]                               
+mem_ctrl[25]                               |mem_ctrl[25]                               
+mem_ctrl[27]                               |mem_ctrl[27]                               
+mem_ctrl[29]                               |mem_ctrl[29]                               
+mem_ctrl[17]                               |mem_ctrl[17]                               
+mem_ctrl[1]                                |mem_ctrl[1]                                
+mem_ctrl[16]                               |mem_ctrl[16]                               
+mem_ctrl[24]                               |mem_ctrl[24]                               
+mem_ctrl[26]                               |mem_ctrl[26]                               
+mem_ctrl[3]                                |mem_ctrl[3]                                
+mem_ctrl[15]                               |mem_ctrl[15]                               
+mem_ctrl[21]                               |mem_ctrl[21]                               
+mem_ctrl[22]                               |mem_ctrl[22]                               
+mem_ctrl[28]                               |mem_ctrl[28]                               
+mem_ctrl[6]                                |mem_ctrl[6]                                
+mem_ctrl[4]                                |mem_ctrl[4]                                
+mem_ctrl[7]                                |mem_ctrl[7]                                
+mem_ctrl[8]                                |mem_ctrl[8]                                
+mem_ctrl[9]                                |mem_ctrl[9]                                
+id_exc_tval[3]                             |id_exc_tval[3]                             
+id_exc_tval[12]                            |id_exc_tval[12]                            
+id_exc_tval[2]                             |id_exc_tval[2]                             
+id_exc_tval[5]                             |id_exc_tval[5]                             
+mem_ctrl[11]                               |mem_ctrl[11]                               
+mem_ctrl[13]                               |mem_ctrl[13]                               
+mem_ctrl[2]                                |mem_ctrl[2]                                
+mem_ctrl[10]                               |mem_ctrl[10]                               
+mem_ctrl[5]                                |mem_ctrl[5]                                
+wb_inst[29]                                |wb_inst[29]                                
+wb_inst[30]                                |wb_inst[30]                                
+wb_inst[14]                                |wb_inst[14]                                
+wb_inst[25]                                |wb_inst[25]                                
+wb_inst[3]                                 |wb_inst[3]                                 
+wb_inst[8]                                 |wb_inst[8]                                 
+wb_rd[3]                                   |wb_rd[3]                                   
+ex_imm[0]                                  |ex_imm[0]                                  
+ex_imm[3]                                  |ex_imm[3]                                  
+ex_rs1[2]                                  |ex_rs1[2]                                  
+ex_rs1_data[0]                             |ex_rs1_data[0]                             
+ex_rs1_data[2]                             |ex_rs1_data[2]                             
+ex_rs2[3]                                  |ex_rs2[3]                                  
+ex_rs2_data[10]                            |ex_rs2_data[10]                            
+wb_pc[15]                                  |wb_pc[15]                                  
+wb_pc[5]                                   |wb_pc[5]                                   
+wb_pc[12]                                  |wb_pc[12]                                  
+wb_pc[6]                                   |wb_pc[6]                                   
+wb_pc[0]                                   |wb_pc[0]                                   
+wb_pc[2]                                   |wb_pc[2]                                   
+wb_pc[10]                                  |wb_pc[10]                                  
+wb_pc[7]                                   |wb_pc[7]                                   
+mem_store_data[11]                         |mem_store_data[11]                         
+mem_exc_tval[14]                           |mem_exc_tval[14]                           
+mem_result[1]                              |mem_result[1]                              
+mem_store_data[3]                          |mem_store_data[3]                          
+mem_store_data[5]                          |mem_store_data[5]                          
+mem_exc_tval[11]                           |mem_exc_tval[11]                           
+mem_result[4]                              |mem_result[4]                              
+mem_store_data[13]                         |mem_store_data[13]                         
+mem_exc_tval[4]                            |mem_exc_tval[4]                            
+mem_exc_tval[7]                            |mem_exc_tval[7]                            
+mem_store_data[15]                         |mem_store_data[15]                         
+mem_exc_cause[0]                           |mem_exc_cause[0]                           
+mem_exc_cause[1]                           |mem_exc_cause[1]                           
+mem_exc_tval[5]                            |mem_exc_tval[5]                            
+mem_exc_tval[8]                            |mem_exc_tval[8]                            
+mem_exc_tval[9]                            |mem_exc_tval[9]                            
+mem_store_data[14]                         |mem_store_data[14]                         
+mem_store_data[2]                          |mem_store_data[2]                          
+mem_store_data[8]                          |mem_store_data[8]                          
+mem_store_data[9]                          |mem_store_data[9]                          
+ex_exc_cause[3]                            |ex_exc_cause[3]                            
+ex_exc_tval[11]                            |ex_exc_tval[11]                            
+ex_exc_tval[7]                             |ex_exc_tval[7]                             
+mem_exc_cause[3]                           |mem_exc_cause[3]                           
+mem_exc_tval[0]                            |mem_exc_tval[0]                            
+mem_exc_tval[10]                           |mem_exc_tval[10]                           
+mem_exc_tval[12]                           |mem_exc_tval[12]                           
+mem_exc_tval[15]                           |mem_exc_tval[15]                           
+mem_exc_tval[6]                            |mem_exc_tval[6]                            
+mem_result[8]                              |mem_result[8]                              
+mem_exc_cause[2]                           |mem_exc_cause[2]                           
+mem_result[12]                             |mem_result[12]                             
+mem_result[15]                             |mem_result[15]                             
+mem_result[6]                              |mem_result[6]                              
+mem_store_data[12]                         |mem_store_data[12]                         
+mem_exc_tval[13]                           |mem_exc_tval[13]                           
+mem_exc_tval[1]                            |mem_exc_tval[1]                            
+mem_exc_tval[2]                            |mem_exc_tval[2]                            
+mem_exc_tval[3]                            |mem_exc_tval[3]                            
+mem_result[0]                              |mem_result[0]                              
+mem_result[10]                             |mem_result[10]                             
+mem_result[11]                             |mem_result[11]                             
+mem_result[13]                             |mem_result[13]                             
+mem_result[14]                             |mem_result[14]                             
+mem_result[2]                              |mem_result[2]                              
+mem_result[3]                              |mem_result[3]                              
+mem_result[5]                              |mem_result[5]                              
+mem_result[7]                              |mem_result[7]                              
+mem_result[9]                              |mem_result[9]                              
+mem_store_data[0]                          |mem_store_data[0]                          
+mem_store_data[10]                         |mem_store_data[10]                         
+mem_store_data[1]                          |mem_store_data[1]                          
+mem_store_data[4]                          |mem_store_data[4]                          
+mem_store_data[6]                          |mem_store_data[6]                          
+mem_store_data[7]                          |mem_store_data[7]                          
+wb_valid                                   |wb_valid                                   
+wb_wdata[12]                               |wb_wdata[12]                               
+wb_wdata[1]                                |wb_wdata[1]                                
+wb_wdata[3]                                |wb_wdata[3]                                
+wb_wdata[13]                               |wb_wdata[13]                               
+wb_wdata[6]                                |wb_wdata[6]                                
+wb_wdata[9]                                |wb_wdata[9]                                
+ex_exc_cause[0]                            |ex_exc_cause[0]                            
+ex_exc_tval[12]                            |ex_exc_tval[12]                            
+ex_exc_tval[2]                             |ex_exc_tval[2]                             
+ex_exc_tval[5]                             |ex_exc_tval[5]                             
+ex_exc_tval[8]                             |ex_exc_tval[8]                             
+ex_exc_cause[1]                            |ex_exc_cause[1]                            
+ex_exc_tval[15]                            |ex_exc_tval[15]                            
+ex_exc_cause[2]                            |ex_exc_cause[2]                            
+ex_exc_tval[0]                             |ex_exc_tval[0]                             
+ex_exc_tval[1]                             |ex_exc_tval[1]                             
+ex_exc_tval[3]                             |ex_exc_tval[3]                             
+ex_exc_tval[6]                             |ex_exc_tval[6]                             
+ex_exc_tval[10]                            |ex_exc_tval[10]                            
+ex_exc_tval[4]                             |ex_exc_tval[4]                             
+ex_exc_tval[13]                            |ex_exc_tval[13]                            
+ex_exc_tval[14]                            |ex_exc_tval[14]                            
+ex_exc_tval[9]                             |ex_exc_tval[9]                             
+wb_pc[13]                                  |wb_pc[13]                                  
+wb_pc[1]                                   |wb_pc[1]                                   
+wb_pc[11]                                  |wb_pc[11]                                  
+wb_pc[14]                                  |wb_pc[14]                                  
+wb_pc[3]                                   |wb_pc[3]                                   
+wb_pc[9]                                   |wb_pc[9]                                   
+wb_pc[4]                                   |wb_pc[4]                                   
+wb_pc[8]                                   |wb_pc[8]                                   
+ex_rs1_data[10]                            |ex_rs1_data[10]                            
+ex_rs1_data[15]                            |ex_rs1_data[15]                            
+ex_imm[11]                                 |ex_imm[11]                                 
+ex_rs1_data[11]                            |ex_rs1_data[11]                            
+ex_rs1_data[13]                            |ex_rs1_data[13]                            
+ex_rs1_data[5]                             |ex_rs1_data[5]                             
+ex_rs1_data[7]                             |ex_rs1_data[7]                             
+ex_rs2_data[2]                             |ex_rs2_data[2]                             
+ex_rs2_data[3]                             |ex_rs2_data[3]                             
+ex_rs2_data[7]                             |ex_rs2_data[7]                             
+ex_imm[8]                                  |ex_imm[8]                                  
+ex_imm[13]                                 |ex_imm[13]                                 
+ex_rs1_data[6]                             |ex_rs1_data[6]                             
+ex_rs1_data[8]                             |ex_rs1_data[8]                             
+ex_imm[12]                                 |ex_imm[12]                                 
+ex_rs1[1]                                  |ex_rs1[1]                                  
+ex_rs1_data[14]                            |ex_rs1_data[14]                            
+ex_rs1_data[3]                             |ex_rs1_data[3]                             
+ex_rs1_data[4]                             |ex_rs1_data[4]                             
+ex_rs1_data[9]                             |ex_rs1_data[9]                             
+ex_rs2[2]                                  |ex_rs2[2]                                  
+ex_rs2_data[11]                            |ex_rs2_data[11]                            
+ex_rs2_data[15]                            |ex_rs2_data[15]                            
+ex_imm[1]                                  |ex_imm[1]                                  
+ex_imm[2]                                  |ex_imm[2]                                  
+ex_imm[4]                                  |ex_imm[4]                                  
+ex_imm[9]                                  |ex_imm[9]                                  
+ex_rs1[0]                                  |ex_rs1[0]                                  
+ex_rs2[0]                                  |ex_rs2[0]                                  
+ex_rs2_data[0]                             |ex_rs2_data[0]                             
+ex_rs2_data[14]                            |ex_rs2_data[14]                            
+ex_rs2_data[4]                             |ex_rs2_data[4]                             
+ex_rs2_data[5]                             |ex_rs2_data[5]                             
+ex_rs2_data[6]                             |ex_rs2_data[6]                             
+ex_imm[10]                                 |ex_imm[10]                                 
+ex_imm[14]                                 |ex_imm[14]                                 
+ex_imm[15]                                 |ex_imm[15]                                 
+ex_imm[6]                                  |ex_imm[6]                                  
+ex_imm[7]                                  |ex_imm[7]                                  
+ex_rs1_data[1]                             |ex_rs1_data[1]                             
+ex_rs2[1]                                  |ex_rs2[1]                                  
+ex_rs2_data[13]                            |ex_rs2_data[13]                            
+ex_rs2_data[1]                             |ex_rs2_data[1]                             
+ex_rs2_data[8]                             |ex_rs2_data[8]                             
+ex_imm[5]                                  |ex_imm[5]                                  
+ex_rs1[3]                                  |ex_rs1[3]                                  
+ex_rs1_data[12]                            |ex_rs1_data[12]                            
+ex_rs2_data[12]                            |ex_rs2_data[12]                            
+ex_rs2_data[9]                             |ex_rs2_data[9]                             
+wb_wdata[14]                               |wb_wdata[14]                               
+wb_wdata[4]                                |wb_wdata[4]                                
+wb_wdata[0]                                |wb_wdata[0]                                
+wb_wdata[10]                               |wb_wdata[10]                               
+wb_wdata[11]                               |wb_wdata[11]                               
+wb_wdata[15]                               |wb_wdata[15]                               
+wb_wdata[2]                                |wb_wdata[2]                                
+wb_wdata[5]                                |wb_wdata[5]                                
+wb_wdata[7]                                |wb_wdata[7]                                
+wb_wdata[8]                                |wb_wdata[8]                                
+clk                                        |clk                                        
+ex_store_data[13]                          |ex_store_data[13]                          
+id_imm[13]                                 |id_imm[13]                                 
+id_rs1_data[6]                             |id_rs1_data[6]                             
+id_rs2_data[15]                            |id_rs2_data[15]                            
+VSS                                        |VSS                                        
+VDD                                        |VDD                                        
+load_use                                   |load_use                                   
+md_stall                                   |md_stall                                   
+ex_redirect                                |ex_redirect                                
+mem_stall                                  |mem_stall                                  
+mret_take                                  |mret_take                                  
+trap_take                                  |trap_take                                  
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes pipeline_top and pipeline_top are equivalent.
+Circuits match uniquely.

@@ -1,0 +1,50 @@
+# out-of-context fpga synthesis of the four registers (make synth)
+# xcup = zcu104, xc7 = basys 3
+
+design -reset
+read_verilog -I../include ../rtl/pipe_if_id.v
+synth_xilinx -family xcup -top pipe_if_id -flatten -noiopad -noclkbuf
+tee -o rpt_pipe_if_id_xcup.txt stat
+tee -a rpt_pipe_if_id_xcup.txt ltp -noff
+
+design -reset
+read_verilog -I../include ../rtl/pipe_id_ex.v
+synth_xilinx -family xcup -top pipe_id_ex -flatten -noiopad -noclkbuf
+tee -o rpt_pipe_id_ex_xcup.txt stat
+tee -a rpt_pipe_id_ex_xcup.txt ltp -noff
+
+design -reset
+read_verilog -I../include ../rtl/pipe_ex_mem.v
+synth_xilinx -family xcup -top pipe_ex_mem -flatten -noiopad -noclkbuf
+tee -o rpt_pipe_ex_mem_xcup.txt stat
+tee -a rpt_pipe_ex_mem_xcup.txt ltp -noff
+
+design -reset
+read_verilog -I../include ../rtl/pipe_mem_wb.v
+synth_xilinx -family xcup -top pipe_mem_wb -flatten -noiopad -noclkbuf
+tee -o rpt_pipe_mem_wb_xcup.txt stat
+tee -a rpt_pipe_mem_wb_xcup.txt ltp -noff
+
+design -reset
+read_verilog -I../include ../rtl/pipe_if_id.v
+synth_xilinx -family xc7 -top pipe_if_id -flatten -noiopad -noclkbuf
+tee -o rpt_pipe_if_id_xc7.txt stat
+tee -a rpt_pipe_if_id_xc7.txt ltp -noff
+
+design -reset
+read_verilog -I../include ../rtl/pipe_id_ex.v
+synth_xilinx -family xc7 -top pipe_id_ex -flatten -noiopad -noclkbuf
+tee -o rpt_pipe_id_ex_xc7.txt stat
+tee -a rpt_pipe_id_ex_xc7.txt ltp -noff
+
+design -reset
+read_verilog -I../include ../rtl/pipe_ex_mem.v
+synth_xilinx -family xc7 -top pipe_ex_mem -flatten -noiopad -noclkbuf
+tee -o rpt_pipe_ex_mem_xc7.txt stat
+tee -a rpt_pipe_ex_mem_xc7.txt ltp -noff
+
+design -reset
+read_verilog -I../include ../rtl/pipe_mem_wb.v
+synth_xilinx -family xc7 -top pipe_mem_wb -flatten -noiopad -noclkbuf
+tee -o rpt_pipe_mem_wb_xc7.txt stat
+tee -a rpt_pipe_mem_wb_xc7.txt ltp -noff

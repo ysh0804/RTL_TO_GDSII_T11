@@ -1,0 +1,36 @@
+[*]
+[*] GTKWave Analyzer v3.3.116 (w)1999-2023 BSI
+[*] Sat Nov 28 13:55:53 2026
+[*]
+[dumpfile] "/home/claude/G11_T11/tb_pipe_id_ex.vcd"
+[dumpfile_mtime] "Sat Nov 28 13:55:52 2026"
+[dumpfile_size] 2910309
+[savefile] "/home/claude/G11_T11/doc/G11_wave.gtkw"
+[timestart] 0
+[size] 1000 600
+[pos] -1 -1
+*-15.596827 30000 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[sst_width] 273
+[signals_width] 134
+[sst_expanded] 1
+[sst_vpaned_height] 157
+@28
+tb_pipe_id_ex.clk
+tb_pipe_id_ex.rst
+tb_pipe_id_ex.en
+tb_pipe_id_ex.flush
+@22
+tb_pipe_id_ex.id_pc[15:0]
+@28
+tb_pipe_id_ex.id_valid
+@22
+tb_pipe_id_ex.ex_pc[15:0]
+@28
+tb_pipe_id_ex.ex_valid
+@22
+tb_pipe_id_ex.ex_ctrl[29:0]
+tb_pipe_id_ex.ex_inst[31:0]
+@23
+tb_pipe_id_ex.ex_rd[3:0]
+[pattern_trace] 1
+[pattern_trace] 0

@@ -1,0 +1,12 @@
+c000001 IF 0000 | ID ---- bubble | EX ---- bubble | MEM ---- bubble | WB ---- bubble | -
+c000002 IF 0004 | ID 0000 00500093 | EX ---- bubble | MEM ---- bubble | WB ---- bubble | -
+c000003 IF 0008 | ID 0004 00011283 | EX 0000 00500093 | MEM ---- bubble | WB ---- bubble | -
+c000004 IF 000c | ID 0008 00128333 | EX 0004 00011283 | MEM 0000 00500093 | WB ---- bubble | LU
+c000005 IF 000c | ID 0008 00128333 | EX ---- bubble | MEM 0004 00011283 | WB 0000 00500093 | MS
+c000006 IF 000c | ID 0008 00128333 | EX ---- bubble | MEM 0004 00011283 | WB ---- bubble | -
+c000007 IF 0010 | ID 000c 021303b3 | EX 0008 00128333 | MEM ---- bubble | WB 0004 00011283 | -
+c000008 IF 0014 | ID 0010 02000863 | EX 000c 021303b3 | MEM 0008 00128333 | WB ---- bubble | MD
+c000009 IF 0014 | ID 0010 02000863 | EX 000c 021303b3 | MEM ---- bubble | WB 0008 00128333 | -
+c000010 IF 0018 | ID 0014 00611123 | EX 0010 02000863 | MEM 000c 021303b3 | WB ---- bubble | BR
+c000011 IF 0040 | ID ---- bubble | EX ---- bubble | MEM 0010 02000863 | WB 000c 021303b3 | TR
+c000012 IF 0080 | ID ---- bubble | EX ---- bubble | MEM ---- bubble | WB ---- bubble | LU MD MS BR TR MR

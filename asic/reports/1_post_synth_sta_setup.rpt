@@ -1,0 +1,30 @@
+Startpoint: idex_en (input port clocked by clk)
+Endpoint: _1000_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: max
+
+Fanout      Cap     Slew    Delay     Time   Description
+---------------------------------------------------------------------------------
+                   0.150    0.000    0.000   clock clk (rise edge)
+                            0.000    0.000   clock network delay (ideal)
+                            4.000    4.000 ^ input external delay
+    70    0.335    1.603    1.101    5.101 ^ idex_en (in)
+                   1.603    0.000    5.101 ^ _0835_/A (sky130_fd_sc_hd__and2_0)
+    92    0.314    4.257    3.197    8.298 ^ _0835_/X (sky130_fd_sc_hd__and2_0)
+                   4.257    0.000    8.298 ^ _1000_/DE (sky130_fd_sc_hd__edfxtp_1)
+                                     8.298   data arrival time
+
+                   0.150   20.000   20.000   clock clk (rise edge)
+                            0.000   20.000   clock network delay (ideal)
+                           -0.250   19.750   clock uncertainty
+                            0.000   19.750   clock reconvergence pessimism
+                                    19.750 ^ _1000_/CLK (sky130_fd_sc_hd__edfxtp_1)
+                           -0.468   19.282   library setup time
+                                    19.282   data required time
+---------------------------------------------------------------------------------
+                                    19.282   data required time
+                                    -8.298   data arrival time
+---------------------------------------------------------------------------------
+                                    10.984   slack (MET)
+
+

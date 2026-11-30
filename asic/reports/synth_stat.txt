@@ -1,0 +1,28 @@
+
+22. Printing statistics.
+
+=== pipeline_top ===
+
+        +----------Local Count, excluding submodules.
+        |        +-Local Area, excluding submodules.
+        |        | 
+      505        - wires
+     1116        - wire bits
+       74        - public wires
+      685        - public wire bits
+       73        - ports
+      684        - port bits
+      870  1.4E+04 cells
+        4   25.024   sky130_fd_sc_hd__and2_0
+        1    6.256   sky130_fd_sc_hd__and3_1
+        1    7.507   sky130_fd_sc_hd__buf_4
+      210  4.2E+03   sky130_fd_sc_hd__dfxtp_1
+      228 6.85E+03   sky130_fd_sc_hd__edfxtp_1
+      209 2.09E+03   sky130_fd_sc_hd__mux2i_1
+       12   45.043   sky130_fd_sc_hd__nand2_1
+      201  754.474   sky130_fd_sc_hd__nor2_1
+        4   25.024   sky130_fd_sc_hd__or2_0
+
+   Chip area for module '\pipeline_top': 14005.932800
+     of which used for sequential elements: 11050.598400 (78.90%)
+

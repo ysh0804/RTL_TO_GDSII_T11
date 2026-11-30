@@ -1,0 +1,24 @@
+
+11. Printing statistics.
+
+=== pipe_ex_mem ===
+
+   Number of wires:                 26
+   Number of wire bits:            278
+   Number of public wires:          24
+   Number of public wire bits:     276
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                138
+     FDRE                          133
+     FDSE                            3
+     LUT2                            1
+     LUT3                            1
+
+12. Executing LTP pass (find longest path).
+
+Longest topological path in pipe_ex_mem (length=2):
+    0: \rst
+    1: $abc$7146$logic_and$../rtl/pipe_ex_mem.v:54$4840_Y (via $abc$7146$auto$blifparse.cc:525:parse_blif$7148)
+    2: \mem_pc [15] (via $auto$ff.cc:266:slice$7065)
